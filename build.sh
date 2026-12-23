@@ -6,7 +6,7 @@
 #
 # Stages:
 #   1. format     format/work + changes.jsonl  -> format/enriched        (only with --format)
-#   2. modernize  format/enriched              -> build/modernized       (slow: about an hour)
+#   2. modernize  format/enriched              -> build/modernized       (books in parallel)
 #   3. repair     fix_brenton_modernized.py edits build/modernized in place, log -> logs/repairs.tsv
 #   4. grammar    build/modernized             -> output/eng-BrentonM_usfm, log -> logs/grammar_changes.tsv
 #

@@ -242,6 +242,8 @@ def main():
     parser.add_argument("--dictionaries", default="dictionaries", help="Directory containing JSON config files.")
     parser.add_argument("--log", default="logs/audit_log.json", help="Path for JSON audit log output.")
     parser.add_argument("--dry-run", action="store_true", help="Run analysis and logging without writing output files.")
+    parser.add_argument("--jobs", type=int, default=os.cpu_count() or 1,
+                        help="Files to process in parallel (default: number of CPUs).")
 
     args = parser.parse_args()
 
@@ -258,12 +260,20 @@ def main():
 
     print(f"Processing {len(usfm_files)} file(s)... Mode: {'DRY RUN' if args.dry_run else 'WRITE'}")
 
-    for file_name in usfm_files:
-        in_file = os.path.join(args.input, file_name)
-        out_file = os.path.join(args.output, file_name)
-        logs = modernizer.process_usfm_file(in_file, out_file, dry_run=args.dry_run)
-        all_logs.extend(logs)
-        print(f"  Processed: {file_name} ({len(logs)} modifications/flags logged)")
+    tasks = [(args.dictionaries, os.path.join(args.input, f), os.path.join(args.output, f), args.dry_run)
+             for f in usfm_files]
+    if args.jobs > 1 and len(tasks) > 1:
+        from multiprocessing import Pool
+        with Pool(min(args.jobs, len(tasks))) as pool:
+            results = pool.imap(_process_file, tasks)   # keeps file order, so the log is the same either way
+            for file_name, logs in zip(usfm_files, results):
+                all_logs.extend(logs)
+                print(f"  Processed: {file_name} ({len(logs)} modifications/flags logged)")
+    else:
+        for file_name, task in zip(usfm_files, tasks):
+            logs = modernizer.process_usfm_file(*task[1:])
+            all_logs.extend(logs)
+            print(f"  Processed: {file_name} ({len(logs)} modifications/flags logged)")
 
     with open(args.log, "w", encoding="utf-8") as f:
         json.dump(all_logs, f, indent=2)
@@ -290,6 +300,16 @@ def main():
     if flagged:
         print(f"{len(flagged)} HIGH-risk/BLOCKED item(s) - see {flagged_path} for a quick-scan "
               f"shortlist (HIGH-risk items were still applied normally; this is just for review).")
+
+_WORKER = None
+
+def _process_file(task):
+    """Pool worker: one USFMModernizer per process, built on first use."""
+    global _WORKER
+    dict_dir, in_file, out_file, dry_run = task
+    if _WORKER is None:
+        _WORKER = USFMModernizer(dict_dir=dict_dir)
+    return _WORKER.process_usfm_file(in_file, out_file, dry_run=dry_run)
 
 if __name__ == "__main__":
     main()

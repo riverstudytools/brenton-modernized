@@ -34,12 +34,13 @@ at the source; until then, stages 3 and 4 must run after every modernizer run, a
 Python 3.7+, standard library only.
 
 ```bash
-./build.sh            # stages 2–4; the modernizer takes about an hour
+./build.sh            # stages 2–4; about 10 minutes on 12 cores
 ./build.sh --format   # stages 1–4
 ```
 
 Run on the committed files, `./build.sh` reproduces `output/eng-BrentonM_usfm` and both logs exactly, so
-`git diff` after a build shows only what your change did.
+`git diff` after a build shows only what your change did. The modernizer processes books in parallel
+(`modernizer.py --jobs N`, default: all CPUs); its output and audit log are the same as a one-at-a-time run.
 
 ## Using it in River Bible
 
