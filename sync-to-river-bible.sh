@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Copy the finished text into a River Bible checkout, and optionally rebuild it there.
+#
+#   ./sync-to-river-bible.sh [RIVER_BIBLE_DIR] [--import]
+#
+# RIVER_BIBLE_DIR defaults to ../river-bible.
+# Without --import, only import/sources/eng-BrentonM_usfm is replaced; commit it in River Bible
+# and its build_database.sh picks it up.
+# With --import, BLXXM is also re-imported into bible.sqlite and merged into HFB as its Old Testament.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+RB=../river-bible; IMPORT=0
+for a in "$@"; do
+    case "$a" in
+        --import) IMPORT=1 ;;
+        *) RB=$a ;;
+    esac
+done
+[[ -f "$RB/import/import_usfm.py" ]] || { echo "Not a River Bible checkout: $RB" >&2; exit 1; }
+[[ -n "$(ls output/eng-BrentonM_usfm/*.usfm 2>/dev/null)" ]] || { echo "output/eng-BrentonM_usfm is empty; run ./build.sh" >&2; exit 1; }
+
+DEST="$RB/import/sources/eng-BrentonM_usfm"
+echo "==> Copying output/eng-BrentonM_usfm -> $DEST"
+rm -rf "$DEST"; mkdir -p "$DEST"
+cp output/eng-BrentonM_usfm/*.usfm "$DEST/"
+
+if (( IMPORT )); then
+    echo "==> Importing BLXXM into $RB/bible.sqlite"
+    (cd "$RB" && python3 import/import_usfm.py import/sources/eng-BrentonM_usfm --code BLXXM \
+        --name "Brenton Septuagint Modernized" --db bible.sqlite --language "English" --replace)
+    echo "==> Merging BLXXM into HFB as its Old Testament"
+    (cd "$RB" && python3 import/merge_into.py --target HFB --ot BLXXM)
+fi
+
+echo "==> Done. In River Bible: git status import/sources/eng-BrentonM_usfm"

@@ -1,0 +1,13 @@
+\s1 {H1} How Pleasant to Live in Harmony!
+\d \v 1 A song of ascents. Of David.
+\b
+\q1 Behold, how good and pleasant it is
+\q2 when brothers live together in harmony!
+\q1 \v 2 It is like fine oil on the head,
+\q2 running down on the beard,
+\q1 running down Aaron’s beard
+\q2 over the collar of his robes.
+\q1 \v 3 It is like the dew of Hermon
+\q2 falling on the mountains of Zion.
+\q1 For there the LORD has bestowed the blessing
+\q2 of life forevermore.

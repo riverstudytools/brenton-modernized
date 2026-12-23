@@ -1,0 +1,24 @@
+\s1 {H1} Out of the Depths
+\d \v 1 A song of ascents.
+\b
+\q1 Out of the depths
+\q2 I cry to You, O LORD!
+\q1 \v 2 O Lord, hear my voice;
+\q2 let Your ears be attentive to my plea for mercy.
+\b
+\q1 \v 3 If You, O LORD, kept track of iniquities,
+\q2 then who, O Lord, could stand?
+\q1 \v 4 But with You there is forgiveness,
+\q2 so that You may be feared.
+\b
+\q1 \v 5 I wait for the LORD; my soul does wait,
+\q2 and in His word I put my hope.
+\q1 \v 6 My soul waits for the Lord
+\q2 more than watchmen wait for the morning—
+\q2 more than watchmen wait for the morning.
+\b
+\q1 \v 7 O Israel, put your hope in the LORD,
+\q2 for with the LORD is loving devotion,
+\q2 and with Him is redemption in abundance.
+\q1 \v 8 And He will redeem Israel
+\q2 from all iniquity.

@@ -1,0 +1,52 @@
+\s1 {H1} I Will Exalt You, My God and King
+\d \v 1 A Psalm of praise. Of David.
+\b
+\q1 I will exalt You, my God and King;
+\q2 I will bless Your name forever and ever.
+\q1 \v 2 Every day I will bless You,
+\q2 and I will praise Your name forever and ever.
+\b
+\q1 \v 3 Great is the LORD and greatly to be praised;
+\q2 His greatness is unsearchable.
+\q1 \v 4 One generation will commend Your works to the next,
+\q2 and will proclaim Your mighty acts—
+\q1 \v 5 the glorious splendor of Your majesty.
+\q2 And I will meditate on Your wondrous works.
+\q1 \v 6 They will proclaim the power of Your awesome deeds,
+\q2 and I will declare Your greatness.
+\q1 \v 7 They will extol the fame of Your abundant goodness
+\q2 and sing joyfully of Your righteousness.
+\b
+\q1 \v 8 The LORD is gracious and compassionate,
+\q2 slow to anger and abounding in loving devotion.
+\q1 \v 9 The LORD is good to all;
+\q2 His compassion rests on all He has made.
+\q1 \v 10 All You have made will give You thanks, O LORD,
+\q2 and Your saints will bless You.
+\q1 \v 11 They will tell of the glory of Your kingdom
+\q2 and speak of Your might,
+\q1 \v 12 to make known to men Your mighty acts
+\q2 and the glorious splendor of Your kingdom.
+\q1 \v 13 Your kingdom is an everlasting kingdom,
+\q2 and Your dominion endures through all generations.
+\q1 The LORD is faithful in all His words
+\q2 and kind in all His actions.
+\b
+\q1 \v 14 The LORD upholds all who fall
+\q2 and lifts up all who are bowed down.
+\q1 \v 15 The eyes of all look to You,
+\q2 and You give them their food in season.
+\q1 \v 16 You open Your hand
+\q2 and satisfy the desire of every living thing.
+\b
+\q1 \v 17 The LORD is righteous in all His ways
+\q2 and kind in all His deeds.
+\q1 \v 18 The LORD is near to all who call on Him,
+\q2 to all who call out to Him in truth.
+\q1 \v 19 He fulfills the desires of those who fear Him;
+\q2 He hears their cry and saves them.
+\q1 \v 20 The LORD preserves all who love Him,
+\q2 but all the wicked He will destroy.
+\q1 \v 21 My mouth will declare the praise of the LORD;
+\q2 let every creature bless His holy name
+\q2 forever and ever.

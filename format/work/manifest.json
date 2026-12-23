@@ -1,0 +1,7008 @@
+{
+ "books": {
+  "FRT": {
+   "header": "headers/FRT.usfm",
+   "chapters": []
+  },
+  "INT": {
+   "header": "headers/INT.usfm",
+   "chapters": []
+  },
+  "GEN": {
+   "header": "headers/GEN.usfm",
+   "chapters": [
+    "GEN-001",
+    "GEN-002",
+    "GEN-003",
+    "GEN-004",
+    "GEN-005",
+    "GEN-006",
+    "GEN-007",
+    "GEN-008",
+    "GEN-009",
+    "GEN-010",
+    "GEN-011",
+    "GEN-012",
+    "GEN-013",
+    "GEN-014",
+    "GEN-015",
+    "GEN-016",
+    "GEN-017",
+    "GEN-018",
+    "GEN-019",
+    "GEN-020",
+    "GEN-021",
+    "GEN-022",
+    "GEN-023",
+    "GEN-024",
+    "GEN-025",
+    "GEN-026",
+    "GEN-027",
+    "GEN-028",
+    "GEN-029",
+    "GEN-030",
+    "GEN-031",
+    "GEN-032",
+    "GEN-033",
+    "GEN-034",
+    "GEN-035",
+    "GEN-036",
+    "GEN-037",
+    "GEN-038",
+    "GEN-039",
+    "GEN-040",
+    "GEN-041",
+    "GEN-042",
+    "GEN-043",
+    "GEN-044",
+    "GEN-045",
+    "GEN-046",
+    "GEN-047",
+    "GEN-048",
+    "GEN-049",
+    "GEN-050"
+   ]
+  },
+  "EXO": {
+   "header": "headers/EXO.usfm",
+   "chapters": [
+    "EXO-001",
+    "EXO-002",
+    "EXO-003",
+    "EXO-004",
+    "EXO-005",
+    "EXO-006",
+    "EXO-007",
+    "EXO-008",
+    "EXO-009",
+    "EXO-010",
+    "EXO-011",
+    "EXO-012",
+    "EXO-013",
+    "EXO-014",
+    "EXO-015",
+    "EXO-016",
+    "EXO-017",
+    "EXO-018",
+    "EXO-019",
+    "EXO-020",
+    "EXO-021",
+    "EXO-022",
+    "EXO-023",
+    "EXO-024",
+    "EXO-025",
+    "EXO-026",
+    "EXO-027",
+    "EXO-028",
+    "EXO-029",
+    "EXO-030",
+    "EXO-031",
+    "EXO-032",
+    "EXO-033",
+    "EXO-034",
+    "EXO-035",
+    "EXO-036",
+    "EXO-037",
+    "EXO-038",
+    "EXO-039",
+    "EXO-040"
+   ]
+  },
+  "LEV": {
+   "header": "headers/LEV.usfm",
+   "chapters": [
+    "LEV-001",
+    "LEV-002",
+    "LEV-003",
+    "LEV-004",
+    "LEV-005",
+    "LEV-006",
+    "LEV-007",
+    "LEV-008",
+    "LEV-009",
+    "LEV-010",
+    "LEV-011",
+    "LEV-012",
+    "LEV-013",
+    "LEV-014",
+    "LEV-015",
+    "LEV-016",
+    "LEV-017",
+    "LEV-018",
+    "LEV-019",
+    "LEV-020",
+    "LEV-021",
+    "LEV-022",
+    "LEV-023",
+    "LEV-024",
+    "LEV-025",
+    "LEV-026",
+    "LEV-027"
+   ]
+  },
+  "NUM": {
+   "header": "headers/NUM.usfm",
+   "chapters": [
+    "NUM-001",
+    "NUM-002",
+    "NUM-003",
+    "NUM-004",
+    "NUM-005",
+    "NUM-006",
+    "NUM-007",
+    "NUM-008",
+    "NUM-009",
+    "NUM-010",
+    "NUM-011",
+    "NUM-012",
+    "NUM-013",
+    "NUM-014",
+    "NUM-015",
+    "NUM-016",
+    "NUM-017",
+    "NUM-018",
+    "NUM-019",
+    "NUM-020",
+    "NUM-021",
+    "NUM-022",
+    "NUM-023",
+    "NUM-024",
+    "NUM-025",
+    "NUM-026",
+    "NUM-027",
+    "NUM-028",
+    "NUM-029",
+    "NUM-030",
+    "NUM-031",
+    "NUM-032",
+    "NUM-033",
+    "NUM-034",
+    "NUM-035",
+    "NUM-036"
+   ]
+  },
+  "DEU": {
+   "header": "headers/DEU.usfm",
+   "chapters": [
+    "DEU-001",
+    "DEU-002",
+    "DEU-003",
+    "DEU-004",
+    "DEU-005",
+    "DEU-006",
+    "DEU-007",
+    "DEU-008",
+    "DEU-009",
+    "DEU-010",
+    "DEU-011",
+    "DEU-012",
+    "DEU-013",
+    "DEU-014",
+    "DEU-015",
+    "DEU-016",
+    "DEU-017",
+    "DEU-018",
+    "DEU-019",
+    "DEU-020",
+    "DEU-021",
+    "DEU-022",
+    "DEU-023",
+    "DEU-024",
+    "DEU-025",
+    "DEU-026",
+    "DEU-027",
+    "DEU-028",
+    "DEU-029",
+    "DEU-030",
+    "DEU-031",
+    "DEU-032",
+    "DEU-033",
+    "DEU-034"
+   ]
+  },
+  "JOS": {
+   "header": "headers/JOS.usfm",
+   "chapters": [
+    "JOS-001",
+    "JOS-002",
+    "JOS-003",
+    "JOS-004",
+    "JOS-005",
+    "JOS-006",
+    "JOS-007",
+    "JOS-008",
+    "JOS-009",
+    "JOS-010",
+    "JOS-011",
+    "JOS-012",
+    "JOS-013",
+    "JOS-014",
+    "JOS-015",
+    "JOS-016",
+    "JOS-017",
+    "JOS-018",
+    "JOS-019",
+    "JOS-020",
+    "JOS-021",
+    "JOS-022",
+    "JOS-023",
+    "JOS-024"
+   ]
+  },
+  "JDG": {
+   "header": "headers/JDG.usfm",
+   "chapters": [
+    "JDG-001",
+    "JDG-002",
+    "JDG-003",
+    "JDG-004",
+    "JDG-005",
+    "JDG-006",
+    "JDG-007",
+    "JDG-008",
+    "JDG-009",
+    "JDG-010",
+    "JDG-011",
+    "JDG-012",
+    "JDG-013",
+    "JDG-014",
+    "JDG-015",
+    "JDG-016",
+    "JDG-017",
+    "JDG-018",
+    "JDG-019",
+    "JDG-020",
+    "JDG-021"
+   ]
+  },
+  "RUT": {
+   "header": "headers/RUT.usfm",
+   "chapters": [
+    "RUT-001",
+    "RUT-002",
+    "RUT-003",
+    "RUT-004"
+   ]
+  },
+  "1SA": {
+   "header": "headers/1SA.usfm",
+   "chapters": [
+    "1SA-001",
+    "1SA-002",
+    "1SA-003",
+    "1SA-004",
+    "1SA-005",
+    "1SA-006",
+    "1SA-007",
+    "1SA-008",
+    "1SA-009",
+    "1SA-010",
+    "1SA-011",
+    "1SA-012",
+    "1SA-013",
+    "1SA-014",
+    "1SA-015",
+    "1SA-016",
+    "1SA-017",
+    "1SA-018",
+    "1SA-019",
+    "1SA-020",
+    "1SA-021",
+    "1SA-022",
+    "1SA-023",
+    "1SA-024",
+    "1SA-025",
+    "1SA-026",
+    "1SA-027",
+    "1SA-028",
+    "1SA-029",
+    "1SA-030",
+    "1SA-031"
+   ]
+  },
+  "XXB": {
+   "header": "headers/XXB.usfm",
+   "chapters": []
+  },
+  "XXC": {
+   "header": "headers/XXC.usfm",
+   "chapters": []
+  },
+  "2SA": {
+   "header": "headers/2SA.usfm",
+   "chapters": [
+    "2SA-001",
+    "2SA-002",
+    "2SA-003",
+    "2SA-004",
+    "2SA-005",
+    "2SA-006",
+    "2SA-007",
+    "2SA-008",
+    "2SA-009",
+    "2SA-010",
+    "2SA-011",
+    "2SA-012",
+    "2SA-013",
+    "2SA-014",
+    "2SA-015",
+    "2SA-016",
+    "2SA-017",
+    "2SA-018",
+    "2SA-019",
+    "2SA-020",
+    "2SA-021",
+    "2SA-022",
+    "2SA-023",
+    "2SA-024"
+   ]
+  },
+  "1KI": {
+   "header": "headers/1KI.usfm",
+   "chapters": [
+    "1KI-001",
+    "1KI-002",
+    "1KI-003",
+    "1KI-004",
+    "1KI-005",
+    "1KI-006",
+    "1KI-007",
+    "1KI-008",
+    "1KI-009",
+    "1KI-010",
+    "1KI-011",
+    "1KI-012",
+    "1KI-013",
+    "1KI-014",
+    "1KI-015",
+    "1KI-016",
+    "1KI-017",
+    "1KI-018",
+    "1KI-019",
+    "1KI-020",
+    "1KI-021",
+    "1KI-022"
+   ]
+  },
+  "2KI": {
+   "header": "headers/2KI.usfm",
+   "chapters": [
+    "2KI-001",
+    "2KI-002",
+    "2KI-003",
+    "2KI-004",
+    "2KI-005",
+    "2KI-006",
+    "2KI-007",
+    "2KI-008",
+    "2KI-009",
+    "2KI-010",
+    "2KI-011",
+    "2KI-012",
+    "2KI-013",
+    "2KI-014",
+    "2KI-015",
+    "2KI-016",
+    "2KI-017",
+    "2KI-018",
+    "2KI-019",
+    "2KI-020",
+    "2KI-021",
+    "2KI-022",
+    "2KI-023",
+    "2KI-024",
+    "2KI-025"
+   ]
+  },
+  "1CH": {
+   "header": "headers/1CH.usfm",
+   "chapters": [
+    "1CH-001",
+    "1CH-002",
+    "1CH-003",
+    "1CH-004",
+    "1CH-005",
+    "1CH-006",
+    "1CH-007",
+    "1CH-008",
+    "1CH-009",
+    "1CH-010",
+    "1CH-011",
+    "1CH-012",
+    "1CH-013",
+    "1CH-014",
+    "1CH-015",
+    "1CH-016",
+    "1CH-017",
+    "1CH-018",
+    "1CH-019",
+    "1CH-020",
+    "1CH-021",
+    "1CH-022",
+    "1CH-023",
+    "1CH-024",
+    "1CH-025",
+    "1CH-026",
+    "1CH-027",
+    "1CH-028",
+    "1CH-029"
+   ]
+  },
+  "2CH": {
+   "header": "headers/2CH.usfm",
+   "chapters": [
+    "2CH-001",
+    "2CH-002",
+    "2CH-003",
+    "2CH-004",
+    "2CH-005",
+    "2CH-006",
+    "2CH-007",
+    "2CH-008",
+    "2CH-009",
+    "2CH-010",
+    "2CH-011",
+    "2CH-012",
+    "2CH-013",
+    "2CH-014",
+    "2CH-015",
+    "2CH-016",
+    "2CH-017",
+    "2CH-018",
+    "2CH-019",
+    "2CH-020",
+    "2CH-021",
+    "2CH-022",
+    "2CH-023",
+    "2CH-024",
+    "2CH-025",
+    "2CH-026",
+    "2CH-027",
+    "2CH-028",
+    "2CH-029",
+    "2CH-030",
+    "2CH-031",
+    "2CH-032",
+    "2CH-033",
+    "2CH-034",
+    "2CH-035",
+    "2CH-036"
+   ]
+  },
+  "EZR": {
+   "header": "headers/EZR.usfm",
+   "chapters": [
+    "EZR-001",
+    "EZR-002",
+    "EZR-003",
+    "EZR-004",
+    "EZR-005",
+    "EZR-006",
+    "EZR-007",
+    "EZR-008",
+    "EZR-009",
+    "EZR-010",
+    "EZR-011",
+    "EZR-012",
+    "EZR-013",
+    "EZR-014",
+    "EZR-015",
+    "EZR-016",
+    "EZR-017",
+    "EZR-018",
+    "EZR-019",
+    "EZR-020",
+    "EZR-021",
+    "EZR-022",
+    "EZR-023"
+   ]
+  },
+  "NEH": {
+   "header": "headers/NEH.usfm",
+   "chapters": [
+    "NEH-001",
+    "NEH-002",
+    "NEH-003",
+    "NEH-004",
+    "NEH-005",
+    "NEH-006",
+    "NEH-007",
+    "NEH-008",
+    "NEH-009",
+    "NEH-010",
+    "NEH-011",
+    "NEH-012",
+    "NEH-013"
+   ]
+  },
+  "JOB": {
+   "header": "headers/JOB.usfm",
+   "chapters": [
+    "JOB-001",
+    "JOB-002",
+    "JOB-003",
+    "JOB-004",
+    "JOB-005",
+    "JOB-006",
+    "JOB-007",
+    "JOB-008",
+    "JOB-009",
+    "JOB-010",
+    "JOB-011",
+    "JOB-012",
+    "JOB-013",
+    "JOB-014",
+    "JOB-015",
+    "JOB-016",
+    "JOB-017",
+    "JOB-018",
+    "JOB-019",
+    "JOB-020",
+    "JOB-021",
+    "JOB-022",
+    "JOB-023",
+    "JOB-024",
+    "JOB-025",
+    "JOB-026",
+    "JOB-027",
+    "JOB-028",
+    "JOB-029",
+    "JOB-030",
+    "JOB-031",
+    "JOB-032",
+    "JOB-033",
+    "JOB-034",
+    "JOB-035",
+    "JOB-036",
+    "JOB-037",
+    "JOB-038",
+    "JOB-039",
+    "JOB-040",
+    "JOB-041",
+    "JOB-042"
+   ]
+  },
+  "PSA": {
+   "header": "headers/PSA.usfm",
+   "chapters": [
+    "PSA-001",
+    "PSA-002",
+    "PSA-003",
+    "PSA-004",
+    "PSA-005",
+    "PSA-006",
+    "PSA-007",
+    "PSA-008",
+    "PSA-009",
+    "PSA-010",
+    "PSA-011",
+    "PSA-012",
+    "PSA-013",
+    "PSA-014",
+    "PSA-015",
+    "PSA-016",
+    "PSA-017",
+    "PSA-018",
+    "PSA-019",
+    "PSA-020",
+    "PSA-021",
+    "PSA-022",
+    "PSA-023",
+    "PSA-024",
+    "PSA-025",
+    "PSA-026",
+    "PSA-027",
+    "PSA-028",
+    "PSA-029",
+    "PSA-030",
+    "PSA-031",
+    "PSA-032",
+    "PSA-033",
+    "PSA-034",
+    "PSA-035",
+    "PSA-036",
+    "PSA-037",
+    "PSA-038",
+    "PSA-039",
+    "PSA-040",
+    "PSA-041",
+    "PSA-042",
+    "PSA-043",
+    "PSA-044",
+    "PSA-045",
+    "PSA-046",
+    "PSA-047",
+    "PSA-048",
+    "PSA-049",
+    "PSA-050",
+    "PSA-051",
+    "PSA-052",
+    "PSA-053",
+    "PSA-054",
+    "PSA-055",
+    "PSA-056",
+    "PSA-057",
+    "PSA-058",
+    "PSA-059",
+    "PSA-060",
+    "PSA-061",
+    "PSA-062",
+    "PSA-063",
+    "PSA-064",
+    "PSA-065",
+    "PSA-066",
+    "PSA-067",
+    "PSA-068",
+    "PSA-069",
+    "PSA-070",
+    "PSA-071",
+    "PSA-072",
+    "PSA-073",
+    "PSA-074",
+    "PSA-075",
+    "PSA-076",
+    "PSA-077",
+    "PSA-078",
+    "PSA-079",
+    "PSA-080",
+    "PSA-081",
+    "PSA-082",
+    "PSA-083",
+    "PSA-084",
+    "PSA-085",
+    "PSA-086",
+    "PSA-087",
+    "PSA-088",
+    "PSA-089",
+    "PSA-090",
+    "PSA-091",
+    "PSA-092",
+    "PSA-093",
+    "PSA-094",
+    "PSA-095",
+    "PSA-096",
+    "PSA-097",
+    "PSA-098",
+    "PSA-099",
+    "PSA-100",
+    "PSA-101",
+    "PSA-102",
+    "PSA-103",
+    "PSA-104",
+    "PSA-105",
+    "PSA-106",
+    "PSA-107",
+    "PSA-108",
+    "PSA-109",
+    "PSA-110",
+    "PSA-111",
+    "PSA-112",
+    "PSA-113",
+    "PSA-114",
+    "PSA-115",
+    "PSA-116",
+    "PSA-117",
+    "PSA-118",
+    "PSA-119",
+    "PSA-120",
+    "PSA-121",
+    "PSA-122",
+    "PSA-123",
+    "PSA-124",
+    "PSA-125",
+    "PSA-126",
+    "PSA-127",
+    "PSA-128",
+    "PSA-129",
+    "PSA-130",
+    "PSA-131",
+    "PSA-132",
+    "PSA-133",
+    "PSA-134",
+    "PSA-135",
+    "PSA-136",
+    "PSA-137",
+    "PSA-138",
+    "PSA-139",
+    "PSA-140",
+    "PSA-141",
+    "PSA-142",
+    "PSA-143",
+    "PSA-144",
+    "PSA-145",
+    "PSA-146",
+    "PSA-147",
+    "PSA-148",
+    "PSA-149",
+    "PSA-150",
+    "PSA-151"
+   ]
+  },
+  "PRO": {
+   "header": "headers/PRO.usfm",
+   "chapters": [
+    "PRO-001",
+    "PRO-002",
+    "PRO-003",
+    "PRO-004",
+    "PRO-005",
+    "PRO-006",
+    "PRO-007",
+    "PRO-008",
+    "PRO-009",
+    "PRO-010",
+    "PRO-011",
+    "PRO-012",
+    "PRO-013",
+    "PRO-014",
+    "PRO-015",
+    "PRO-016",
+    "PRO-017",
+    "PRO-018",
+    "PRO-019",
+    "PRO-020",
+    "PRO-021",
+    "PRO-022",
+    "PRO-023",
+    "PRO-024",
+    "PRO-025",
+    "PRO-026",
+    "PRO-027",
+    "PRO-028",
+    "PRO-029",
+    "PRO-030",
+    "PRO-031"
+   ]
+  },
+  "ECC": {
+   "header": "headers/ECC.usfm",
+   "chapters": [
+    "ECC-001",
+    "ECC-002",
+    "ECC-003",
+    "ECC-004",
+    "ECC-005",
+    "ECC-006",
+    "ECC-007",
+    "ECC-008",
+    "ECC-009",
+    "ECC-010",
+    "ECC-011",
+    "ECC-012"
+   ]
+  },
+  "SNG": {
+   "header": "headers/SNG.usfm",
+   "chapters": [
+    "SNG-001",
+    "SNG-002",
+    "SNG-003",
+    "SNG-004",
+    "SNG-005",
+    "SNG-006",
+    "SNG-007",
+    "SNG-008"
+   ]
+  },
+  "ISA": {
+   "header": "headers/ISA.usfm",
+   "chapters": [
+    "ISA-001",
+    "ISA-002",
+    "ISA-003",
+    "ISA-004",
+    "ISA-005",
+    "ISA-006",
+    "ISA-007",
+    "ISA-008",
+    "ISA-009",
+    "ISA-010",
+    "ISA-011",
+    "ISA-012",
+    "ISA-013",
+    "ISA-014",
+    "ISA-015",
+    "ISA-016",
+    "ISA-017",
+    "ISA-018",
+    "ISA-019",
+    "ISA-020",
+    "ISA-021",
+    "ISA-022",
+    "ISA-023",
+    "ISA-024",
+    "ISA-025",
+    "ISA-026",
+    "ISA-027",
+    "ISA-028",
+    "ISA-029",
+    "ISA-030",
+    "ISA-031",
+    "ISA-032",
+    "ISA-033",
+    "ISA-034",
+    "ISA-035",
+    "ISA-036",
+    "ISA-037",
+    "ISA-038",
+    "ISA-039",
+    "ISA-040",
+    "ISA-041",
+    "ISA-042",
+    "ISA-043",
+    "ISA-044",
+    "ISA-045",
+    "ISA-046",
+    "ISA-047",
+    "ISA-048",
+    "ISA-049",
+    "ISA-050",
+    "ISA-051",
+    "ISA-052",
+    "ISA-053",
+    "ISA-054",
+    "ISA-055",
+    "ISA-056",
+    "ISA-057",
+    "ISA-058",
+    "ISA-059",
+    "ISA-060",
+    "ISA-061",
+    "ISA-062",
+    "ISA-063",
+    "ISA-064",
+    "ISA-065",
+    "ISA-066"
+   ]
+  },
+  "JER": {
+   "header": "headers/JER.usfm",
+   "chapters": [
+    "JER-001",
+    "JER-002",
+    "JER-003",
+    "JER-004",
+    "JER-005",
+    "JER-006",
+    "JER-007",
+    "JER-008",
+    "JER-009",
+    "JER-010",
+    "JER-011",
+    "JER-012",
+    "JER-013",
+    "JER-014",
+    "JER-015",
+    "JER-016",
+    "JER-017",
+    "JER-018",
+    "JER-019",
+    "JER-020",
+    "JER-021",
+    "JER-022",
+    "JER-023",
+    "JER-024",
+    "JER-025",
+    "JER-026",
+    "JER-027",
+    "JER-028",
+    "JER-029",
+    "JER-030",
+    "JER-031",
+    "JER-032",
+    "JER-033",
+    "JER-034",
+    "JER-035",
+    "JER-036",
+    "JER-037",
+    "JER-038",
+    "JER-039",
+    "JER-040",
+    "JER-041",
+    "JER-042",
+    "JER-043",
+    "JER-044",
+    "JER-045",
+    "JER-046",
+    "JER-047",
+    "JER-048",
+    "JER-049",
+    "JER-050",
+    "JER-051",
+    "JER-052"
+   ]
+  },
+  "LAM": {
+   "header": "headers/LAM.usfm",
+   "chapters": [
+    "LAM-001",
+    "LAM-002",
+    "LAM-003",
+    "LAM-004",
+    "LAM-005"
+   ]
+  },
+  "EZK": {
+   "header": "headers/EZK.usfm",
+   "chapters": [
+    "EZK-001",
+    "EZK-002",
+    "EZK-003",
+    "EZK-004",
+    "EZK-005",
+    "EZK-006",
+    "EZK-007",
+    "EZK-008",
+    "EZK-009",
+    "EZK-010",
+    "EZK-011",
+    "EZK-012",
+    "EZK-013",
+    "EZK-014",
+    "EZK-015",
+    "EZK-016",
+    "EZK-017",
+    "EZK-018",
+    "EZK-019",
+    "EZK-020",
+    "EZK-021",
+    "EZK-022",
+    "EZK-023",
+    "EZK-024",
+    "EZK-025",
+    "EZK-026",
+    "EZK-027",
+    "EZK-028",
+    "EZK-029",
+    "EZK-030",
+    "EZK-031",
+    "EZK-032",
+    "EZK-033",
+    "EZK-034",
+    "EZK-035",
+    "EZK-036",
+    "EZK-037",
+    "EZK-038",
+    "EZK-039",
+    "EZK-040",
+    "EZK-041",
+    "EZK-042",
+    "EZK-043",
+    "EZK-044",
+    "EZK-045",
+    "EZK-046",
+    "EZK-047",
+    "EZK-048"
+   ]
+  },
+  "HOS": {
+   "header": "headers/HOS.usfm",
+   "chapters": [
+    "HOS-001",
+    "HOS-002",
+    "HOS-003",
+    "HOS-004",
+    "HOS-005",
+    "HOS-006",
+    "HOS-007",
+    "HOS-008",
+    "HOS-009",
+    "HOS-010",
+    "HOS-011",
+    "HOS-012",
+    "HOS-013",
+    "HOS-014"
+   ]
+  },
+  "JOL": {
+   "header": "headers/JOL.usfm",
+   "chapters": [
+    "JOL-001",
+    "JOL-002",
+    "JOL-003",
+    "JOL-004"
+   ]
+  },
+  "AMO": {
+   "header": "headers/AMO.usfm",
+   "chapters": [
+    "AMO-001",
+    "AMO-002",
+    "AMO-003",
+    "AMO-004",
+    "AMO-005",
+    "AMO-006",
+    "AMO-007",
+    "AMO-008",
+    "AMO-009"
+   ]
+  },
+  "OBA": {
+   "header": "headers/OBA.usfm",
+   "chapters": [
+    "OBA-001"
+   ]
+  },
+  "JON": {
+   "header": "headers/JON.usfm",
+   "chapters": [
+    "JON-001",
+    "JON-002",
+    "JON-003",
+    "JON-004"
+   ]
+  },
+  "MIC": {
+   "header": "headers/MIC.usfm",
+   "chapters": [
+    "MIC-001",
+    "MIC-002",
+    "MIC-003",
+    "MIC-004",
+    "MIC-005",
+    "MIC-006",
+    "MIC-007"
+   ]
+  },
+  "NAM": {
+   "header": "headers/NAM.usfm",
+   "chapters": [
+    "NAM-001",
+    "NAM-002",
+    "NAM-003"
+   ]
+  },
+  "HAB": {
+   "header": "headers/HAB.usfm",
+   "chapters": [
+    "HAB-001",
+    "HAB-002",
+    "HAB-003"
+   ]
+  },
+  "ZEP": {
+   "header": "headers/ZEP.usfm",
+   "chapters": [
+    "ZEP-001",
+    "ZEP-002",
+    "ZEP-003"
+   ]
+  },
+  "HAG": {
+   "header": "headers/HAG.usfm",
+   "chapters": [
+    "HAG-001",
+    "HAG-002"
+   ]
+  },
+  "ZEC": {
+   "header": "headers/ZEC.usfm",
+   "chapters": [
+    "ZEC-001",
+    "ZEC-002",
+    "ZEC-003",
+    "ZEC-004",
+    "ZEC-005",
+    "ZEC-006",
+    "ZEC-007",
+    "ZEC-008",
+    "ZEC-009",
+    "ZEC-010",
+    "ZEC-011",
+    "ZEC-012",
+    "ZEC-013",
+    "ZEC-014"
+   ]
+  },
+  "MAL": {
+   "header": "headers/MAL.usfm",
+   "chapters": [
+    "MAL-001",
+    "MAL-002",
+    "MAL-003"
+   ]
+  },
+  "TOB": {
+   "header": "headers/TOB.usfm",
+   "chapters": [
+    "TOB-001",
+    "TOB-002",
+    "TOB-003",
+    "TOB-004",
+    "TOB-005",
+    "TOB-006",
+    "TOB-007",
+    "TOB-008",
+    "TOB-009",
+    "TOB-010",
+    "TOB-011",
+    "TOB-012",
+    "TOB-013",
+    "TOB-014"
+   ]
+  },
+  "JDT": {
+   "header": "headers/JDT.usfm",
+   "chapters": [
+    "JDT-001",
+    "JDT-002",
+    "JDT-003",
+    "JDT-004",
+    "JDT-005",
+    "JDT-006",
+    "JDT-007",
+    "JDT-008",
+    "JDT-009",
+    "JDT-010",
+    "JDT-011",
+    "JDT-012",
+    "JDT-013",
+    "JDT-014",
+    "JDT-015",
+    "JDT-016"
+   ]
+  },
+  "ESG": {
+   "header": "headers/ESG.usfm",
+   "chapters": [
+    "ESG-001",
+    "ESG-002",
+    "ESG-003",
+    "ESG-004",
+    "ESG-005",
+    "ESG-006",
+    "ESG-007",
+    "ESG-008",
+    "ESG-009",
+    "ESG-010"
+   ]
+  },
+  "WIS": {
+   "header": "headers/WIS.usfm",
+   "chapters": [
+    "WIS-001",
+    "WIS-002",
+    "WIS-003",
+    "WIS-004",
+    "WIS-005",
+    "WIS-006",
+    "WIS-007",
+    "WIS-008",
+    "WIS-009",
+    "WIS-010",
+    "WIS-011",
+    "WIS-012",
+    "WIS-013",
+    "WIS-014",
+    "WIS-015",
+    "WIS-016",
+    "WIS-017",
+    "WIS-018",
+    "WIS-019"
+   ]
+  },
+  "SIR": {
+   "header": "headers/SIR.usfm",
+   "chapters": [
+    "SIR-001",
+    "SIR-002",
+    "SIR-003",
+    "SIR-004",
+    "SIR-005",
+    "SIR-006",
+    "SIR-007",
+    "SIR-008",
+    "SIR-009",
+    "SIR-010",
+    "SIR-011",
+    "SIR-012",
+    "SIR-013",
+    "SIR-014",
+    "SIR-015",
+    "SIR-016",
+    "SIR-017",
+    "SIR-018",
+    "SIR-019",
+    "SIR-020",
+    "SIR-021",
+    "SIR-022",
+    "SIR-023",
+    "SIR-024",
+    "SIR-025",
+    "SIR-026",
+    "SIR-027",
+    "SIR-028",
+    "SIR-029",
+    "SIR-030",
+    "SIR-031",
+    "SIR-032",
+    "SIR-033",
+    "SIR-034",
+    "SIR-035",
+    "SIR-036",
+    "SIR-037",
+    "SIR-038",
+    "SIR-039",
+    "SIR-040",
+    "SIR-041",
+    "SIR-042",
+    "SIR-043",
+    "SIR-044",
+    "SIR-045",
+    "SIR-046",
+    "SIR-047",
+    "SIR-048",
+    "SIR-049",
+    "SIR-050",
+    "SIR-051"
+   ]
+  },
+  "BAR": {
+   "header": "headers/BAR.usfm",
+   "chapters": [
+    "BAR-001",
+    "BAR-002",
+    "BAR-003",
+    "BAR-004",
+    "BAR-005"
+   ]
+  },
+  "LJE": {
+   "header": "headers/LJE.usfm",
+   "chapters": [
+    "LJE-001"
+   ]
+  },
+  "SUS": {
+   "header": "headers/SUS.usfm",
+   "chapters": [
+    "SUS-001"
+   ]
+  },
+  "BEL": {
+   "header": "headers/BEL.usfm",
+   "chapters": [
+    "BEL-001"
+   ]
+  },
+  "1MA": {
+   "header": "headers/1MA.usfm",
+   "chapters": [
+    "1MA-001",
+    "1MA-002",
+    "1MA-003",
+    "1MA-004",
+    "1MA-005",
+    "1MA-006",
+    "1MA-007",
+    "1MA-008",
+    "1MA-009",
+    "1MA-010",
+    "1MA-011",
+    "1MA-012",
+    "1MA-013",
+    "1MA-014",
+    "1MA-015",
+    "1MA-016"
+   ]
+  },
+  "2MA": {
+   "header": "headers/2MA.usfm",
+   "chapters": [
+    "2MA-001",
+    "2MA-002",
+    "2MA-003",
+    "2MA-004",
+    "2MA-005",
+    "2MA-006",
+    "2MA-007",
+    "2MA-008",
+    "2MA-009",
+    "2MA-010",
+    "2MA-011",
+    "2MA-012",
+    "2MA-013",
+    "2MA-014",
+    "2MA-015"
+   ]
+  },
+  "1ES": {
+   "header": "headers/1ES.usfm",
+   "chapters": [
+    "1ES-001",
+    "1ES-002",
+    "1ES-003",
+    "1ES-004",
+    "1ES-005",
+    "1ES-006",
+    "1ES-007",
+    "1ES-008",
+    "1ES-009"
+   ]
+  },
+  "MAN": {
+   "header": "headers/MAN.usfm",
+   "chapters": [
+    "MAN-001"
+   ]
+  },
+  "3MA": {
+   "header": "headers/3MA.usfm",
+   "chapters": [
+    "3MA-001",
+    "3MA-002",
+    "3MA-003",
+    "3MA-004",
+    "3MA-005",
+    "3MA-006",
+    "3MA-007"
+   ]
+  },
+  "4MA": {
+   "header": "headers/4MA.usfm",
+   "chapters": [
+    "4MA-001",
+    "4MA-002",
+    "4MA-003",
+    "4MA-004",
+    "4MA-005",
+    "4MA-006",
+    "4MA-007",
+    "4MA-008",
+    "4MA-009",
+    "4MA-010",
+    "4MA-011",
+    "4MA-012",
+    "4MA-013",
+    "4MA-014",
+    "4MA-015",
+    "4MA-016",
+    "4MA-017",
+    "4MA-018"
+   ]
+  },
+  "DAN": {
+   "header": "headers/DAN.usfm",
+   "chapters": [
+    "DAN-001",
+    "DAN-002",
+    "DAN-003",
+    "DAN-004",
+    "DAN-005",
+    "DAN-006",
+    "DAN-007",
+    "DAN-008",
+    "DAN-009",
+    "DAN-010",
+    "DAN-011",
+    "DAN-012"
+   ]
+  },
+  "BAK": {
+   "header": "headers/BAK.usfm",
+   "chapters": [
+    "BAK-001"
+   ]
+  },
+  "OTH": {
+   "header": "headers/OTH.usfm",
+   "chapters": []
+  },
+  "XXA": {
+   "header": "headers/XXA.usfm",
+   "chapters": []
+  }
+ },
+ "chapters": {
+  "GEN-001": {
+   "book": "GEN",
+   "chapter": 1,
+   "path": "chapters/GEN-001.usfm"
+  },
+  "GEN-002": {
+   "book": "GEN",
+   "chapter": 2,
+   "path": "chapters/GEN-002.usfm"
+  },
+  "GEN-003": {
+   "book": "GEN",
+   "chapter": 3,
+   "path": "chapters/GEN-003.usfm"
+  },
+  "GEN-004": {
+   "book": "GEN",
+   "chapter": 4,
+   "path": "chapters/GEN-004.usfm"
+  },
+  "GEN-005": {
+   "book": "GEN",
+   "chapter": 5,
+   "path": "chapters/GEN-005.usfm"
+  },
+  "GEN-006": {
+   "book": "GEN",
+   "chapter": 6,
+   "path": "chapters/GEN-006.usfm"
+  },
+  "GEN-007": {
+   "book": "GEN",
+   "chapter": 7,
+   "path": "chapters/GEN-007.usfm"
+  },
+  "GEN-008": {
+   "book": "GEN",
+   "chapter": 8,
+   "path": "chapters/GEN-008.usfm"
+  },
+  "GEN-009": {
+   "book": "GEN",
+   "chapter": 9,
+   "path": "chapters/GEN-009.usfm"
+  },
+  "GEN-010": {
+   "book": "GEN",
+   "chapter": 10,
+   "path": "chapters/GEN-010.usfm"
+  },
+  "GEN-011": {
+   "book": "GEN",
+   "chapter": 11,
+   "path": "chapters/GEN-011.usfm"
+  },
+  "GEN-012": {
+   "book": "GEN",
+   "chapter": 12,
+   "path": "chapters/GEN-012.usfm"
+  },
+  "GEN-013": {
+   "book": "GEN",
+   "chapter": 13,
+   "path": "chapters/GEN-013.usfm"
+  },
+  "GEN-014": {
+   "book": "GEN",
+   "chapter": 14,
+   "path": "chapters/GEN-014.usfm"
+  },
+  "GEN-015": {
+   "book": "GEN",
+   "chapter": 15,
+   "path": "chapters/GEN-015.usfm"
+  },
+  "GEN-016": {
+   "book": "GEN",
+   "chapter": 16,
+   "path": "chapters/GEN-016.usfm"
+  },
+  "GEN-017": {
+   "book": "GEN",
+   "chapter": 17,
+   "path": "chapters/GEN-017.usfm"
+  },
+  "GEN-018": {
+   "book": "GEN",
+   "chapter": 18,
+   "path": "chapters/GEN-018.usfm"
+  },
+  "GEN-019": {
+   "book": "GEN",
+   "chapter": 19,
+   "path": "chapters/GEN-019.usfm"
+  },
+  "GEN-020": {
+   "book": "GEN",
+   "chapter": 20,
+   "path": "chapters/GEN-020.usfm"
+  },
+  "GEN-021": {
+   "book": "GEN",
+   "chapter": 21,
+   "path": "chapters/GEN-021.usfm"
+  },
+  "GEN-022": {
+   "book": "GEN",
+   "chapter": 22,
+   "path": "chapters/GEN-022.usfm"
+  },
+  "GEN-023": {
+   "book": "GEN",
+   "chapter": 23,
+   "path": "chapters/GEN-023.usfm"
+  },
+  "GEN-024": {
+   "book": "GEN",
+   "chapter": 24,
+   "path": "chapters/GEN-024.usfm"
+  },
+  "GEN-025": {
+   "book": "GEN",
+   "chapter": 25,
+   "path": "chapters/GEN-025.usfm"
+  },
+  "GEN-026": {
+   "book": "GEN",
+   "chapter": 26,
+   "path": "chapters/GEN-026.usfm"
+  },
+  "GEN-027": {
+   "book": "GEN",
+   "chapter": 27,
+   "path": "chapters/GEN-027.usfm"
+  },
+  "GEN-028": {
+   "book": "GEN",
+   "chapter": 28,
+   "path": "chapters/GEN-028.usfm"
+  },
+  "GEN-029": {
+   "book": "GEN",
+   "chapter": 29,
+   "path": "chapters/GEN-029.usfm"
+  },
+  "GEN-030": {
+   "book": "GEN",
+   "chapter": 30,
+   "path": "chapters/GEN-030.usfm"
+  },
+  "GEN-031": {
+   "book": "GEN",
+   "chapter": 31,
+   "path": "chapters/GEN-031.usfm"
+  },
+  "GEN-032": {
+   "book": "GEN",
+   "chapter": 32,
+   "path": "chapters/GEN-032.usfm"
+  },
+  "GEN-033": {
+   "book": "GEN",
+   "chapter": 33,
+   "path": "chapters/GEN-033.usfm"
+  },
+  "GEN-034": {
+   "book": "GEN",
+   "chapter": 34,
+   "path": "chapters/GEN-034.usfm"
+  },
+  "GEN-035": {
+   "book": "GEN",
+   "chapter": 35,
+   "path": "chapters/GEN-035.usfm"
+  },
+  "GEN-036": {
+   "book": "GEN",
+   "chapter": 36,
+   "path": "chapters/GEN-036.usfm"
+  },
+  "GEN-037": {
+   "book": "GEN",
+   "chapter": 37,
+   "path": "chapters/GEN-037.usfm"
+  },
+  "GEN-038": {
+   "book": "GEN",
+   "chapter": 38,
+   "path": "chapters/GEN-038.usfm"
+  },
+  "GEN-039": {
+   "book": "GEN",
+   "chapter": 39,
+   "path": "chapters/GEN-039.usfm"
+  },
+  "GEN-040": {
+   "book": "GEN",
+   "chapter": 40,
+   "path": "chapters/GEN-040.usfm"
+  },
+  "GEN-041": {
+   "book": "GEN",
+   "chapter": 41,
+   "path": "chapters/GEN-041.usfm"
+  },
+  "GEN-042": {
+   "book": "GEN",
+   "chapter": 42,
+   "path": "chapters/GEN-042.usfm"
+  },
+  "GEN-043": {
+   "book": "GEN",
+   "chapter": 43,
+   "path": "chapters/GEN-043.usfm"
+  },
+  "GEN-044": {
+   "book": "GEN",
+   "chapter": 44,
+   "path": "chapters/GEN-044.usfm"
+  },
+  "GEN-045": {
+   "book": "GEN",
+   "chapter": 45,
+   "path": "chapters/GEN-045.usfm"
+  },
+  "GEN-046": {
+   "book": "GEN",
+   "chapter": 46,
+   "path": "chapters/GEN-046.usfm"
+  },
+  "GEN-047": {
+   "book": "GEN",
+   "chapter": 47,
+   "path": "chapters/GEN-047.usfm"
+  },
+  "GEN-048": {
+   "book": "GEN",
+   "chapter": 48,
+   "path": "chapters/GEN-048.usfm"
+  },
+  "GEN-049": {
+   "book": "GEN",
+   "chapter": 49,
+   "path": "chapters/GEN-049.usfm"
+  },
+  "GEN-050": {
+   "book": "GEN",
+   "chapter": 50,
+   "path": "chapters/GEN-050.usfm"
+  },
+  "EXO-001": {
+   "book": "EXO",
+   "chapter": 1,
+   "path": "chapters/EXO-001.usfm"
+  },
+  "EXO-002": {
+   "book": "EXO",
+   "chapter": 2,
+   "path": "chapters/EXO-002.usfm"
+  },
+  "EXO-003": {
+   "book": "EXO",
+   "chapter": 3,
+   "path": "chapters/EXO-003.usfm"
+  },
+  "EXO-004": {
+   "book": "EXO",
+   "chapter": 4,
+   "path": "chapters/EXO-004.usfm"
+  },
+  "EXO-005": {
+   "book": "EXO",
+   "chapter": 5,
+   "path": "chapters/EXO-005.usfm"
+  },
+  "EXO-006": {
+   "book": "EXO",
+   "chapter": 6,
+   "path": "chapters/EXO-006.usfm"
+  },
+  "EXO-007": {
+   "book": "EXO",
+   "chapter": 7,
+   "path": "chapters/EXO-007.usfm"
+  },
+  "EXO-008": {
+   "book": "EXO",
+   "chapter": 8,
+   "path": "chapters/EXO-008.usfm"
+  },
+  "EXO-009": {
+   "book": "EXO",
+   "chapter": 9,
+   "path": "chapters/EXO-009.usfm"
+  },
+  "EXO-010": {
+   "book": "EXO",
+   "chapter": 10,
+   "path": "chapters/EXO-010.usfm"
+  },
+  "EXO-011": {
+   "book": "EXO",
+   "chapter": 11,
+   "path": "chapters/EXO-011.usfm"
+  },
+  "EXO-012": {
+   "book": "EXO",
+   "chapter": 12,
+   "path": "chapters/EXO-012.usfm"
+  },
+  "EXO-013": {
+   "book": "EXO",
+   "chapter": 13,
+   "path": "chapters/EXO-013.usfm"
+  },
+  "EXO-014": {
+   "book": "EXO",
+   "chapter": 14,
+   "path": "chapters/EXO-014.usfm"
+  },
+  "EXO-015": {
+   "book": "EXO",
+   "chapter": 15,
+   "path": "chapters/EXO-015.usfm"
+  },
+  "EXO-016": {
+   "book": "EXO",
+   "chapter": 16,
+   "path": "chapters/EXO-016.usfm"
+  },
+  "EXO-017": {
+   "book": "EXO",
+   "chapter": 17,
+   "path": "chapters/EXO-017.usfm"
+  },
+  "EXO-018": {
+   "book": "EXO",
+   "chapter": 18,
+   "path": "chapters/EXO-018.usfm"
+  },
+  "EXO-019": {
+   "book": "EXO",
+   "chapter": 19,
+   "path": "chapters/EXO-019.usfm"
+  },
+  "EXO-020": {
+   "book": "EXO",
+   "chapter": 20,
+   "path": "chapters/EXO-020.usfm"
+  },
+  "EXO-021": {
+   "book": "EXO",
+   "chapter": 21,
+   "path": "chapters/EXO-021.usfm"
+  },
+  "EXO-022": {
+   "book": "EXO",
+   "chapter": 22,
+   "path": "chapters/EXO-022.usfm"
+  },
+  "EXO-023": {
+   "book": "EXO",
+   "chapter": 23,
+   "path": "chapters/EXO-023.usfm"
+  },
+  "EXO-024": {
+   "book": "EXO",
+   "chapter": 24,
+   "path": "chapters/EXO-024.usfm"
+  },
+  "EXO-025": {
+   "book": "EXO",
+   "chapter": 25,
+   "path": "chapters/EXO-025.usfm"
+  },
+  "EXO-026": {
+   "book": "EXO",
+   "chapter": 26,
+   "path": "chapters/EXO-026.usfm"
+  },
+  "EXO-027": {
+   "book": "EXO",
+   "chapter": 27,
+   "path": "chapters/EXO-027.usfm"
+  },
+  "EXO-028": {
+   "book": "EXO",
+   "chapter": 28,
+   "path": "chapters/EXO-028.usfm"
+  },
+  "EXO-029": {
+   "book": "EXO",
+   "chapter": 29,
+   "path": "chapters/EXO-029.usfm"
+  },
+  "EXO-030": {
+   "book": "EXO",
+   "chapter": 30,
+   "path": "chapters/EXO-030.usfm"
+  },
+  "EXO-031": {
+   "book": "EXO",
+   "chapter": 31,
+   "path": "chapters/EXO-031.usfm"
+  },
+  "EXO-032": {
+   "book": "EXO",
+   "chapter": 32,
+   "path": "chapters/EXO-032.usfm"
+  },
+  "EXO-033": {
+   "book": "EXO",
+   "chapter": 33,
+   "path": "chapters/EXO-033.usfm"
+  },
+  "EXO-034": {
+   "book": "EXO",
+   "chapter": 34,
+   "path": "chapters/EXO-034.usfm"
+  },
+  "EXO-035": {
+   "book": "EXO",
+   "chapter": 35,
+   "path": "chapters/EXO-035.usfm"
+  },
+  "EXO-036": {
+   "book": "EXO",
+   "chapter": 36,
+   "path": "chapters/EXO-036.usfm"
+  },
+  "EXO-037": {
+   "book": "EXO",
+   "chapter": 37,
+   "path": "chapters/EXO-037.usfm"
+  },
+  "EXO-038": {
+   "book": "EXO",
+   "chapter": 38,
+   "path": "chapters/EXO-038.usfm"
+  },
+  "EXO-039": {
+   "book": "EXO",
+   "chapter": 39,
+   "path": "chapters/EXO-039.usfm"
+  },
+  "EXO-040": {
+   "book": "EXO",
+   "chapter": 40,
+   "path": "chapters/EXO-040.usfm"
+  },
+  "LEV-001": {
+   "book": "LEV",
+   "chapter": 1,
+   "path": "chapters/LEV-001.usfm"
+  },
+  "LEV-002": {
+   "book": "LEV",
+   "chapter": 2,
+   "path": "chapters/LEV-002.usfm"
+  },
+  "LEV-003": {
+   "book": "LEV",
+   "chapter": 3,
+   "path": "chapters/LEV-003.usfm"
+  },
+  "LEV-004": {
+   "book": "LEV",
+   "chapter": 4,
+   "path": "chapters/LEV-004.usfm"
+  },
+  "LEV-005": {
+   "book": "LEV",
+   "chapter": 5,
+   "path": "chapters/LEV-005.usfm"
+  },
+  "LEV-006": {
+   "book": "LEV",
+   "chapter": 6,
+   "path": "chapters/LEV-006.usfm"
+  },
+  "LEV-007": {
+   "book": "LEV",
+   "chapter": 7,
+   "path": "chapters/LEV-007.usfm"
+  },
+  "LEV-008": {
+   "book": "LEV",
+   "chapter": 8,
+   "path": "chapters/LEV-008.usfm"
+  },
+  "LEV-009": {
+   "book": "LEV",
+   "chapter": 9,
+   "path": "chapters/LEV-009.usfm"
+  },
+  "LEV-010": {
+   "book": "LEV",
+   "chapter": 10,
+   "path": "chapters/LEV-010.usfm"
+  },
+  "LEV-011": {
+   "book": "LEV",
+   "chapter": 11,
+   "path": "chapters/LEV-011.usfm"
+  },
+  "LEV-012": {
+   "book": "LEV",
+   "chapter": 12,
+   "path": "chapters/LEV-012.usfm"
+  },
+  "LEV-013": {
+   "book": "LEV",
+   "chapter": 13,
+   "path": "chapters/LEV-013.usfm"
+  },
+  "LEV-014": {
+   "book": "LEV",
+   "chapter": 14,
+   "path": "chapters/LEV-014.usfm"
+  },
+  "LEV-015": {
+   "book": "LEV",
+   "chapter": 15,
+   "path": "chapters/LEV-015.usfm"
+  },
+  "LEV-016": {
+   "book": "LEV",
+   "chapter": 16,
+   "path": "chapters/LEV-016.usfm"
+  },
+  "LEV-017": {
+   "book": "LEV",
+   "chapter": 17,
+   "path": "chapters/LEV-017.usfm"
+  },
+  "LEV-018": {
+   "book": "LEV",
+   "chapter": 18,
+   "path": "chapters/LEV-018.usfm"
+  },
+  "LEV-019": {
+   "book": "LEV",
+   "chapter": 19,
+   "path": "chapters/LEV-019.usfm"
+  },
+  "LEV-020": {
+   "book": "LEV",
+   "chapter": 20,
+   "path": "chapters/LEV-020.usfm"
+  },
+  "LEV-021": {
+   "book": "LEV",
+   "chapter": 21,
+   "path": "chapters/LEV-021.usfm"
+  },
+  "LEV-022": {
+   "book": "LEV",
+   "chapter": 22,
+   "path": "chapters/LEV-022.usfm"
+  },
+  "LEV-023": {
+   "book": "LEV",
+   "chapter": 23,
+   "path": "chapters/LEV-023.usfm"
+  },
+  "LEV-024": {
+   "book": "LEV",
+   "chapter": 24,
+   "path": "chapters/LEV-024.usfm"
+  },
+  "LEV-025": {
+   "book": "LEV",
+   "chapter": 25,
+   "path": "chapters/LEV-025.usfm"
+  },
+  "LEV-026": {
+   "book": "LEV",
+   "chapter": 26,
+   "path": "chapters/LEV-026.usfm"
+  },
+  "LEV-027": {
+   "book": "LEV",
+   "chapter": 27,
+   "path": "chapters/LEV-027.usfm"
+  },
+  "NUM-001": {
+   "book": "NUM",
+   "chapter": 1,
+   "path": "chapters/NUM-001.usfm"
+  },
+  "NUM-002": {
+   "book": "NUM",
+   "chapter": 2,
+   "path": "chapters/NUM-002.usfm"
+  },
+  "NUM-003": {
+   "book": "NUM",
+   "chapter": 3,
+   "path": "chapters/NUM-003.usfm"
+  },
+  "NUM-004": {
+   "book": "NUM",
+   "chapter": 4,
+   "path": "chapters/NUM-004.usfm"
+  },
+  "NUM-005": {
+   "book": "NUM",
+   "chapter": 5,
+   "path": "chapters/NUM-005.usfm"
+  },
+  "NUM-006": {
+   "book": "NUM",
+   "chapter": 6,
+   "path": "chapters/NUM-006.usfm"
+  },
+  "NUM-007": {
+   "book": "NUM",
+   "chapter": 7,
+   "path": "chapters/NUM-007.usfm"
+  },
+  "NUM-008": {
+   "book": "NUM",
+   "chapter": 8,
+   "path": "chapters/NUM-008.usfm"
+  },
+  "NUM-009": {
+   "book": "NUM",
+   "chapter": 9,
+   "path": "chapters/NUM-009.usfm"
+  },
+  "NUM-010": {
+   "book": "NUM",
+   "chapter": 10,
+   "path": "chapters/NUM-010.usfm"
+  },
+  "NUM-011": {
+   "book": "NUM",
+   "chapter": 11,
+   "path": "chapters/NUM-011.usfm"
+  },
+  "NUM-012": {
+   "book": "NUM",
+   "chapter": 12,
+   "path": "chapters/NUM-012.usfm"
+  },
+  "NUM-013": {
+   "book": "NUM",
+   "chapter": 13,
+   "path": "chapters/NUM-013.usfm"
+  },
+  "NUM-014": {
+   "book": "NUM",
+   "chapter": 14,
+   "path": "chapters/NUM-014.usfm"
+  },
+  "NUM-015": {
+   "book": "NUM",
+   "chapter": 15,
+   "path": "chapters/NUM-015.usfm"
+  },
+  "NUM-016": {
+   "book": "NUM",
+   "chapter": 16,
+   "path": "chapters/NUM-016.usfm"
+  },
+  "NUM-017": {
+   "book": "NUM",
+   "chapter": 17,
+   "path": "chapters/NUM-017.usfm"
+  },
+  "NUM-018": {
+   "book": "NUM",
+   "chapter": 18,
+   "path": "chapters/NUM-018.usfm"
+  },
+  "NUM-019": {
+   "book": "NUM",
+   "chapter": 19,
+   "path": "chapters/NUM-019.usfm"
+  },
+  "NUM-020": {
+   "book": "NUM",
+   "chapter": 20,
+   "path": "chapters/NUM-020.usfm"
+  },
+  "NUM-021": {
+   "book": "NUM",
+   "chapter": 21,
+   "path": "chapters/NUM-021.usfm"
+  },
+  "NUM-022": {
+   "book": "NUM",
+   "chapter": 22,
+   "path": "chapters/NUM-022.usfm"
+  },
+  "NUM-023": {
+   "book": "NUM",
+   "chapter": 23,
+   "path": "chapters/NUM-023.usfm"
+  },
+  "NUM-024": {
+   "book": "NUM",
+   "chapter": 24,
+   "path": "chapters/NUM-024.usfm"
+  },
+  "NUM-025": {
+   "book": "NUM",
+   "chapter": 25,
+   "path": "chapters/NUM-025.usfm"
+  },
+  "NUM-026": {
+   "book": "NUM",
+   "chapter": 26,
+   "path": "chapters/NUM-026.usfm"
+  },
+  "NUM-027": {
+   "book": "NUM",
+   "chapter": 27,
+   "path": "chapters/NUM-027.usfm"
+  },
+  "NUM-028": {
+   "book": "NUM",
+   "chapter": 28,
+   "path": "chapters/NUM-028.usfm"
+  },
+  "NUM-029": {
+   "book": "NUM",
+   "chapter": 29,
+   "path": "chapters/NUM-029.usfm"
+  },
+  "NUM-030": {
+   "book": "NUM",
+   "chapter": 30,
+   "path": "chapters/NUM-030.usfm"
+  },
+  "NUM-031": {
+   "book": "NUM",
+   "chapter": 31,
+   "path": "chapters/NUM-031.usfm"
+  },
+  "NUM-032": {
+   "book": "NUM",
+   "chapter": 32,
+   "path": "chapters/NUM-032.usfm"
+  },
+  "NUM-033": {
+   "book": "NUM",
+   "chapter": 33,
+   "path": "chapters/NUM-033.usfm"
+  },
+  "NUM-034": {
+   "book": "NUM",
+   "chapter": 34,
+   "path": "chapters/NUM-034.usfm"
+  },
+  "NUM-035": {
+   "book": "NUM",
+   "chapter": 35,
+   "path": "chapters/NUM-035.usfm"
+  },
+  "NUM-036": {
+   "book": "NUM",
+   "chapter": 36,
+   "path": "chapters/NUM-036.usfm"
+  },
+  "DEU-001": {
+   "book": "DEU",
+   "chapter": 1,
+   "path": "chapters/DEU-001.usfm"
+  },
+  "DEU-002": {
+   "book": "DEU",
+   "chapter": 2,
+   "path": "chapters/DEU-002.usfm"
+  },
+  "DEU-003": {
+   "book": "DEU",
+   "chapter": 3,
+   "path": "chapters/DEU-003.usfm"
+  },
+  "DEU-004": {
+   "book": "DEU",
+   "chapter": 4,
+   "path": "chapters/DEU-004.usfm"
+  },
+  "DEU-005": {
+   "book": "DEU",
+   "chapter": 5,
+   "path": "chapters/DEU-005.usfm"
+  },
+  "DEU-006": {
+   "book": "DEU",
+   "chapter": 6,
+   "path": "chapters/DEU-006.usfm"
+  },
+  "DEU-007": {
+   "book": "DEU",
+   "chapter": 7,
+   "path": "chapters/DEU-007.usfm"
+  },
+  "DEU-008": {
+   "book": "DEU",
+   "chapter": 8,
+   "path": "chapters/DEU-008.usfm"
+  },
+  "DEU-009": {
+   "book": "DEU",
+   "chapter": 9,
+   "path": "chapters/DEU-009.usfm"
+  },
+  "DEU-010": {
+   "book": "DEU",
+   "chapter": 10,
+   "path": "chapters/DEU-010.usfm"
+  },
+  "DEU-011": {
+   "book": "DEU",
+   "chapter": 11,
+   "path": "chapters/DEU-011.usfm"
+  },
+  "DEU-012": {
+   "book": "DEU",
+   "chapter": 12,
+   "path": "chapters/DEU-012.usfm"
+  },
+  "DEU-013": {
+   "book": "DEU",
+   "chapter": 13,
+   "path": "chapters/DEU-013.usfm"
+  },
+  "DEU-014": {
+   "book": "DEU",
+   "chapter": 14,
+   "path": "chapters/DEU-014.usfm"
+  },
+  "DEU-015": {
+   "book": "DEU",
+   "chapter": 15,
+   "path": "chapters/DEU-015.usfm"
+  },
+  "DEU-016": {
+   "book": "DEU",
+   "chapter": 16,
+   "path": "chapters/DEU-016.usfm"
+  },
+  "DEU-017": {
+   "book": "DEU",
+   "chapter": 17,
+   "path": "chapters/DEU-017.usfm"
+  },
+  "DEU-018": {
+   "book": "DEU",
+   "chapter": 18,
+   "path": "chapters/DEU-018.usfm"
+  },
+  "DEU-019": {
+   "book": "DEU",
+   "chapter": 19,
+   "path": "chapters/DEU-019.usfm"
+  },
+  "DEU-020": {
+   "book": "DEU",
+   "chapter": 20,
+   "path": "chapters/DEU-020.usfm"
+  },
+  "DEU-021": {
+   "book": "DEU",
+   "chapter": 21,
+   "path": "chapters/DEU-021.usfm"
+  },
+  "DEU-022": {
+   "book": "DEU",
+   "chapter": 22,
+   "path": "chapters/DEU-022.usfm"
+  },
+  "DEU-023": {
+   "book": "DEU",
+   "chapter": 23,
+   "path": "chapters/DEU-023.usfm"
+  },
+  "DEU-024": {
+   "book": "DEU",
+   "chapter": 24,
+   "path": "chapters/DEU-024.usfm"
+  },
+  "DEU-025": {
+   "book": "DEU",
+   "chapter": 25,
+   "path": "chapters/DEU-025.usfm"
+  },
+  "DEU-026": {
+   "book": "DEU",
+   "chapter": 26,
+   "path": "chapters/DEU-026.usfm"
+  },
+  "DEU-027": {
+   "book": "DEU",
+   "chapter": 27,
+   "path": "chapters/DEU-027.usfm"
+  },
+  "DEU-028": {
+   "book": "DEU",
+   "chapter": 28,
+   "path": "chapters/DEU-028.usfm"
+  },
+  "DEU-029": {
+   "book": "DEU",
+   "chapter": 29,
+   "path": "chapters/DEU-029.usfm"
+  },
+  "DEU-030": {
+   "book": "DEU",
+   "chapter": 30,
+   "path": "chapters/DEU-030.usfm"
+  },
+  "DEU-031": {
+   "book": "DEU",
+   "chapter": 31,
+   "path": "chapters/DEU-031.usfm"
+  },
+  "DEU-032": {
+   "book": "DEU",
+   "chapter": 32,
+   "path": "chapters/DEU-032.usfm"
+  },
+  "DEU-033": {
+   "book": "DEU",
+   "chapter": 33,
+   "path": "chapters/DEU-033.usfm"
+  },
+  "DEU-034": {
+   "book": "DEU",
+   "chapter": 34,
+   "path": "chapters/DEU-034.usfm"
+  },
+  "JOS-001": {
+   "book": "JOS",
+   "chapter": 1,
+   "path": "chapters/JOS-001.usfm"
+  },
+  "JOS-002": {
+   "book": "JOS",
+   "chapter": 2,
+   "path": "chapters/JOS-002.usfm"
+  },
+  "JOS-003": {
+   "book": "JOS",
+   "chapter": 3,
+   "path": "chapters/JOS-003.usfm"
+  },
+  "JOS-004": {
+   "book": "JOS",
+   "chapter": 4,
+   "path": "chapters/JOS-004.usfm"
+  },
+  "JOS-005": {
+   "book": "JOS",
+   "chapter": 5,
+   "path": "chapters/JOS-005.usfm"
+  },
+  "JOS-006": {
+   "book": "JOS",
+   "chapter": 6,
+   "path": "chapters/JOS-006.usfm"
+  },
+  "JOS-007": {
+   "book": "JOS",
+   "chapter": 7,
+   "path": "chapters/JOS-007.usfm"
+  },
+  "JOS-008": {
+   "book": "JOS",
+   "chapter": 8,
+   "path": "chapters/JOS-008.usfm"
+  },
+  "JOS-009": {
+   "book": "JOS",
+   "chapter": 9,
+   "path": "chapters/JOS-009.usfm"
+  },
+  "JOS-010": {
+   "book": "JOS",
+   "chapter": 10,
+   "path": "chapters/JOS-010.usfm"
+  },
+  "JOS-011": {
+   "book": "JOS",
+   "chapter": 11,
+   "path": "chapters/JOS-011.usfm"
+  },
+  "JOS-012": {
+   "book": "JOS",
+   "chapter": 12,
+   "path": "chapters/JOS-012.usfm"
+  },
+  "JOS-013": {
+   "book": "JOS",
+   "chapter": 13,
+   "path": "chapters/JOS-013.usfm"
+  },
+  "JOS-014": {
+   "book": "JOS",
+   "chapter": 14,
+   "path": "chapters/JOS-014.usfm"
+  },
+  "JOS-015": {
+   "book": "JOS",
+   "chapter": 15,
+   "path": "chapters/JOS-015.usfm"
+  },
+  "JOS-016": {
+   "book": "JOS",
+   "chapter": 16,
+   "path": "chapters/JOS-016.usfm"
+  },
+  "JOS-017": {
+   "book": "JOS",
+   "chapter": 17,
+   "path": "chapters/JOS-017.usfm"
+  },
+  "JOS-018": {
+   "book": "JOS",
+   "chapter": 18,
+   "path": "chapters/JOS-018.usfm"
+  },
+  "JOS-019": {
+   "book": "JOS",
+   "chapter": 19,
+   "path": "chapters/JOS-019.usfm"
+  },
+  "JOS-020": {
+   "book": "JOS",
+   "chapter": 20,
+   "path": "chapters/JOS-020.usfm"
+  },
+  "JOS-021": {
+   "book": "JOS",
+   "chapter": 21,
+   "path": "chapters/JOS-021.usfm"
+  },
+  "JOS-022": {
+   "book": "JOS",
+   "chapter": 22,
+   "path": "chapters/JOS-022.usfm"
+  },
+  "JOS-023": {
+   "book": "JOS",
+   "chapter": 23,
+   "path": "chapters/JOS-023.usfm"
+  },
+  "JOS-024": {
+   "book": "JOS",
+   "chapter": 24,
+   "path": "chapters/JOS-024.usfm"
+  },
+  "JDG-001": {
+   "book": "JDG",
+   "chapter": 1,
+   "path": "chapters/JDG-001.usfm"
+  },
+  "JDG-002": {
+   "book": "JDG",
+   "chapter": 2,
+   "path": "chapters/JDG-002.usfm"
+  },
+  "JDG-003": {
+   "book": "JDG",
+   "chapter": 3,
+   "path": "chapters/JDG-003.usfm"
+  },
+  "JDG-004": {
+   "book": "JDG",
+   "chapter": 4,
+   "path": "chapters/JDG-004.usfm"
+  },
+  "JDG-005": {
+   "book": "JDG",
+   "chapter": 5,
+   "path": "chapters/JDG-005.usfm"
+  },
+  "JDG-006": {
+   "book": "JDG",
+   "chapter": 6,
+   "path": "chapters/JDG-006.usfm"
+  },
+  "JDG-007": {
+   "book": "JDG",
+   "chapter": 7,
+   "path": "chapters/JDG-007.usfm"
+  },
+  "JDG-008": {
+   "book": "JDG",
+   "chapter": 8,
+   "path": "chapters/JDG-008.usfm"
+  },
+  "JDG-009": {
+   "book": "JDG",
+   "chapter": 9,
+   "path": "chapters/JDG-009.usfm"
+  },
+  "JDG-010": {
+   "book": "JDG",
+   "chapter": 10,
+   "path": "chapters/JDG-010.usfm"
+  },
+  "JDG-011": {
+   "book": "JDG",
+   "chapter": 11,
+   "path": "chapters/JDG-011.usfm"
+  },
+  "JDG-012": {
+   "book": "JDG",
+   "chapter": 12,
+   "path": "chapters/JDG-012.usfm"
+  },
+  "JDG-013": {
+   "book": "JDG",
+   "chapter": 13,
+   "path": "chapters/JDG-013.usfm"
+  },
+  "JDG-014": {
+   "book": "JDG",
+   "chapter": 14,
+   "path": "chapters/JDG-014.usfm"
+  },
+  "JDG-015": {
+   "book": "JDG",
+   "chapter": 15,
+   "path": "chapters/JDG-015.usfm"
+  },
+  "JDG-016": {
+   "book": "JDG",
+   "chapter": 16,
+   "path": "chapters/JDG-016.usfm"
+  },
+  "JDG-017": {
+   "book": "JDG",
+   "chapter": 17,
+   "path": "chapters/JDG-017.usfm"
+  },
+  "JDG-018": {
+   "book": "JDG",
+   "chapter": 18,
+   "path": "chapters/JDG-018.usfm"
+  },
+  "JDG-019": {
+   "book": "JDG",
+   "chapter": 19,
+   "path": "chapters/JDG-019.usfm"
+  },
+  "JDG-020": {
+   "book": "JDG",
+   "chapter": 20,
+   "path": "chapters/JDG-020.usfm"
+  },
+  "JDG-021": {
+   "book": "JDG",
+   "chapter": 21,
+   "path": "chapters/JDG-021.usfm"
+  },
+  "RUT-001": {
+   "book": "RUT",
+   "chapter": 1,
+   "path": "chapters/RUT-001.usfm"
+  },
+  "RUT-002": {
+   "book": "RUT",
+   "chapter": 2,
+   "path": "chapters/RUT-002.usfm"
+  },
+  "RUT-003": {
+   "book": "RUT",
+   "chapter": 3,
+   "path": "chapters/RUT-003.usfm"
+  },
+  "RUT-004": {
+   "book": "RUT",
+   "chapter": 4,
+   "path": "chapters/RUT-004.usfm"
+  },
+  "1SA-001": {
+   "book": "1SA",
+   "chapter": 1,
+   "path": "chapters/1SA-001.usfm"
+  },
+  "1SA-002": {
+   "book": "1SA",
+   "chapter": 2,
+   "path": "chapters/1SA-002.usfm"
+  },
+  "1SA-003": {
+   "book": "1SA",
+   "chapter": 3,
+   "path": "chapters/1SA-003.usfm"
+  },
+  "1SA-004": {
+   "book": "1SA",
+   "chapter": 4,
+   "path": "chapters/1SA-004.usfm"
+  },
+  "1SA-005": {
+   "book": "1SA",
+   "chapter": 5,
+   "path": "chapters/1SA-005.usfm"
+  },
+  "1SA-006": {
+   "book": "1SA",
+   "chapter": 6,
+   "path": "chapters/1SA-006.usfm"
+  },
+  "1SA-007": {
+   "book": "1SA",
+   "chapter": 7,
+   "path": "chapters/1SA-007.usfm"
+  },
+  "1SA-008": {
+   "book": "1SA",
+   "chapter": 8,
+   "path": "chapters/1SA-008.usfm"
+  },
+  "1SA-009": {
+   "book": "1SA",
+   "chapter": 9,
+   "path": "chapters/1SA-009.usfm"
+  },
+  "1SA-010": {
+   "book": "1SA",
+   "chapter": 10,
+   "path": "chapters/1SA-010.usfm"
+  },
+  "1SA-011": {
+   "book": "1SA",
+   "chapter": 11,
+   "path": "chapters/1SA-011.usfm"
+  },
+  "1SA-012": {
+   "book": "1SA",
+   "chapter": 12,
+   "path": "chapters/1SA-012.usfm"
+  },
+  "1SA-013": {
+   "book": "1SA",
+   "chapter": 13,
+   "path": "chapters/1SA-013.usfm"
+  },
+  "1SA-014": {
+   "book": "1SA",
+   "chapter": 14,
+   "path": "chapters/1SA-014.usfm"
+  },
+  "1SA-015": {
+   "book": "1SA",
+   "chapter": 15,
+   "path": "chapters/1SA-015.usfm"
+  },
+  "1SA-016": {
+   "book": "1SA",
+   "chapter": 16,
+   "path": "chapters/1SA-016.usfm"
+  },
+  "1SA-017": {
+   "book": "1SA",
+   "chapter": 17,
+   "path": "chapters/1SA-017.usfm"
+  },
+  "1SA-018": {
+   "book": "1SA",
+   "chapter": 18,
+   "path": "chapters/1SA-018.usfm"
+  },
+  "1SA-019": {
+   "book": "1SA",
+   "chapter": 19,
+   "path": "chapters/1SA-019.usfm"
+  },
+  "1SA-020": {
+   "book": "1SA",
+   "chapter": 20,
+   "path": "chapters/1SA-020.usfm"
+  },
+  "1SA-021": {
+   "book": "1SA",
+   "chapter": 21,
+   "path": "chapters/1SA-021.usfm"
+  },
+  "1SA-022": {
+   "book": "1SA",
+   "chapter": 22,
+   "path": "chapters/1SA-022.usfm"
+  },
+  "1SA-023": {
+   "book": "1SA",
+   "chapter": 23,
+   "path": "chapters/1SA-023.usfm"
+  },
+  "1SA-024": {
+   "book": "1SA",
+   "chapter": 24,
+   "path": "chapters/1SA-024.usfm"
+  },
+  "1SA-025": {
+   "book": "1SA",
+   "chapter": 25,
+   "path": "chapters/1SA-025.usfm"
+  },
+  "1SA-026": {
+   "book": "1SA",
+   "chapter": 26,
+   "path": "chapters/1SA-026.usfm"
+  },
+  "1SA-027": {
+   "book": "1SA",
+   "chapter": 27,
+   "path": "chapters/1SA-027.usfm"
+  },
+  "1SA-028": {
+   "book": "1SA",
+   "chapter": 28,
+   "path": "chapters/1SA-028.usfm"
+  },
+  "1SA-029": {
+   "book": "1SA",
+   "chapter": 29,
+   "path": "chapters/1SA-029.usfm"
+  },
+  "1SA-030": {
+   "book": "1SA",
+   "chapter": 30,
+   "path": "chapters/1SA-030.usfm"
+  },
+  "1SA-031": {
+   "book": "1SA",
+   "chapter": 31,
+   "path": "chapters/1SA-031.usfm"
+  },
+  "2SA-001": {
+   "book": "2SA",
+   "chapter": 1,
+   "path": "chapters/2SA-001.usfm"
+  },
+  "2SA-002": {
+   "book": "2SA",
+   "chapter": 2,
+   "path": "chapters/2SA-002.usfm"
+  },
+  "2SA-003": {
+   "book": "2SA",
+   "chapter": 3,
+   "path": "chapters/2SA-003.usfm"
+  },
+  "2SA-004": {
+   "book": "2SA",
+   "chapter": 4,
+   "path": "chapters/2SA-004.usfm"
+  },
+  "2SA-005": {
+   "book": "2SA",
+   "chapter": 5,
+   "path": "chapters/2SA-005.usfm"
+  },
+  "2SA-006": {
+   "book": "2SA",
+   "chapter": 6,
+   "path": "chapters/2SA-006.usfm"
+  },
+  "2SA-007": {
+   "book": "2SA",
+   "chapter": 7,
+   "path": "chapters/2SA-007.usfm"
+  },
+  "2SA-008": {
+   "book": "2SA",
+   "chapter": 8,
+   "path": "chapters/2SA-008.usfm"
+  },
+  "2SA-009": {
+   "book": "2SA",
+   "chapter": 9,
+   "path": "chapters/2SA-009.usfm"
+  },
+  "2SA-010": {
+   "book": "2SA",
+   "chapter": 10,
+   "path": "chapters/2SA-010.usfm"
+  },
+  "2SA-011": {
+   "book": "2SA",
+   "chapter": 11,
+   "path": "chapters/2SA-011.usfm"
+  },
+  "2SA-012": {
+   "book": "2SA",
+   "chapter": 12,
+   "path": "chapters/2SA-012.usfm"
+  },
+  "2SA-013": {
+   "book": "2SA",
+   "chapter": 13,
+   "path": "chapters/2SA-013.usfm"
+  },
+  "2SA-014": {
+   "book": "2SA",
+   "chapter": 14,
+   "path": "chapters/2SA-014.usfm"
+  },
+  "2SA-015": {
+   "book": "2SA",
+   "chapter": 15,
+   "path": "chapters/2SA-015.usfm"
+  },
+  "2SA-016": {
+   "book": "2SA",
+   "chapter": 16,
+   "path": "chapters/2SA-016.usfm"
+  },
+  "2SA-017": {
+   "book": "2SA",
+   "chapter": 17,
+   "path": "chapters/2SA-017.usfm"
+  },
+  "2SA-018": {
+   "book": "2SA",
+   "chapter": 18,
+   "path": "chapters/2SA-018.usfm"
+  },
+  "2SA-019": {
+   "book": "2SA",
+   "chapter": 19,
+   "path": "chapters/2SA-019.usfm"
+  },
+  "2SA-020": {
+   "book": "2SA",
+   "chapter": 20,
+   "path": "chapters/2SA-020.usfm"
+  },
+  "2SA-021": {
+   "book": "2SA",
+   "chapter": 21,
+   "path": "chapters/2SA-021.usfm"
+  },
+  "2SA-022": {
+   "book": "2SA",
+   "chapter": 22,
+   "path": "chapters/2SA-022.usfm"
+  },
+  "2SA-023": {
+   "book": "2SA",
+   "chapter": 23,
+   "path": "chapters/2SA-023.usfm"
+  },
+  "2SA-024": {
+   "book": "2SA",
+   "chapter": 24,
+   "path": "chapters/2SA-024.usfm"
+  },
+  "1KI-001": {
+   "book": "1KI",
+   "chapter": 1,
+   "path": "chapters/1KI-001.usfm"
+  },
+  "1KI-002": {
+   "book": "1KI",
+   "chapter": 2,
+   "path": "chapters/1KI-002.usfm"
+  },
+  "1KI-003": {
+   "book": "1KI",
+   "chapter": 3,
+   "path": "chapters/1KI-003.usfm"
+  },
+  "1KI-004": {
+   "book": "1KI",
+   "chapter": 4,
+   "path": "chapters/1KI-004.usfm"
+  },
+  "1KI-005": {
+   "book": "1KI",
+   "chapter": 5,
+   "path": "chapters/1KI-005.usfm"
+  },
+  "1KI-006": {
+   "book": "1KI",
+   "chapter": 6,
+   "path": "chapters/1KI-006.usfm"
+  },
+  "1KI-007": {
+   "book": "1KI",
+   "chapter": 7,
+   "path": "chapters/1KI-007.usfm"
+  },
+  "1KI-008": {
+   "book": "1KI",
+   "chapter": 8,
+   "path": "chapters/1KI-008.usfm"
+  },
+  "1KI-009": {
+   "book": "1KI",
+   "chapter": 9,
+   "path": "chapters/1KI-009.usfm"
+  },
+  "1KI-010": {
+   "book": "1KI",
+   "chapter": 10,
+   "path": "chapters/1KI-010.usfm"
+  },
+  "1KI-011": {
+   "book": "1KI",
+   "chapter": 11,
+   "path": "chapters/1KI-011.usfm"
+  },
+  "1KI-012": {
+   "book": "1KI",
+   "chapter": 12,
+   "path": "chapters/1KI-012.usfm"
+  },
+  "1KI-013": {
+   "book": "1KI",
+   "chapter": 13,
+   "path": "chapters/1KI-013.usfm"
+  },
+  "1KI-014": {
+   "book": "1KI",
+   "chapter": 14,
+   "path": "chapters/1KI-014.usfm"
+  },
+  "1KI-015": {
+   "book": "1KI",
+   "chapter": 15,
+   "path": "chapters/1KI-015.usfm"
+  },
+  "1KI-016": {
+   "book": "1KI",
+   "chapter": 16,
+   "path": "chapters/1KI-016.usfm"
+  },
+  "1KI-017": {
+   "book": "1KI",
+   "chapter": 17,
+   "path": "chapters/1KI-017.usfm"
+  },
+  "1KI-018": {
+   "book": "1KI",
+   "chapter": 18,
+   "path": "chapters/1KI-018.usfm"
+  },
+  "1KI-019": {
+   "book": "1KI",
+   "chapter": 19,
+   "path": "chapters/1KI-019.usfm"
+  },
+  "1KI-020": {
+   "book": "1KI",
+   "chapter": 20,
+   "path": "chapters/1KI-020.usfm"
+  },
+  "1KI-021": {
+   "book": "1KI",
+   "chapter": 21,
+   "path": "chapters/1KI-021.usfm"
+  },
+  "1KI-022": {
+   "book": "1KI",
+   "chapter": 22,
+   "path": "chapters/1KI-022.usfm"
+  },
+  "2KI-001": {
+   "book": "2KI",
+   "chapter": 1,
+   "path": "chapters/2KI-001.usfm"
+  },
+  "2KI-002": {
+   "book": "2KI",
+   "chapter": 2,
+   "path": "chapters/2KI-002.usfm"
+  },
+  "2KI-003": {
+   "book": "2KI",
+   "chapter": 3,
+   "path": "chapters/2KI-003.usfm"
+  },
+  "2KI-004": {
+   "book": "2KI",
+   "chapter": 4,
+   "path": "chapters/2KI-004.usfm"
+  },
+  "2KI-005": {
+   "book": "2KI",
+   "chapter": 5,
+   "path": "chapters/2KI-005.usfm"
+  },
+  "2KI-006": {
+   "book": "2KI",
+   "chapter": 6,
+   "path": "chapters/2KI-006.usfm"
+  },
+  "2KI-007": {
+   "book": "2KI",
+   "chapter": 7,
+   "path": "chapters/2KI-007.usfm"
+  },
+  "2KI-008": {
+   "book": "2KI",
+   "chapter": 8,
+   "path": "chapters/2KI-008.usfm"
+  },
+  "2KI-009": {
+   "book": "2KI",
+   "chapter": 9,
+   "path": "chapters/2KI-009.usfm"
+  },
+  "2KI-010": {
+   "book": "2KI",
+   "chapter": 10,
+   "path": "chapters/2KI-010.usfm"
+  },
+  "2KI-011": {
+   "book": "2KI",
+   "chapter": 11,
+   "path": "chapters/2KI-011.usfm"
+  },
+  "2KI-012": {
+   "book": "2KI",
+   "chapter": 12,
+   "path": "chapters/2KI-012.usfm"
+  },
+  "2KI-013": {
+   "book": "2KI",
+   "chapter": 13,
+   "path": "chapters/2KI-013.usfm"
+  },
+  "2KI-014": {
+   "book": "2KI",
+   "chapter": 14,
+   "path": "chapters/2KI-014.usfm"
+  },
+  "2KI-015": {
+   "book": "2KI",
+   "chapter": 15,
+   "path": "chapters/2KI-015.usfm"
+  },
+  "2KI-016": {
+   "book": "2KI",
+   "chapter": 16,
+   "path": "chapters/2KI-016.usfm"
+  },
+  "2KI-017": {
+   "book": "2KI",
+   "chapter": 17,
+   "path": "chapters/2KI-017.usfm"
+  },
+  "2KI-018": {
+   "book": "2KI",
+   "chapter": 18,
+   "path": "chapters/2KI-018.usfm"
+  },
+  "2KI-019": {
+   "book": "2KI",
+   "chapter": 19,
+   "path": "chapters/2KI-019.usfm"
+  },
+  "2KI-020": {
+   "book": "2KI",
+   "chapter": 20,
+   "path": "chapters/2KI-020.usfm"
+  },
+  "2KI-021": {
+   "book": "2KI",
+   "chapter": 21,
+   "path": "chapters/2KI-021.usfm"
+  },
+  "2KI-022": {
+   "book": "2KI",
+   "chapter": 22,
+   "path": "chapters/2KI-022.usfm"
+  },
+  "2KI-023": {
+   "book": "2KI",
+   "chapter": 23,
+   "path": "chapters/2KI-023.usfm"
+  },
+  "2KI-024": {
+   "book": "2KI",
+   "chapter": 24,
+   "path": "chapters/2KI-024.usfm"
+  },
+  "2KI-025": {
+   "book": "2KI",
+   "chapter": 25,
+   "path": "chapters/2KI-025.usfm"
+  },
+  "1CH-001": {
+   "book": "1CH",
+   "chapter": 1,
+   "path": "chapters/1CH-001.usfm"
+  },
+  "1CH-002": {
+   "book": "1CH",
+   "chapter": 2,
+   "path": "chapters/1CH-002.usfm"
+  },
+  "1CH-003": {
+   "book": "1CH",
+   "chapter": 3,
+   "path": "chapters/1CH-003.usfm"
+  },
+  "1CH-004": {
+   "book": "1CH",
+   "chapter": 4,
+   "path": "chapters/1CH-004.usfm"
+  },
+  "1CH-005": {
+   "book": "1CH",
+   "chapter": 5,
+   "path": "chapters/1CH-005.usfm"
+  },
+  "1CH-006": {
+   "book": "1CH",
+   "chapter": 6,
+   "path": "chapters/1CH-006.usfm"
+  },
+  "1CH-007": {
+   "book": "1CH",
+   "chapter": 7,
+   "path": "chapters/1CH-007.usfm"
+  },
+  "1CH-008": {
+   "book": "1CH",
+   "chapter": 8,
+   "path": "chapters/1CH-008.usfm"
+  },
+  "1CH-009": {
+   "book": "1CH",
+   "chapter": 9,
+   "path": "chapters/1CH-009.usfm"
+  },
+  "1CH-010": {
+   "book": "1CH",
+   "chapter": 10,
+   "path": "chapters/1CH-010.usfm"
+  },
+  "1CH-011": {
+   "book": "1CH",
+   "chapter": 11,
+   "path": "chapters/1CH-011.usfm"
+  },
+  "1CH-012": {
+   "book": "1CH",
+   "chapter": 12,
+   "path": "chapters/1CH-012.usfm"
+  },
+  "1CH-013": {
+   "book": "1CH",
+   "chapter": 13,
+   "path": "chapters/1CH-013.usfm"
+  },
+  "1CH-014": {
+   "book": "1CH",
+   "chapter": 14,
+   "path": "chapters/1CH-014.usfm"
+  },
+  "1CH-015": {
+   "book": "1CH",
+   "chapter": 15,
+   "path": "chapters/1CH-015.usfm"
+  },
+  "1CH-016": {
+   "book": "1CH",
+   "chapter": 16,
+   "path": "chapters/1CH-016.usfm"
+  },
+  "1CH-017": {
+   "book": "1CH",
+   "chapter": 17,
+   "path": "chapters/1CH-017.usfm"
+  },
+  "1CH-018": {
+   "book": "1CH",
+   "chapter": 18,
+   "path": "chapters/1CH-018.usfm"
+  },
+  "1CH-019": {
+   "book": "1CH",
+   "chapter": 19,
+   "path": "chapters/1CH-019.usfm"
+  },
+  "1CH-020": {
+   "book": "1CH",
+   "chapter": 20,
+   "path": "chapters/1CH-020.usfm"
+  },
+  "1CH-021": {
+   "book": "1CH",
+   "chapter": 21,
+   "path": "chapters/1CH-021.usfm"
+  },
+  "1CH-022": {
+   "book": "1CH",
+   "chapter": 22,
+   "path": "chapters/1CH-022.usfm"
+  },
+  "1CH-023": {
+   "book": "1CH",
+   "chapter": 23,
+   "path": "chapters/1CH-023.usfm"
+  },
+  "1CH-024": {
+   "book": "1CH",
+   "chapter": 24,
+   "path": "chapters/1CH-024.usfm"
+  },
+  "1CH-025": {
+   "book": "1CH",
+   "chapter": 25,
+   "path": "chapters/1CH-025.usfm"
+  },
+  "1CH-026": {
+   "book": "1CH",
+   "chapter": 26,
+   "path": "chapters/1CH-026.usfm"
+  },
+  "1CH-027": {
+   "book": "1CH",
+   "chapter": 27,
+   "path": "chapters/1CH-027.usfm"
+  },
+  "1CH-028": {
+   "book": "1CH",
+   "chapter": 28,
+   "path": "chapters/1CH-028.usfm"
+  },
+  "1CH-029": {
+   "book": "1CH",
+   "chapter": 29,
+   "path": "chapters/1CH-029.usfm"
+  },
+  "2CH-001": {
+   "book": "2CH",
+   "chapter": 1,
+   "path": "chapters/2CH-001.usfm"
+  },
+  "2CH-002": {
+   "book": "2CH",
+   "chapter": 2,
+   "path": "chapters/2CH-002.usfm"
+  },
+  "2CH-003": {
+   "book": "2CH",
+   "chapter": 3,
+   "path": "chapters/2CH-003.usfm"
+  },
+  "2CH-004": {
+   "book": "2CH",
+   "chapter": 4,
+   "path": "chapters/2CH-004.usfm"
+  },
+  "2CH-005": {
+   "book": "2CH",
+   "chapter": 5,
+   "path": "chapters/2CH-005.usfm"
+  },
+  "2CH-006": {
+   "book": "2CH",
+   "chapter": 6,
+   "path": "chapters/2CH-006.usfm"
+  },
+  "2CH-007": {
+   "book": "2CH",
+   "chapter": 7,
+   "path": "chapters/2CH-007.usfm"
+  },
+  "2CH-008": {
+   "book": "2CH",
+   "chapter": 8,
+   "path": "chapters/2CH-008.usfm"
+  },
+  "2CH-009": {
+   "book": "2CH",
+   "chapter": 9,
+   "path": "chapters/2CH-009.usfm"
+  },
+  "2CH-010": {
+   "book": "2CH",
+   "chapter": 10,
+   "path": "chapters/2CH-010.usfm"
+  },
+  "2CH-011": {
+   "book": "2CH",
+   "chapter": 11,
+   "path": "chapters/2CH-011.usfm"
+  },
+  "2CH-012": {
+   "book": "2CH",
+   "chapter": 12,
+   "path": "chapters/2CH-012.usfm"
+  },
+  "2CH-013": {
+   "book": "2CH",
+   "chapter": 13,
+   "path": "chapters/2CH-013.usfm"
+  },
+  "2CH-014": {
+   "book": "2CH",
+   "chapter": 14,
+   "path": "chapters/2CH-014.usfm"
+  },
+  "2CH-015": {
+   "book": "2CH",
+   "chapter": 15,
+   "path": "chapters/2CH-015.usfm"
+  },
+  "2CH-016": {
+   "book": "2CH",
+   "chapter": 16,
+   "path": "chapters/2CH-016.usfm"
+  },
+  "2CH-017": {
+   "book": "2CH",
+   "chapter": 17,
+   "path": "chapters/2CH-017.usfm"
+  },
+  "2CH-018": {
+   "book": "2CH",
+   "chapter": 18,
+   "path": "chapters/2CH-018.usfm"
+  },
+  "2CH-019": {
+   "book": "2CH",
+   "chapter": 19,
+   "path": "chapters/2CH-019.usfm"
+  },
+  "2CH-020": {
+   "book": "2CH",
+   "chapter": 20,
+   "path": "chapters/2CH-020.usfm"
+  },
+  "2CH-021": {
+   "book": "2CH",
+   "chapter": 21,
+   "path": "chapters/2CH-021.usfm"
+  },
+  "2CH-022": {
+   "book": "2CH",
+   "chapter": 22,
+   "path": "chapters/2CH-022.usfm"
+  },
+  "2CH-023": {
+   "book": "2CH",
+   "chapter": 23,
+   "path": "chapters/2CH-023.usfm"
+  },
+  "2CH-024": {
+   "book": "2CH",
+   "chapter": 24,
+   "path": "chapters/2CH-024.usfm"
+  },
+  "2CH-025": {
+   "book": "2CH",
+   "chapter": 25,
+   "path": "chapters/2CH-025.usfm"
+  },
+  "2CH-026": {
+   "book": "2CH",
+   "chapter": 26,
+   "path": "chapters/2CH-026.usfm"
+  },
+  "2CH-027": {
+   "book": "2CH",
+   "chapter": 27,
+   "path": "chapters/2CH-027.usfm"
+  },
+  "2CH-028": {
+   "book": "2CH",
+   "chapter": 28,
+   "path": "chapters/2CH-028.usfm"
+  },
+  "2CH-029": {
+   "book": "2CH",
+   "chapter": 29,
+   "path": "chapters/2CH-029.usfm"
+  },
+  "2CH-030": {
+   "book": "2CH",
+   "chapter": 30,
+   "path": "chapters/2CH-030.usfm"
+  },
+  "2CH-031": {
+   "book": "2CH",
+   "chapter": 31,
+   "path": "chapters/2CH-031.usfm"
+  },
+  "2CH-032": {
+   "book": "2CH",
+   "chapter": 32,
+   "path": "chapters/2CH-032.usfm"
+  },
+  "2CH-033": {
+   "book": "2CH",
+   "chapter": 33,
+   "path": "chapters/2CH-033.usfm"
+  },
+  "2CH-034": {
+   "book": "2CH",
+   "chapter": 34,
+   "path": "chapters/2CH-034.usfm"
+  },
+  "2CH-035": {
+   "book": "2CH",
+   "chapter": 35,
+   "path": "chapters/2CH-035.usfm"
+  },
+  "2CH-036": {
+   "book": "2CH",
+   "chapter": 36,
+   "path": "chapters/2CH-036.usfm"
+  },
+  "EZR-001": {
+   "book": "EZR",
+   "chapter": 1,
+   "path": "chapters/EZR-001.usfm"
+  },
+  "EZR-002": {
+   "book": "EZR",
+   "chapter": 2,
+   "path": "chapters/EZR-002.usfm"
+  },
+  "EZR-003": {
+   "book": "EZR",
+   "chapter": 3,
+   "path": "chapters/EZR-003.usfm"
+  },
+  "EZR-004": {
+   "book": "EZR",
+   "chapter": 4,
+   "path": "chapters/EZR-004.usfm"
+  },
+  "EZR-005": {
+   "book": "EZR",
+   "chapter": 5,
+   "path": "chapters/EZR-005.usfm"
+  },
+  "EZR-006": {
+   "book": "EZR",
+   "chapter": 6,
+   "path": "chapters/EZR-006.usfm"
+  },
+  "EZR-007": {
+   "book": "EZR",
+   "chapter": 7,
+   "path": "chapters/EZR-007.usfm"
+  },
+  "EZR-008": {
+   "book": "EZR",
+   "chapter": 8,
+   "path": "chapters/EZR-008.usfm"
+  },
+  "EZR-009": {
+   "book": "EZR",
+   "chapter": 9,
+   "path": "chapters/EZR-009.usfm"
+  },
+  "EZR-010": {
+   "book": "EZR",
+   "chapter": 10,
+   "path": "chapters/EZR-010.usfm"
+  },
+  "EZR-011": {
+   "book": "EZR",
+   "chapter": 11,
+   "path": "chapters/EZR-011.usfm"
+  },
+  "EZR-012": {
+   "book": "EZR",
+   "chapter": 12,
+   "path": "chapters/EZR-012.usfm"
+  },
+  "EZR-013": {
+   "book": "EZR",
+   "chapter": 13,
+   "path": "chapters/EZR-013.usfm"
+  },
+  "EZR-014": {
+   "book": "EZR",
+   "chapter": 14,
+   "path": "chapters/EZR-014.usfm"
+  },
+  "EZR-015": {
+   "book": "EZR",
+   "chapter": 15,
+   "path": "chapters/EZR-015.usfm"
+  },
+  "EZR-016": {
+   "book": "EZR",
+   "chapter": 16,
+   "path": "chapters/EZR-016.usfm"
+  },
+  "EZR-017": {
+   "book": "EZR",
+   "chapter": 17,
+   "path": "chapters/EZR-017.usfm"
+  },
+  "EZR-018": {
+   "book": "EZR",
+   "chapter": 18,
+   "path": "chapters/EZR-018.usfm"
+  },
+  "EZR-019": {
+   "book": "EZR",
+   "chapter": 19,
+   "path": "chapters/EZR-019.usfm"
+  },
+  "EZR-020": {
+   "book": "EZR",
+   "chapter": 20,
+   "path": "chapters/EZR-020.usfm"
+  },
+  "EZR-021": {
+   "book": "EZR",
+   "chapter": 21,
+   "path": "chapters/EZR-021.usfm"
+  },
+  "EZR-022": {
+   "book": "EZR",
+   "chapter": 22,
+   "path": "chapters/EZR-022.usfm"
+  },
+  "EZR-023": {
+   "book": "EZR",
+   "chapter": 23,
+   "path": "chapters/EZR-023.usfm"
+  },
+  "NEH-001": {
+   "book": "NEH",
+   "chapter": 1,
+   "path": "chapters/NEH-001.usfm"
+  },
+  "NEH-002": {
+   "book": "NEH",
+   "chapter": 2,
+   "path": "chapters/NEH-002.usfm"
+  },
+  "NEH-003": {
+   "book": "NEH",
+   "chapter": 3,
+   "path": "chapters/NEH-003.usfm"
+  },
+  "NEH-004": {
+   "book": "NEH",
+   "chapter": 4,
+   "path": "chapters/NEH-004.usfm"
+  },
+  "NEH-005": {
+   "book": "NEH",
+   "chapter": 5,
+   "path": "chapters/NEH-005.usfm"
+  },
+  "NEH-006": {
+   "book": "NEH",
+   "chapter": 6,
+   "path": "chapters/NEH-006.usfm"
+  },
+  "NEH-007": {
+   "book": "NEH",
+   "chapter": 7,
+   "path": "chapters/NEH-007.usfm"
+  },
+  "NEH-008": {
+   "book": "NEH",
+   "chapter": 8,
+   "path": "chapters/NEH-008.usfm"
+  },
+  "NEH-009": {
+   "book": "NEH",
+   "chapter": 9,
+   "path": "chapters/NEH-009.usfm"
+  },
+  "NEH-010": {
+   "book": "NEH",
+   "chapter": 10,
+   "path": "chapters/NEH-010.usfm"
+  },
+  "NEH-011": {
+   "book": "NEH",
+   "chapter": 11,
+   "path": "chapters/NEH-011.usfm"
+  },
+  "NEH-012": {
+   "book": "NEH",
+   "chapter": 12,
+   "path": "chapters/NEH-012.usfm"
+  },
+  "NEH-013": {
+   "book": "NEH",
+   "chapter": 13,
+   "path": "chapters/NEH-013.usfm"
+  },
+  "JOB-001": {
+   "book": "JOB",
+   "chapter": 1,
+   "path": "chapters/JOB-001.usfm"
+  },
+  "JOB-002": {
+   "book": "JOB",
+   "chapter": 2,
+   "path": "chapters/JOB-002.usfm"
+  },
+  "JOB-003": {
+   "book": "JOB",
+   "chapter": 3,
+   "path": "chapters/JOB-003.usfm"
+  },
+  "JOB-004": {
+   "book": "JOB",
+   "chapter": 4,
+   "path": "chapters/JOB-004.usfm"
+  },
+  "JOB-005": {
+   "book": "JOB",
+   "chapter": 5,
+   "path": "chapters/JOB-005.usfm"
+  },
+  "JOB-006": {
+   "book": "JOB",
+   "chapter": 6,
+   "path": "chapters/JOB-006.usfm"
+  },
+  "JOB-007": {
+   "book": "JOB",
+   "chapter": 7,
+   "path": "chapters/JOB-007.usfm"
+  },
+  "JOB-008": {
+   "book": "JOB",
+   "chapter": 8,
+   "path": "chapters/JOB-008.usfm"
+  },
+  "JOB-009": {
+   "book": "JOB",
+   "chapter": 9,
+   "path": "chapters/JOB-009.usfm"
+  },
+  "JOB-010": {
+   "book": "JOB",
+   "chapter": 10,
+   "path": "chapters/JOB-010.usfm"
+  },
+  "JOB-011": {
+   "book": "JOB",
+   "chapter": 11,
+   "path": "chapters/JOB-011.usfm"
+  },
+  "JOB-012": {
+   "book": "JOB",
+   "chapter": 12,
+   "path": "chapters/JOB-012.usfm"
+  },
+  "JOB-013": {
+   "book": "JOB",
+   "chapter": 13,
+   "path": "chapters/JOB-013.usfm"
+  },
+  "JOB-014": {
+   "book": "JOB",
+   "chapter": 14,
+   "path": "chapters/JOB-014.usfm"
+  },
+  "JOB-015": {
+   "book": "JOB",
+   "chapter": 15,
+   "path": "chapters/JOB-015.usfm"
+  },
+  "JOB-016": {
+   "book": "JOB",
+   "chapter": 16,
+   "path": "chapters/JOB-016.usfm"
+  },
+  "JOB-017": {
+   "book": "JOB",
+   "chapter": 17,
+   "path": "chapters/JOB-017.usfm"
+  },
+  "JOB-018": {
+   "book": "JOB",
+   "chapter": 18,
+   "path": "chapters/JOB-018.usfm"
+  },
+  "JOB-019": {
+   "book": "JOB",
+   "chapter": 19,
+   "path": "chapters/JOB-019.usfm"
+  },
+  "JOB-020": {
+   "book": "JOB",
+   "chapter": 20,
+   "path": "chapters/JOB-020.usfm"
+  },
+  "JOB-021": {
+   "book": "JOB",
+   "chapter": 21,
+   "path": "chapters/JOB-021.usfm"
+  },
+  "JOB-022": {
+   "book": "JOB",
+   "chapter": 22,
+   "path": "chapters/JOB-022.usfm"
+  },
+  "JOB-023": {
+   "book": "JOB",
+   "chapter": 23,
+   "path": "chapters/JOB-023.usfm"
+  },
+  "JOB-024": {
+   "book": "JOB",
+   "chapter": 24,
+   "path": "chapters/JOB-024.usfm"
+  },
+  "JOB-025": {
+   "book": "JOB",
+   "chapter": 25,
+   "path": "chapters/JOB-025.usfm"
+  },
+  "JOB-026": {
+   "book": "JOB",
+   "chapter": 26,
+   "path": "chapters/JOB-026.usfm"
+  },
+  "JOB-027": {
+   "book": "JOB",
+   "chapter": 27,
+   "path": "chapters/JOB-027.usfm"
+  },
+  "JOB-028": {
+   "book": "JOB",
+   "chapter": 28,
+   "path": "chapters/JOB-028.usfm"
+  },
+  "JOB-029": {
+   "book": "JOB",
+   "chapter": 29,
+   "path": "chapters/JOB-029.usfm"
+  },
+  "JOB-030": {
+   "book": "JOB",
+   "chapter": 30,
+   "path": "chapters/JOB-030.usfm"
+  },
+  "JOB-031": {
+   "book": "JOB",
+   "chapter": 31,
+   "path": "chapters/JOB-031.usfm"
+  },
+  "JOB-032": {
+   "book": "JOB",
+   "chapter": 32,
+   "path": "chapters/JOB-032.usfm"
+  },
+  "JOB-033": {
+   "book": "JOB",
+   "chapter": 33,
+   "path": "chapters/JOB-033.usfm"
+  },
+  "JOB-034": {
+   "book": "JOB",
+   "chapter": 34,
+   "path": "chapters/JOB-034.usfm"
+  },
+  "JOB-035": {
+   "book": "JOB",
+   "chapter": 35,
+   "path": "chapters/JOB-035.usfm"
+  },
+  "JOB-036": {
+   "book": "JOB",
+   "chapter": 36,
+   "path": "chapters/JOB-036.usfm"
+  },
+  "JOB-037": {
+   "book": "JOB",
+   "chapter": 37,
+   "path": "chapters/JOB-037.usfm"
+  },
+  "JOB-038": {
+   "book": "JOB",
+   "chapter": 38,
+   "path": "chapters/JOB-038.usfm"
+  },
+  "JOB-039": {
+   "book": "JOB",
+   "chapter": 39,
+   "path": "chapters/JOB-039.usfm"
+  },
+  "JOB-040": {
+   "book": "JOB",
+   "chapter": 40,
+   "path": "chapters/JOB-040.usfm"
+  },
+  "JOB-041": {
+   "book": "JOB",
+   "chapter": 41,
+   "path": "chapters/JOB-041.usfm"
+  },
+  "JOB-042": {
+   "book": "JOB",
+   "chapter": 42,
+   "path": "chapters/JOB-042.usfm"
+  },
+  "PSA-001": {
+   "book": "PSA",
+   "chapter": 1,
+   "path": "chapters/PSA-001.usfm"
+  },
+  "PSA-002": {
+   "book": "PSA",
+   "chapter": 2,
+   "path": "chapters/PSA-002.usfm"
+  },
+  "PSA-003": {
+   "book": "PSA",
+   "chapter": 3,
+   "path": "chapters/PSA-003.usfm"
+  },
+  "PSA-004": {
+   "book": "PSA",
+   "chapter": 4,
+   "path": "chapters/PSA-004.usfm"
+  },
+  "PSA-005": {
+   "book": "PSA",
+   "chapter": 5,
+   "path": "chapters/PSA-005.usfm"
+  },
+  "PSA-006": {
+   "book": "PSA",
+   "chapter": 6,
+   "path": "chapters/PSA-006.usfm"
+  },
+  "PSA-007": {
+   "book": "PSA",
+   "chapter": 7,
+   "path": "chapters/PSA-007.usfm"
+  },
+  "PSA-008": {
+   "book": "PSA",
+   "chapter": 8,
+   "path": "chapters/PSA-008.usfm"
+  },
+  "PSA-009": {
+   "book": "PSA",
+   "chapter": 9,
+   "path": "chapters/PSA-009.usfm"
+  },
+  "PSA-010": {
+   "book": "PSA",
+   "chapter": 10,
+   "path": "chapters/PSA-010.usfm"
+  },
+  "PSA-011": {
+   "book": "PSA",
+   "chapter": 11,
+   "path": "chapters/PSA-011.usfm"
+  },
+  "PSA-012": {
+   "book": "PSA",
+   "chapter": 12,
+   "path": "chapters/PSA-012.usfm"
+  },
+  "PSA-013": {
+   "book": "PSA",
+   "chapter": 13,
+   "path": "chapters/PSA-013.usfm"
+  },
+  "PSA-014": {
+   "book": "PSA",
+   "chapter": 14,
+   "path": "chapters/PSA-014.usfm"
+  },
+  "PSA-015": {
+   "book": "PSA",
+   "chapter": 15,
+   "path": "chapters/PSA-015.usfm"
+  },
+  "PSA-016": {
+   "book": "PSA",
+   "chapter": 16,
+   "path": "chapters/PSA-016.usfm"
+  },
+  "PSA-017": {
+   "book": "PSA",
+   "chapter": 17,
+   "path": "chapters/PSA-017.usfm"
+  },
+  "PSA-018": {
+   "book": "PSA",
+   "chapter": 18,
+   "path": "chapters/PSA-018.usfm"
+  },
+  "PSA-019": {
+   "book": "PSA",
+   "chapter": 19,
+   "path": "chapters/PSA-019.usfm"
+  },
+  "PSA-020": {
+   "book": "PSA",
+   "chapter": 20,
+   "path": "chapters/PSA-020.usfm"
+  },
+  "PSA-021": {
+   "book": "PSA",
+   "chapter": 21,
+   "path": "chapters/PSA-021.usfm"
+  },
+  "PSA-022": {
+   "book": "PSA",
+   "chapter": 22,
+   "path": "chapters/PSA-022.usfm"
+  },
+  "PSA-023": {
+   "book": "PSA",
+   "chapter": 23,
+   "path": "chapters/PSA-023.usfm"
+  },
+  "PSA-024": {
+   "book": "PSA",
+   "chapter": 24,
+   "path": "chapters/PSA-024.usfm"
+  },
+  "PSA-025": {
+   "book": "PSA",
+   "chapter": 25,
+   "path": "chapters/PSA-025.usfm"
+  },
+  "PSA-026": {
+   "book": "PSA",
+   "chapter": 26,
+   "path": "chapters/PSA-026.usfm"
+  },
+  "PSA-027": {
+   "book": "PSA",
+   "chapter": 27,
+   "path": "chapters/PSA-027.usfm"
+  },
+  "PSA-028": {
+   "book": "PSA",
+   "chapter": 28,
+   "path": "chapters/PSA-028.usfm"
+  },
+  "PSA-029": {
+   "book": "PSA",
+   "chapter": 29,
+   "path": "chapters/PSA-029.usfm"
+  },
+  "PSA-030": {
+   "book": "PSA",
+   "chapter": 30,
+   "path": "chapters/PSA-030.usfm"
+  },
+  "PSA-031": {
+   "book": "PSA",
+   "chapter": 31,
+   "path": "chapters/PSA-031.usfm"
+  },
+  "PSA-032": {
+   "book": "PSA",
+   "chapter": 32,
+   "path": "chapters/PSA-032.usfm"
+  },
+  "PSA-033": {
+   "book": "PSA",
+   "chapter": 33,
+   "path": "chapters/PSA-033.usfm"
+  },
+  "PSA-034": {
+   "book": "PSA",
+   "chapter": 34,
+   "path": "chapters/PSA-034.usfm"
+  },
+  "PSA-035": {
+   "book": "PSA",
+   "chapter": 35,
+   "path": "chapters/PSA-035.usfm"
+  },
+  "PSA-036": {
+   "book": "PSA",
+   "chapter": 36,
+   "path": "chapters/PSA-036.usfm"
+  },
+  "PSA-037": {
+   "book": "PSA",
+   "chapter": 37,
+   "path": "chapters/PSA-037.usfm"
+  },
+  "PSA-038": {
+   "book": "PSA",
+   "chapter": 38,
+   "path": "chapters/PSA-038.usfm"
+  },
+  "PSA-039": {
+   "book": "PSA",
+   "chapter": 39,
+   "path": "chapters/PSA-039.usfm"
+  },
+  "PSA-040": {
+   "book": "PSA",
+   "chapter": 40,
+   "path": "chapters/PSA-040.usfm"
+  },
+  "PSA-041": {
+   "book": "PSA",
+   "chapter": 41,
+   "path": "chapters/PSA-041.usfm"
+  },
+  "PSA-042": {
+   "book": "PSA",
+   "chapter": 42,
+   "path": "chapters/PSA-042.usfm"
+  },
+  "PSA-043": {
+   "book": "PSA",
+   "chapter": 43,
+   "path": "chapters/PSA-043.usfm"
+  },
+  "PSA-044": {
+   "book": "PSA",
+   "chapter": 44,
+   "path": "chapters/PSA-044.usfm"
+  },
+  "PSA-045": {
+   "book": "PSA",
+   "chapter": 45,
+   "path": "chapters/PSA-045.usfm"
+  },
+  "PSA-046": {
+   "book": "PSA",
+   "chapter": 46,
+   "path": "chapters/PSA-046.usfm"
+  },
+  "PSA-047": {
+   "book": "PSA",
+   "chapter": 47,
+   "path": "chapters/PSA-047.usfm"
+  },
+  "PSA-048": {
+   "book": "PSA",
+   "chapter": 48,
+   "path": "chapters/PSA-048.usfm"
+  },
+  "PSA-049": {
+   "book": "PSA",
+   "chapter": 49,
+   "path": "chapters/PSA-049.usfm"
+  },
+  "PSA-050": {
+   "book": "PSA",
+   "chapter": 50,
+   "path": "chapters/PSA-050.usfm"
+  },
+  "PSA-051": {
+   "book": "PSA",
+   "chapter": 51,
+   "path": "chapters/PSA-051.usfm"
+  },
+  "PSA-052": {
+   "book": "PSA",
+   "chapter": 52,
+   "path": "chapters/PSA-052.usfm"
+  },
+  "PSA-053": {
+   "book": "PSA",
+   "chapter": 53,
+   "path": "chapters/PSA-053.usfm"
+  },
+  "PSA-054": {
+   "book": "PSA",
+   "chapter": 54,
+   "path": "chapters/PSA-054.usfm"
+  },
+  "PSA-055": {
+   "book": "PSA",
+   "chapter": 55,
+   "path": "chapters/PSA-055.usfm"
+  },
+  "PSA-056": {
+   "book": "PSA",
+   "chapter": 56,
+   "path": "chapters/PSA-056.usfm"
+  },
+  "PSA-057": {
+   "book": "PSA",
+   "chapter": 57,
+   "path": "chapters/PSA-057.usfm"
+  },
+  "PSA-058": {
+   "book": "PSA",
+   "chapter": 58,
+   "path": "chapters/PSA-058.usfm"
+  },
+  "PSA-059": {
+   "book": "PSA",
+   "chapter": 59,
+   "path": "chapters/PSA-059.usfm"
+  },
+  "PSA-060": {
+   "book": "PSA",
+   "chapter": 60,
+   "path": "chapters/PSA-060.usfm"
+  },
+  "PSA-061": {
+   "book": "PSA",
+   "chapter": 61,
+   "path": "chapters/PSA-061.usfm"
+  },
+  "PSA-062": {
+   "book": "PSA",
+   "chapter": 62,
+   "path": "chapters/PSA-062.usfm"
+  },
+  "PSA-063": {
+   "book": "PSA",
+   "chapter": 63,
+   "path": "chapters/PSA-063.usfm"
+  },
+  "PSA-064": {
+   "book": "PSA",
+   "chapter": 64,
+   "path": "chapters/PSA-064.usfm"
+  },
+  "PSA-065": {
+   "book": "PSA",
+   "chapter": 65,
+   "path": "chapters/PSA-065.usfm"
+  },
+  "PSA-066": {
+   "book": "PSA",
+   "chapter": 66,
+   "path": "chapters/PSA-066.usfm"
+  },
+  "PSA-067": {
+   "book": "PSA",
+   "chapter": 67,
+   "path": "chapters/PSA-067.usfm"
+  },
+  "PSA-068": {
+   "book": "PSA",
+   "chapter": 68,
+   "path": "chapters/PSA-068.usfm"
+  },
+  "PSA-069": {
+   "book": "PSA",
+   "chapter": 69,
+   "path": "chapters/PSA-069.usfm"
+  },
+  "PSA-070": {
+   "book": "PSA",
+   "chapter": 70,
+   "path": "chapters/PSA-070.usfm"
+  },
+  "PSA-071": {
+   "book": "PSA",
+   "chapter": 71,
+   "path": "chapters/PSA-071.usfm"
+  },
+  "PSA-072": {
+   "book": "PSA",
+   "chapter": 72,
+   "path": "chapters/PSA-072.usfm"
+  },
+  "PSA-073": {
+   "book": "PSA",
+   "chapter": 73,
+   "path": "chapters/PSA-073.usfm"
+  },
+  "PSA-074": {
+   "book": "PSA",
+   "chapter": 74,
+   "path": "chapters/PSA-074.usfm"
+  },
+  "PSA-075": {
+   "book": "PSA",
+   "chapter": 75,
+   "path": "chapters/PSA-075.usfm"
+  },
+  "PSA-076": {
+   "book": "PSA",
+   "chapter": 76,
+   "path": "chapters/PSA-076.usfm"
+  },
+  "PSA-077": {
+   "book": "PSA",
+   "chapter": 77,
+   "path": "chapters/PSA-077.usfm"
+  },
+  "PSA-078": {
+   "book": "PSA",
+   "chapter": 78,
+   "path": "chapters/PSA-078.usfm"
+  },
+  "PSA-079": {
+   "book": "PSA",
+   "chapter": 79,
+   "path": "chapters/PSA-079.usfm"
+  },
+  "PSA-080": {
+   "book": "PSA",
+   "chapter": 80,
+   "path": "chapters/PSA-080.usfm"
+  },
+  "PSA-081": {
+   "book": "PSA",
+   "chapter": 81,
+   "path": "chapters/PSA-081.usfm"
+  },
+  "PSA-082": {
+   "book": "PSA",
+   "chapter": 82,
+   "path": "chapters/PSA-082.usfm"
+  },
+  "PSA-083": {
+   "book": "PSA",
+   "chapter": 83,
+   "path": "chapters/PSA-083.usfm"
+  },
+  "PSA-084": {
+   "book": "PSA",
+   "chapter": 84,
+   "path": "chapters/PSA-084.usfm"
+  },
+  "PSA-085": {
+   "book": "PSA",
+   "chapter": 85,
+   "path": "chapters/PSA-085.usfm"
+  },
+  "PSA-086": {
+   "book": "PSA",
+   "chapter": 86,
+   "path": "chapters/PSA-086.usfm"
+  },
+  "PSA-087": {
+   "book": "PSA",
+   "chapter": 87,
+   "path": "chapters/PSA-087.usfm"
+  },
+  "PSA-088": {
+   "book": "PSA",
+   "chapter": 88,
+   "path": "chapters/PSA-088.usfm"
+  },
+  "PSA-089": {
+   "book": "PSA",
+   "chapter": 89,
+   "path": "chapters/PSA-089.usfm"
+  },
+  "PSA-090": {
+   "book": "PSA",
+   "chapter": 90,
+   "path": "chapters/PSA-090.usfm"
+  },
+  "PSA-091": {
+   "book": "PSA",
+   "chapter": 91,
+   "path": "chapters/PSA-091.usfm"
+  },
+  "PSA-092": {
+   "book": "PSA",
+   "chapter": 92,
+   "path": "chapters/PSA-092.usfm"
+  },
+  "PSA-093": {
+   "book": "PSA",
+   "chapter": 93,
+   "path": "chapters/PSA-093.usfm"
+  },
+  "PSA-094": {
+   "book": "PSA",
+   "chapter": 94,
+   "path": "chapters/PSA-094.usfm"
+  },
+  "PSA-095": {
+   "book": "PSA",
+   "chapter": 95,
+   "path": "chapters/PSA-095.usfm"
+  },
+  "PSA-096": {
+   "book": "PSA",
+   "chapter": 96,
+   "path": "chapters/PSA-096.usfm"
+  },
+  "PSA-097": {
+   "book": "PSA",
+   "chapter": 97,
+   "path": "chapters/PSA-097.usfm"
+  },
+  "PSA-098": {
+   "book": "PSA",
+   "chapter": 98,
+   "path": "chapters/PSA-098.usfm"
+  },
+  "PSA-099": {
+   "book": "PSA",
+   "chapter": 99,
+   "path": "chapters/PSA-099.usfm"
+  },
+  "PSA-100": {
+   "book": "PSA",
+   "chapter": 100,
+   "path": "chapters/PSA-100.usfm"
+  },
+  "PSA-101": {
+   "book": "PSA",
+   "chapter": 101,
+   "path": "chapters/PSA-101.usfm"
+  },
+  "PSA-102": {
+   "book": "PSA",
+   "chapter": 102,
+   "path": "chapters/PSA-102.usfm"
+  },
+  "PSA-103": {
+   "book": "PSA",
+   "chapter": 103,
+   "path": "chapters/PSA-103.usfm"
+  },
+  "PSA-104": {
+   "book": "PSA",
+   "chapter": 104,
+   "path": "chapters/PSA-104.usfm"
+  },
+  "PSA-105": {
+   "book": "PSA",
+   "chapter": 105,
+   "path": "chapters/PSA-105.usfm"
+  },
+  "PSA-106": {
+   "book": "PSA",
+   "chapter": 106,
+   "path": "chapters/PSA-106.usfm"
+  },
+  "PSA-107": {
+   "book": "PSA",
+   "chapter": 107,
+   "path": "chapters/PSA-107.usfm"
+  },
+  "PSA-108": {
+   "book": "PSA",
+   "chapter": 108,
+   "path": "chapters/PSA-108.usfm"
+  },
+  "PSA-109": {
+   "book": "PSA",
+   "chapter": 109,
+   "path": "chapters/PSA-109.usfm"
+  },
+  "PSA-110": {
+   "book": "PSA",
+   "chapter": 110,
+   "path": "chapters/PSA-110.usfm"
+  },
+  "PSA-111": {
+   "book": "PSA",
+   "chapter": 111,
+   "path": "chapters/PSA-111.usfm"
+  },
+  "PSA-112": {
+   "book": "PSA",
+   "chapter": 112,
+   "path": "chapters/PSA-112.usfm"
+  },
+  "PSA-113": {
+   "book": "PSA",
+   "chapter": 113,
+   "path": "chapters/PSA-113.usfm"
+  },
+  "PSA-114": {
+   "book": "PSA",
+   "chapter": 114,
+   "path": "chapters/PSA-114.usfm"
+  },
+  "PSA-115": {
+   "book": "PSA",
+   "chapter": 115,
+   "path": "chapters/PSA-115.usfm"
+  },
+  "PSA-116": {
+   "book": "PSA",
+   "chapter": 116,
+   "path": "chapters/PSA-116.usfm"
+  },
+  "PSA-117": {
+   "book": "PSA",
+   "chapter": 117,
+   "path": "chapters/PSA-117.usfm"
+  },
+  "PSA-118": {
+   "book": "PSA",
+   "chapter": 118,
+   "path": "chapters/PSA-118.usfm"
+  },
+  "PSA-119": {
+   "book": "PSA",
+   "chapter": 119,
+   "path": "chapters/PSA-119.usfm"
+  },
+  "PSA-120": {
+   "book": "PSA",
+   "chapter": 120,
+   "path": "chapters/PSA-120.usfm"
+  },
+  "PSA-121": {
+   "book": "PSA",
+   "chapter": 121,
+   "path": "chapters/PSA-121.usfm"
+  },
+  "PSA-122": {
+   "book": "PSA",
+   "chapter": 122,
+   "path": "chapters/PSA-122.usfm"
+  },
+  "PSA-123": {
+   "book": "PSA",
+   "chapter": 123,
+   "path": "chapters/PSA-123.usfm"
+  },
+  "PSA-124": {
+   "book": "PSA",
+   "chapter": 124,
+   "path": "chapters/PSA-124.usfm"
+  },
+  "PSA-125": {
+   "book": "PSA",
+   "chapter": 125,
+   "path": "chapters/PSA-125.usfm"
+  },
+  "PSA-126": {
+   "book": "PSA",
+   "chapter": 126,
+   "path": "chapters/PSA-126.usfm"
+  },
+  "PSA-127": {
+   "book": "PSA",
+   "chapter": 127,
+   "path": "chapters/PSA-127.usfm"
+  },
+  "PSA-128": {
+   "book": "PSA",
+   "chapter": 128,
+   "path": "chapters/PSA-128.usfm"
+  },
+  "PSA-129": {
+   "book": "PSA",
+   "chapter": 129,
+   "path": "chapters/PSA-129.usfm"
+  },
+  "PSA-130": {
+   "book": "PSA",
+   "chapter": 130,
+   "path": "chapters/PSA-130.usfm"
+  },
+  "PSA-131": {
+   "book": "PSA",
+   "chapter": 131,
+   "path": "chapters/PSA-131.usfm"
+  },
+  "PSA-132": {
+   "book": "PSA",
+   "chapter": 132,
+   "path": "chapters/PSA-132.usfm"
+  },
+  "PSA-133": {
+   "book": "PSA",
+   "chapter": 133,
+   "path": "chapters/PSA-133.usfm"
+  },
+  "PSA-134": {
+   "book": "PSA",
+   "chapter": 134,
+   "path": "chapters/PSA-134.usfm"
+  },
+  "PSA-135": {
+   "book": "PSA",
+   "chapter": 135,
+   "path": "chapters/PSA-135.usfm"
+  },
+  "PSA-136": {
+   "book": "PSA",
+   "chapter": 136,
+   "path": "chapters/PSA-136.usfm"
+  },
+  "PSA-137": {
+   "book": "PSA",
+   "chapter": 137,
+   "path": "chapters/PSA-137.usfm"
+  },
+  "PSA-138": {
+   "book": "PSA",
+   "chapter": 138,
+   "path": "chapters/PSA-138.usfm"
+  },
+  "PSA-139": {
+   "book": "PSA",
+   "chapter": 139,
+   "path": "chapters/PSA-139.usfm"
+  },
+  "PSA-140": {
+   "book": "PSA",
+   "chapter": 140,
+   "path": "chapters/PSA-140.usfm"
+  },
+  "PSA-141": {
+   "book": "PSA",
+   "chapter": 141,
+   "path": "chapters/PSA-141.usfm"
+  },
+  "PSA-142": {
+   "book": "PSA",
+   "chapter": 142,
+   "path": "chapters/PSA-142.usfm"
+  },
+  "PSA-143": {
+   "book": "PSA",
+   "chapter": 143,
+   "path": "chapters/PSA-143.usfm"
+  },
+  "PSA-144": {
+   "book": "PSA",
+   "chapter": 144,
+   "path": "chapters/PSA-144.usfm"
+  },
+  "PSA-145": {
+   "book": "PSA",
+   "chapter": 145,
+   "path": "chapters/PSA-145.usfm"
+  },
+  "PSA-146": {
+   "book": "PSA",
+   "chapter": 146,
+   "path": "chapters/PSA-146.usfm"
+  },
+  "PSA-147": {
+   "book": "PSA",
+   "chapter": 147,
+   "path": "chapters/PSA-147.usfm"
+  },
+  "PSA-148": {
+   "book": "PSA",
+   "chapter": 148,
+   "path": "chapters/PSA-148.usfm"
+  },
+  "PSA-149": {
+   "book": "PSA",
+   "chapter": 149,
+   "path": "chapters/PSA-149.usfm"
+  },
+  "PSA-150": {
+   "book": "PSA",
+   "chapter": 150,
+   "path": "chapters/PSA-150.usfm"
+  },
+  "PSA-151": {
+   "book": "PSA",
+   "chapter": 151,
+   "path": "chapters/PSA-151.usfm"
+  },
+  "PRO-001": {
+   "book": "PRO",
+   "chapter": 1,
+   "path": "chapters/PRO-001.usfm"
+  },
+  "PRO-002": {
+   "book": "PRO",
+   "chapter": 2,
+   "path": "chapters/PRO-002.usfm"
+  },
+  "PRO-003": {
+   "book": "PRO",
+   "chapter": 3,
+   "path": "chapters/PRO-003.usfm"
+  },
+  "PRO-004": {
+   "book": "PRO",
+   "chapter": 4,
+   "path": "chapters/PRO-004.usfm"
+  },
+  "PRO-005": {
+   "book": "PRO",
+   "chapter": 5,
+   "path": "chapters/PRO-005.usfm"
+  },
+  "PRO-006": {
+   "book": "PRO",
+   "chapter": 6,
+   "path": "chapters/PRO-006.usfm"
+  },
+  "PRO-007": {
+   "book": "PRO",
+   "chapter": 7,
+   "path": "chapters/PRO-007.usfm"
+  },
+  "PRO-008": {
+   "book": "PRO",
+   "chapter": 8,
+   "path": "chapters/PRO-008.usfm"
+  },
+  "PRO-009": {
+   "book": "PRO",
+   "chapter": 9,
+   "path": "chapters/PRO-009.usfm"
+  },
+  "PRO-010": {
+   "book": "PRO",
+   "chapter": 10,
+   "path": "chapters/PRO-010.usfm"
+  },
+  "PRO-011": {
+   "book": "PRO",
+   "chapter": 11,
+   "path": "chapters/PRO-011.usfm"
+  },
+  "PRO-012": {
+   "book": "PRO",
+   "chapter": 12,
+   "path": "chapters/PRO-012.usfm"
+  },
+  "PRO-013": {
+   "book": "PRO",
+   "chapter": 13,
+   "path": "chapters/PRO-013.usfm"
+  },
+  "PRO-014": {
+   "book": "PRO",
+   "chapter": 14,
+   "path": "chapters/PRO-014.usfm"
+  },
+  "PRO-015": {
+   "book": "PRO",
+   "chapter": 15,
+   "path": "chapters/PRO-015.usfm"
+  },
+  "PRO-016": {
+   "book": "PRO",
+   "chapter": 16,
+   "path": "chapters/PRO-016.usfm"
+  },
+  "PRO-017": {
+   "book": "PRO",
+   "chapter": 17,
+   "path": "chapters/PRO-017.usfm"
+  },
+  "PRO-018": {
+   "book": "PRO",
+   "chapter": 18,
+   "path": "chapters/PRO-018.usfm"
+  },
+  "PRO-019": {
+   "book": "PRO",
+   "chapter": 19,
+   "path": "chapters/PRO-019.usfm"
+  },
+  "PRO-020": {
+   "book": "PRO",
+   "chapter": 20,
+   "path": "chapters/PRO-020.usfm"
+  },
+  "PRO-021": {
+   "book": "PRO",
+   "chapter": 21,
+   "path": "chapters/PRO-021.usfm"
+  },
+  "PRO-022": {
+   "book": "PRO",
+   "chapter": 22,
+   "path": "chapters/PRO-022.usfm"
+  },
+  "PRO-023": {
+   "book": "PRO",
+   "chapter": 23,
+   "path": "chapters/PRO-023.usfm"
+  },
+  "PRO-024": {
+   "book": "PRO",
+   "chapter": 24,
+   "path": "chapters/PRO-024.usfm"
+  },
+  "PRO-025": {
+   "book": "PRO",
+   "chapter": 25,
+   "path": "chapters/PRO-025.usfm"
+  },
+  "PRO-026": {
+   "book": "PRO",
+   "chapter": 26,
+   "path": "chapters/PRO-026.usfm"
+  },
+  "PRO-027": {
+   "book": "PRO",
+   "chapter": 27,
+   "path": "chapters/PRO-027.usfm"
+  },
+  "PRO-028": {
+   "book": "PRO",
+   "chapter": 28,
+   "path": "chapters/PRO-028.usfm"
+  },
+  "PRO-029": {
+   "book": "PRO",
+   "chapter": 29,
+   "path": "chapters/PRO-029.usfm"
+  },
+  "PRO-030": {
+   "book": "PRO",
+   "chapter": 30,
+   "path": "chapters/PRO-030.usfm"
+  },
+  "PRO-031": {
+   "book": "PRO",
+   "chapter": 31,
+   "path": "chapters/PRO-031.usfm"
+  },
+  "ECC-001": {
+   "book": "ECC",
+   "chapter": 1,
+   "path": "chapters/ECC-001.usfm"
+  },
+  "ECC-002": {
+   "book": "ECC",
+   "chapter": 2,
+   "path": "chapters/ECC-002.usfm"
+  },
+  "ECC-003": {
+   "book": "ECC",
+   "chapter": 3,
+   "path": "chapters/ECC-003.usfm"
+  },
+  "ECC-004": {
+   "book": "ECC",
+   "chapter": 4,
+   "path": "chapters/ECC-004.usfm"
+  },
+  "ECC-005": {
+   "book": "ECC",
+   "chapter": 5,
+   "path": "chapters/ECC-005.usfm"
+  },
+  "ECC-006": {
+   "book": "ECC",
+   "chapter": 6,
+   "path": "chapters/ECC-006.usfm"
+  },
+  "ECC-007": {
+   "book": "ECC",
+   "chapter": 7,
+   "path": "chapters/ECC-007.usfm"
+  },
+  "ECC-008": {
+   "book": "ECC",
+   "chapter": 8,
+   "path": "chapters/ECC-008.usfm"
+  },
+  "ECC-009": {
+   "book": "ECC",
+   "chapter": 9,
+   "path": "chapters/ECC-009.usfm"
+  },
+  "ECC-010": {
+   "book": "ECC",
+   "chapter": 10,
+   "path": "chapters/ECC-010.usfm"
+  },
+  "ECC-011": {
+   "book": "ECC",
+   "chapter": 11,
+   "path": "chapters/ECC-011.usfm"
+  },
+  "ECC-012": {
+   "book": "ECC",
+   "chapter": 12,
+   "path": "chapters/ECC-012.usfm"
+  },
+  "SNG-001": {
+   "book": "SNG",
+   "chapter": 1,
+   "path": "chapters/SNG-001.usfm"
+  },
+  "SNG-002": {
+   "book": "SNG",
+   "chapter": 2,
+   "path": "chapters/SNG-002.usfm"
+  },
+  "SNG-003": {
+   "book": "SNG",
+   "chapter": 3,
+   "path": "chapters/SNG-003.usfm"
+  },
+  "SNG-004": {
+   "book": "SNG",
+   "chapter": 4,
+   "path": "chapters/SNG-004.usfm"
+  },
+  "SNG-005": {
+   "book": "SNG",
+   "chapter": 5,
+   "path": "chapters/SNG-005.usfm"
+  },
+  "SNG-006": {
+   "book": "SNG",
+   "chapter": 6,
+   "path": "chapters/SNG-006.usfm"
+  },
+  "SNG-007": {
+   "book": "SNG",
+   "chapter": 7,
+   "path": "chapters/SNG-007.usfm"
+  },
+  "SNG-008": {
+   "book": "SNG",
+   "chapter": 8,
+   "path": "chapters/SNG-008.usfm"
+  },
+  "ISA-001": {
+   "book": "ISA",
+   "chapter": 1,
+   "path": "chapters/ISA-001.usfm"
+  },
+  "ISA-002": {
+   "book": "ISA",
+   "chapter": 2,
+   "path": "chapters/ISA-002.usfm"
+  },
+  "ISA-003": {
+   "book": "ISA",
+   "chapter": 3,
+   "path": "chapters/ISA-003.usfm"
+  },
+  "ISA-004": {
+   "book": "ISA",
+   "chapter": 4,
+   "path": "chapters/ISA-004.usfm"
+  },
+  "ISA-005": {
+   "book": "ISA",
+   "chapter": 5,
+   "path": "chapters/ISA-005.usfm"
+  },
+  "ISA-006": {
+   "book": "ISA",
+   "chapter": 6,
+   "path": "chapters/ISA-006.usfm"
+  },
+  "ISA-007": {
+   "book": "ISA",
+   "chapter": 7,
+   "path": "chapters/ISA-007.usfm"
+  },
+  "ISA-008": {
+   "book": "ISA",
+   "chapter": 8,
+   "path": "chapters/ISA-008.usfm"
+  },
+  "ISA-009": {
+   "book": "ISA",
+   "chapter": 9,
+   "path": "chapters/ISA-009.usfm"
+  },
+  "ISA-010": {
+   "book": "ISA",
+   "chapter": 10,
+   "path": "chapters/ISA-010.usfm"
+  },
+  "ISA-011": {
+   "book": "ISA",
+   "chapter": 11,
+   "path": "chapters/ISA-011.usfm"
+  },
+  "ISA-012": {
+   "book": "ISA",
+   "chapter": 12,
+   "path": "chapters/ISA-012.usfm"
+  },
+  "ISA-013": {
+   "book": "ISA",
+   "chapter": 13,
+   "path": "chapters/ISA-013.usfm"
+  },
+  "ISA-014": {
+   "book": "ISA",
+   "chapter": 14,
+   "path": "chapters/ISA-014.usfm"
+  },
+  "ISA-015": {
+   "book": "ISA",
+   "chapter": 15,
+   "path": "chapters/ISA-015.usfm"
+  },
+  "ISA-016": {
+   "book": "ISA",
+   "chapter": 16,
+   "path": "chapters/ISA-016.usfm"
+  },
+  "ISA-017": {
+   "book": "ISA",
+   "chapter": 17,
+   "path": "chapters/ISA-017.usfm"
+  },
+  "ISA-018": {
+   "book": "ISA",
+   "chapter": 18,
+   "path": "chapters/ISA-018.usfm"
+  },
+  "ISA-019": {
+   "book": "ISA",
+   "chapter": 19,
+   "path": "chapters/ISA-019.usfm"
+  },
+  "ISA-020": {
+   "book": "ISA",
+   "chapter": 20,
+   "path": "chapters/ISA-020.usfm"
+  },
+  "ISA-021": {
+   "book": "ISA",
+   "chapter": 21,
+   "path": "chapters/ISA-021.usfm"
+  },
+  "ISA-022": {
+   "book": "ISA",
+   "chapter": 22,
+   "path": "chapters/ISA-022.usfm"
+  },
+  "ISA-023": {
+   "book": "ISA",
+   "chapter": 23,
+   "path": "chapters/ISA-023.usfm"
+  },
+  "ISA-024": {
+   "book": "ISA",
+   "chapter": 24,
+   "path": "chapters/ISA-024.usfm"
+  },
+  "ISA-025": {
+   "book": "ISA",
+   "chapter": 25,
+   "path": "chapters/ISA-025.usfm"
+  },
+  "ISA-026": {
+   "book": "ISA",
+   "chapter": 26,
+   "path": "chapters/ISA-026.usfm"
+  },
+  "ISA-027": {
+   "book": "ISA",
+   "chapter": 27,
+   "path": "chapters/ISA-027.usfm"
+  },
+  "ISA-028": {
+   "book": "ISA",
+   "chapter": 28,
+   "path": "chapters/ISA-028.usfm"
+  },
+  "ISA-029": {
+   "book": "ISA",
+   "chapter": 29,
+   "path": "chapters/ISA-029.usfm"
+  },
+  "ISA-030": {
+   "book": "ISA",
+   "chapter": 30,
+   "path": "chapters/ISA-030.usfm"
+  },
+  "ISA-031": {
+   "book": "ISA",
+   "chapter": 31,
+   "path": "chapters/ISA-031.usfm"
+  },
+  "ISA-032": {
+   "book": "ISA",
+   "chapter": 32,
+   "path": "chapters/ISA-032.usfm"
+  },
+  "ISA-033": {
+   "book": "ISA",
+   "chapter": 33,
+   "path": "chapters/ISA-033.usfm"
+  },
+  "ISA-034": {
+   "book": "ISA",
+   "chapter": 34,
+   "path": "chapters/ISA-034.usfm"
+  },
+  "ISA-035": {
+   "book": "ISA",
+   "chapter": 35,
+   "path": "chapters/ISA-035.usfm"
+  },
+  "ISA-036": {
+   "book": "ISA",
+   "chapter": 36,
+   "path": "chapters/ISA-036.usfm"
+  },
+  "ISA-037": {
+   "book": "ISA",
+   "chapter": 37,
+   "path": "chapters/ISA-037.usfm"
+  },
+  "ISA-038": {
+   "book": "ISA",
+   "chapter": 38,
+   "path": "chapters/ISA-038.usfm"
+  },
+  "ISA-039": {
+   "book": "ISA",
+   "chapter": 39,
+   "path": "chapters/ISA-039.usfm"
+  },
+  "ISA-040": {
+   "book": "ISA",
+   "chapter": 40,
+   "path": "chapters/ISA-040.usfm"
+  },
+  "ISA-041": {
+   "book": "ISA",
+   "chapter": 41,
+   "path": "chapters/ISA-041.usfm"
+  },
+  "ISA-042": {
+   "book": "ISA",
+   "chapter": 42,
+   "path": "chapters/ISA-042.usfm"
+  },
+  "ISA-043": {
+   "book": "ISA",
+   "chapter": 43,
+   "path": "chapters/ISA-043.usfm"
+  },
+  "ISA-044": {
+   "book": "ISA",
+   "chapter": 44,
+   "path": "chapters/ISA-044.usfm"
+  },
+  "ISA-045": {
+   "book": "ISA",
+   "chapter": 45,
+   "path": "chapters/ISA-045.usfm"
+  },
+  "ISA-046": {
+   "book": "ISA",
+   "chapter": 46,
+   "path": "chapters/ISA-046.usfm"
+  },
+  "ISA-047": {
+   "book": "ISA",
+   "chapter": 47,
+   "path": "chapters/ISA-047.usfm"
+  },
+  "ISA-048": {
+   "book": "ISA",
+   "chapter": 48,
+   "path": "chapters/ISA-048.usfm"
+  },
+  "ISA-049": {
+   "book": "ISA",
+   "chapter": 49,
+   "path": "chapters/ISA-049.usfm"
+  },
+  "ISA-050": {
+   "book": "ISA",
+   "chapter": 50,
+   "path": "chapters/ISA-050.usfm"
+  },
+  "ISA-051": {
+   "book": "ISA",
+   "chapter": 51,
+   "path": "chapters/ISA-051.usfm"
+  },
+  "ISA-052": {
+   "book": "ISA",
+   "chapter": 52,
+   "path": "chapters/ISA-052.usfm"
+  },
+  "ISA-053": {
+   "book": "ISA",
+   "chapter": 53,
+   "path": "chapters/ISA-053.usfm"
+  },
+  "ISA-054": {
+   "book": "ISA",
+   "chapter": 54,
+   "path": "chapters/ISA-054.usfm"
+  },
+  "ISA-055": {
+   "book": "ISA",
+   "chapter": 55,
+   "path": "chapters/ISA-055.usfm"
+  },
+  "ISA-056": {
+   "book": "ISA",
+   "chapter": 56,
+   "path": "chapters/ISA-056.usfm"
+  },
+  "ISA-057": {
+   "book": "ISA",
+   "chapter": 57,
+   "path": "chapters/ISA-057.usfm"
+  },
+  "ISA-058": {
+   "book": "ISA",
+   "chapter": 58,
+   "path": "chapters/ISA-058.usfm"
+  },
+  "ISA-059": {
+   "book": "ISA",
+   "chapter": 59,
+   "path": "chapters/ISA-059.usfm"
+  },
+  "ISA-060": {
+   "book": "ISA",
+   "chapter": 60,
+   "path": "chapters/ISA-060.usfm"
+  },
+  "ISA-061": {
+   "book": "ISA",
+   "chapter": 61,
+   "path": "chapters/ISA-061.usfm"
+  },
+  "ISA-062": {
+   "book": "ISA",
+   "chapter": 62,
+   "path": "chapters/ISA-062.usfm"
+  },
+  "ISA-063": {
+   "book": "ISA",
+   "chapter": 63,
+   "path": "chapters/ISA-063.usfm"
+  },
+  "ISA-064": {
+   "book": "ISA",
+   "chapter": 64,
+   "path": "chapters/ISA-064.usfm"
+  },
+  "ISA-065": {
+   "book": "ISA",
+   "chapter": 65,
+   "path": "chapters/ISA-065.usfm"
+  },
+  "ISA-066": {
+   "book": "ISA",
+   "chapter": 66,
+   "path": "chapters/ISA-066.usfm"
+  },
+  "JER-001": {
+   "book": "JER",
+   "chapter": 1,
+   "path": "chapters/JER-001.usfm"
+  },
+  "JER-002": {
+   "book": "JER",
+   "chapter": 2,
+   "path": "chapters/JER-002.usfm"
+  },
+  "JER-003": {
+   "book": "JER",
+   "chapter": 3,
+   "path": "chapters/JER-003.usfm"
+  },
+  "JER-004": {
+   "book": "JER",
+   "chapter": 4,
+   "path": "chapters/JER-004.usfm"
+  },
+  "JER-005": {
+   "book": "JER",
+   "chapter": 5,
+   "path": "chapters/JER-005.usfm"
+  },
+  "JER-006": {
+   "book": "JER",
+   "chapter": 6,
+   "path": "chapters/JER-006.usfm"
+  },
+  "JER-007": {
+   "book": "JER",
+   "chapter": 7,
+   "path": "chapters/JER-007.usfm"
+  },
+  "JER-008": {
+   "book": "JER",
+   "chapter": 8,
+   "path": "chapters/JER-008.usfm"
+  },
+  "JER-009": {
+   "book": "JER",
+   "chapter": 9,
+   "path": "chapters/JER-009.usfm"
+  },
+  "JER-010": {
+   "book": "JER",
+   "chapter": 10,
+   "path": "chapters/JER-010.usfm"
+  },
+  "JER-011": {
+   "book": "JER",
+   "chapter": 11,
+   "path": "chapters/JER-011.usfm"
+  },
+  "JER-012": {
+   "book": "JER",
+   "chapter": 12,
+   "path": "chapters/JER-012.usfm"
+  },
+  "JER-013": {
+   "book": "JER",
+   "chapter": 13,
+   "path": "chapters/JER-013.usfm"
+  },
+  "JER-014": {
+   "book": "JER",
+   "chapter": 14,
+   "path": "chapters/JER-014.usfm"
+  },
+  "JER-015": {
+   "book": "JER",
+   "chapter": 15,
+   "path": "chapters/JER-015.usfm"
+  },
+  "JER-016": {
+   "book": "JER",
+   "chapter": 16,
+   "path": "chapters/JER-016.usfm"
+  },
+  "JER-017": {
+   "book": "JER",
+   "chapter": 17,
+   "path": "chapters/JER-017.usfm"
+  },
+  "JER-018": {
+   "book": "JER",
+   "chapter": 18,
+   "path": "chapters/JER-018.usfm"
+  },
+  "JER-019": {
+   "book": "JER",
+   "chapter": 19,
+   "path": "chapters/JER-019.usfm"
+  },
+  "JER-020": {
+   "book": "JER",
+   "chapter": 20,
+   "path": "chapters/JER-020.usfm"
+  },
+  "JER-021": {
+   "book": "JER",
+   "chapter": 21,
+   "path": "chapters/JER-021.usfm"
+  },
+  "JER-022": {
+   "book": "JER",
+   "chapter": 22,
+   "path": "chapters/JER-022.usfm"
+  },
+  "JER-023": {
+   "book": "JER",
+   "chapter": 23,
+   "path": "chapters/JER-023.usfm"
+  },
+  "JER-024": {
+   "book": "JER",
+   "chapter": 24,
+   "path": "chapters/JER-024.usfm"
+  },
+  "JER-025": {
+   "book": "JER",
+   "chapter": 25,
+   "path": "chapters/JER-025.usfm"
+  },
+  "JER-026": {
+   "book": "JER",
+   "chapter": 26,
+   "path": "chapters/JER-026.usfm"
+  },
+  "JER-027": {
+   "book": "JER",
+   "chapter": 27,
+   "path": "chapters/JER-027.usfm"
+  },
+  "JER-028": {
+   "book": "JER",
+   "chapter": 28,
+   "path": "chapters/JER-028.usfm"
+  },
+  "JER-029": {
+   "book": "JER",
+   "chapter": 29,
+   "path": "chapters/JER-029.usfm"
+  },
+  "JER-030": {
+   "book": "JER",
+   "chapter": 30,
+   "path": "chapters/JER-030.usfm"
+  },
+  "JER-031": {
+   "book": "JER",
+   "chapter": 31,
+   "path": "chapters/JER-031.usfm"
+  },
+  "JER-032": {
+   "book": "JER",
+   "chapter": 32,
+   "path": "chapters/JER-032.usfm"
+  },
+  "JER-033": {
+   "book": "JER",
+   "chapter": 33,
+   "path": "chapters/JER-033.usfm"
+  },
+  "JER-034": {
+   "book": "JER",
+   "chapter": 34,
+   "path": "chapters/JER-034.usfm"
+  },
+  "JER-035": {
+   "book": "JER",
+   "chapter": 35,
+   "path": "chapters/JER-035.usfm"
+  },
+  "JER-036": {
+   "book": "JER",
+   "chapter": 36,
+   "path": "chapters/JER-036.usfm"
+  },
+  "JER-037": {
+   "book": "JER",
+   "chapter": 37,
+   "path": "chapters/JER-037.usfm"
+  },
+  "JER-038": {
+   "book": "JER",
+   "chapter": 38,
+   "path": "chapters/JER-038.usfm"
+  },
+  "JER-039": {
+   "book": "JER",
+   "chapter": 39,
+   "path": "chapters/JER-039.usfm"
+  },
+  "JER-040": {
+   "book": "JER",
+   "chapter": 40,
+   "path": "chapters/JER-040.usfm"
+  },
+  "JER-041": {
+   "book": "JER",
+   "chapter": 41,
+   "path": "chapters/JER-041.usfm"
+  },
+  "JER-042": {
+   "book": "JER",
+   "chapter": 42,
+   "path": "chapters/JER-042.usfm"
+  },
+  "JER-043": {
+   "book": "JER",
+   "chapter": 43,
+   "path": "chapters/JER-043.usfm"
+  },
+  "JER-044": {
+   "book": "JER",
+   "chapter": 44,
+   "path": "chapters/JER-044.usfm"
+  },
+  "JER-045": {
+   "book": "JER",
+   "chapter": 45,
+   "path": "chapters/JER-045.usfm"
+  },
+  "JER-046": {
+   "book": "JER",
+   "chapter": 46,
+   "path": "chapters/JER-046.usfm"
+  },
+  "JER-047": {
+   "book": "JER",
+   "chapter": 47,
+   "path": "chapters/JER-047.usfm"
+  },
+  "JER-048": {
+   "book": "JER",
+   "chapter": 48,
+   "path": "chapters/JER-048.usfm"
+  },
+  "JER-049": {
+   "book": "JER",
+   "chapter": 49,
+   "path": "chapters/JER-049.usfm"
+  },
+  "JER-050": {
+   "book": "JER",
+   "chapter": 50,
+   "path": "chapters/JER-050.usfm"
+  },
+  "JER-051": {
+   "book": "JER",
+   "chapter": 51,
+   "path": "chapters/JER-051.usfm"
+  },
+  "JER-052": {
+   "book": "JER",
+   "chapter": 52,
+   "path": "chapters/JER-052.usfm"
+  },
+  "LAM-001": {
+   "book": "LAM",
+   "chapter": 1,
+   "path": "chapters/LAM-001.usfm"
+  },
+  "LAM-002": {
+   "book": "LAM",
+   "chapter": 2,
+   "path": "chapters/LAM-002.usfm"
+  },
+  "LAM-003": {
+   "book": "LAM",
+   "chapter": 3,
+   "path": "chapters/LAM-003.usfm"
+  },
+  "LAM-004": {
+   "book": "LAM",
+   "chapter": 4,
+   "path": "chapters/LAM-004.usfm"
+  },
+  "LAM-005": {
+   "book": "LAM",
+   "chapter": 5,
+   "path": "chapters/LAM-005.usfm"
+  },
+  "EZK-001": {
+   "book": "EZK",
+   "chapter": 1,
+   "path": "chapters/EZK-001.usfm"
+  },
+  "EZK-002": {
+   "book": "EZK",
+   "chapter": 2,
+   "path": "chapters/EZK-002.usfm"
+  },
+  "EZK-003": {
+   "book": "EZK",
+   "chapter": 3,
+   "path": "chapters/EZK-003.usfm"
+  },
+  "EZK-004": {
+   "book": "EZK",
+   "chapter": 4,
+   "path": "chapters/EZK-004.usfm"
+  },
+  "EZK-005": {
+   "book": "EZK",
+   "chapter": 5,
+   "path": "chapters/EZK-005.usfm"
+  },
+  "EZK-006": {
+   "book": "EZK",
+   "chapter": 6,
+   "path": "chapters/EZK-006.usfm"
+  },
+  "EZK-007": {
+   "book": "EZK",
+   "chapter": 7,
+   "path": "chapters/EZK-007.usfm"
+  },
+  "EZK-008": {
+   "book": "EZK",
+   "chapter": 8,
+   "path": "chapters/EZK-008.usfm"
+  },
+  "EZK-009": {
+   "book": "EZK",
+   "chapter": 9,
+   "path": "chapters/EZK-009.usfm"
+  },
+  "EZK-010": {
+   "book": "EZK",
+   "chapter": 10,
+   "path": "chapters/EZK-010.usfm"
+  },
+  "EZK-011": {
+   "book": "EZK",
+   "chapter": 11,
+   "path": "chapters/EZK-011.usfm"
+  },
+  "EZK-012": {
+   "book": "EZK",
+   "chapter": 12,
+   "path": "chapters/EZK-012.usfm"
+  },
+  "EZK-013": {
+   "book": "EZK",
+   "chapter": 13,
+   "path": "chapters/EZK-013.usfm"
+  },
+  "EZK-014": {
+   "book": "EZK",
+   "chapter": 14,
+   "path": "chapters/EZK-014.usfm"
+  },
+  "EZK-015": {
+   "book": "EZK",
+   "chapter": 15,
+   "path": "chapters/EZK-015.usfm"
+  },
+  "EZK-016": {
+   "book": "EZK",
+   "chapter": 16,
+   "path": "chapters/EZK-016.usfm"
+  },
+  "EZK-017": {
+   "book": "EZK",
+   "chapter": 17,
+   "path": "chapters/EZK-017.usfm"
+  },
+  "EZK-018": {
+   "book": "EZK",
+   "chapter": 18,
+   "path": "chapters/EZK-018.usfm"
+  },
+  "EZK-019": {
+   "book": "EZK",
+   "chapter": 19,
+   "path": "chapters/EZK-019.usfm"
+  },
+  "EZK-020": {
+   "book": "EZK",
+   "chapter": 20,
+   "path": "chapters/EZK-020.usfm"
+  },
+  "EZK-021": {
+   "book": "EZK",
+   "chapter": 21,
+   "path": "chapters/EZK-021.usfm"
+  },
+  "EZK-022": {
+   "book": "EZK",
+   "chapter": 22,
+   "path": "chapters/EZK-022.usfm"
+  },
+  "EZK-023": {
+   "book": "EZK",
+   "chapter": 23,
+   "path": "chapters/EZK-023.usfm"
+  },
+  "EZK-024": {
+   "book": "EZK",
+   "chapter": 24,
+   "path": "chapters/EZK-024.usfm"
+  },
+  "EZK-025": {
+   "book": "EZK",
+   "chapter": 25,
+   "path": "chapters/EZK-025.usfm"
+  },
+  "EZK-026": {
+   "book": "EZK",
+   "chapter": 26,
+   "path": "chapters/EZK-026.usfm"
+  },
+  "EZK-027": {
+   "book": "EZK",
+   "chapter": 27,
+   "path": "chapters/EZK-027.usfm"
+  },
+  "EZK-028": {
+   "book": "EZK",
+   "chapter": 28,
+   "path": "chapters/EZK-028.usfm"
+  },
+  "EZK-029": {
+   "book": "EZK",
+   "chapter": 29,
+   "path": "chapters/EZK-029.usfm"
+  },
+  "EZK-030": {
+   "book": "EZK",
+   "chapter": 30,
+   "path": "chapters/EZK-030.usfm"
+  },
+  "EZK-031": {
+   "book": "EZK",
+   "chapter": 31,
+   "path": "chapters/EZK-031.usfm"
+  },
+  "EZK-032": {
+   "book": "EZK",
+   "chapter": 32,
+   "path": "chapters/EZK-032.usfm"
+  },
+  "EZK-033": {
+   "book": "EZK",
+   "chapter": 33,
+   "path": "chapters/EZK-033.usfm"
+  },
+  "EZK-034": {
+   "book": "EZK",
+   "chapter": 34,
+   "path": "chapters/EZK-034.usfm"
+  },
+  "EZK-035": {
+   "book": "EZK",
+   "chapter": 35,
+   "path": "chapters/EZK-035.usfm"
+  },
+  "EZK-036": {
+   "book": "EZK",
+   "chapter": 36,
+   "path": "chapters/EZK-036.usfm"
+  },
+  "EZK-037": {
+   "book": "EZK",
+   "chapter": 37,
+   "path": "chapters/EZK-037.usfm"
+  },
+  "EZK-038": {
+   "book": "EZK",
+   "chapter": 38,
+   "path": "chapters/EZK-038.usfm"
+  },
+  "EZK-039": {
+   "book": "EZK",
+   "chapter": 39,
+   "path": "chapters/EZK-039.usfm"
+  },
+  "EZK-040": {
+   "book": "EZK",
+   "chapter": 40,
+   "path": "chapters/EZK-040.usfm"
+  },
+  "EZK-041": {
+   "book": "EZK",
+   "chapter": 41,
+   "path": "chapters/EZK-041.usfm"
+  },
+  "EZK-042": {
+   "book": "EZK",
+   "chapter": 42,
+   "path": "chapters/EZK-042.usfm"
+  },
+  "EZK-043": {
+   "book": "EZK",
+   "chapter": 43,
+   "path": "chapters/EZK-043.usfm"
+  },
+  "EZK-044": {
+   "book": "EZK",
+   "chapter": 44,
+   "path": "chapters/EZK-044.usfm"
+  },
+  "EZK-045": {
+   "book": "EZK",
+   "chapter": 45,
+   "path": "chapters/EZK-045.usfm"
+  },
+  "EZK-046": {
+   "book": "EZK",
+   "chapter": 46,
+   "path": "chapters/EZK-046.usfm"
+  },
+  "EZK-047": {
+   "book": "EZK",
+   "chapter": 47,
+   "path": "chapters/EZK-047.usfm"
+  },
+  "EZK-048": {
+   "book": "EZK",
+   "chapter": 48,
+   "path": "chapters/EZK-048.usfm"
+  },
+  "HOS-001": {
+   "book": "HOS",
+   "chapter": 1,
+   "path": "chapters/HOS-001.usfm"
+  },
+  "HOS-002": {
+   "book": "HOS",
+   "chapter": 2,
+   "path": "chapters/HOS-002.usfm"
+  },
+  "HOS-003": {
+   "book": "HOS",
+   "chapter": 3,
+   "path": "chapters/HOS-003.usfm"
+  },
+  "HOS-004": {
+   "book": "HOS",
+   "chapter": 4,
+   "path": "chapters/HOS-004.usfm"
+  },
+  "HOS-005": {
+   "book": "HOS",
+   "chapter": 5,
+   "path": "chapters/HOS-005.usfm"
+  },
+  "HOS-006": {
+   "book": "HOS",
+   "chapter": 6,
+   "path": "chapters/HOS-006.usfm"
+  },
+  "HOS-007": {
+   "book": "HOS",
+   "chapter": 7,
+   "path": "chapters/HOS-007.usfm"
+  },
+  "HOS-008": {
+   "book": "HOS",
+   "chapter": 8,
+   "path": "chapters/HOS-008.usfm"
+  },
+  "HOS-009": {
+   "book": "HOS",
+   "chapter": 9,
+   "path": "chapters/HOS-009.usfm"
+  },
+  "HOS-010": {
+   "book": "HOS",
+   "chapter": 10,
+   "path": "chapters/HOS-010.usfm"
+  },
+  "HOS-011": {
+   "book": "HOS",
+   "chapter": 11,
+   "path": "chapters/HOS-011.usfm"
+  },
+  "HOS-012": {
+   "book": "HOS",
+   "chapter": 12,
+   "path": "chapters/HOS-012.usfm"
+  },
+  "HOS-013": {
+   "book": "HOS",
+   "chapter": 13,
+   "path": "chapters/HOS-013.usfm"
+  },
+  "HOS-014": {
+   "book": "HOS",
+   "chapter": 14,
+   "path": "chapters/HOS-014.usfm"
+  },
+  "JOL-001": {
+   "book": "JOL",
+   "chapter": 1,
+   "path": "chapters/JOL-001.usfm"
+  },
+  "JOL-002": {
+   "book": "JOL",
+   "chapter": 2,
+   "path": "chapters/JOL-002.usfm"
+  },
+  "JOL-003": {
+   "book": "JOL",
+   "chapter": 3,
+   "path": "chapters/JOL-003.usfm"
+  },
+  "JOL-004": {
+   "book": "JOL",
+   "chapter": 4,
+   "path": "chapters/JOL-004.usfm"
+  },
+  "AMO-001": {
+   "book": "AMO",
+   "chapter": 1,
+   "path": "chapters/AMO-001.usfm"
+  },
+  "AMO-002": {
+   "book": "AMO",
+   "chapter": 2,
+   "path": "chapters/AMO-002.usfm"
+  },
+  "AMO-003": {
+   "book": "AMO",
+   "chapter": 3,
+   "path": "chapters/AMO-003.usfm"
+  },
+  "AMO-004": {
+   "book": "AMO",
+   "chapter": 4,
+   "path": "chapters/AMO-004.usfm"
+  },
+  "AMO-005": {
+   "book": "AMO",
+   "chapter": 5,
+   "path": "chapters/AMO-005.usfm"
+  },
+  "AMO-006": {
+   "book": "AMO",
+   "chapter": 6,
+   "path": "chapters/AMO-006.usfm"
+  },
+  "AMO-007": {
+   "book": "AMO",
+   "chapter": 7,
+   "path": "chapters/AMO-007.usfm"
+  },
+  "AMO-008": {
+   "book": "AMO",
+   "chapter": 8,
+   "path": "chapters/AMO-008.usfm"
+  },
+  "AMO-009": {
+   "book": "AMO",
+   "chapter": 9,
+   "path": "chapters/AMO-009.usfm"
+  },
+  "OBA-001": {
+   "book": "OBA",
+   "chapter": 1,
+   "path": "chapters/OBA-001.usfm"
+  },
+  "JON-001": {
+   "book": "JON",
+   "chapter": 1,
+   "path": "chapters/JON-001.usfm"
+  },
+  "JON-002": {
+   "book": "JON",
+   "chapter": 2,
+   "path": "chapters/JON-002.usfm"
+  },
+  "JON-003": {
+   "book": "JON",
+   "chapter": 3,
+   "path": "chapters/JON-003.usfm"
+  },
+  "JON-004": {
+   "book": "JON",
+   "chapter": 4,
+   "path": "chapters/JON-004.usfm"
+  },
+  "MIC-001": {
+   "book": "MIC",
+   "chapter": 1,
+   "path": "chapters/MIC-001.usfm"
+  },
+  "MIC-002": {
+   "book": "MIC",
+   "chapter": 2,
+   "path": "chapters/MIC-002.usfm"
+  },
+  "MIC-003": {
+   "book": "MIC",
+   "chapter": 3,
+   "path": "chapters/MIC-003.usfm"
+  },
+  "MIC-004": {
+   "book": "MIC",
+   "chapter": 4,
+   "path": "chapters/MIC-004.usfm"
+  },
+  "MIC-005": {
+   "book": "MIC",
+   "chapter": 5,
+   "path": "chapters/MIC-005.usfm"
+  },
+  "MIC-006": {
+   "book": "MIC",
+   "chapter": 6,
+   "path": "chapters/MIC-006.usfm"
+  },
+  "MIC-007": {
+   "book": "MIC",
+   "chapter": 7,
+   "path": "chapters/MIC-007.usfm"
+  },
+  "NAM-001": {
+   "book": "NAM",
+   "chapter": 1,
+   "path": "chapters/NAM-001.usfm"
+  },
+  "NAM-002": {
+   "book": "NAM",
+   "chapter": 2,
+   "path": "chapters/NAM-002.usfm"
+  },
+  "NAM-003": {
+   "book": "NAM",
+   "chapter": 3,
+   "path": "chapters/NAM-003.usfm"
+  },
+  "HAB-001": {
+   "book": "HAB",
+   "chapter": 1,
+   "path": "chapters/HAB-001.usfm"
+  },
+  "HAB-002": {
+   "book": "HAB",
+   "chapter": 2,
+   "path": "chapters/HAB-002.usfm"
+  },
+  "HAB-003": {
+   "book": "HAB",
+   "chapter": 3,
+   "path": "chapters/HAB-003.usfm"
+  },
+  "ZEP-001": {
+   "book": "ZEP",
+   "chapter": 1,
+   "path": "chapters/ZEP-001.usfm"
+  },
+  "ZEP-002": {
+   "book": "ZEP",
+   "chapter": 2,
+   "path": "chapters/ZEP-002.usfm"
+  },
+  "ZEP-003": {
+   "book": "ZEP",
+   "chapter": 3,
+   "path": "chapters/ZEP-003.usfm"
+  },
+  "HAG-001": {
+   "book": "HAG",
+   "chapter": 1,
+   "path": "chapters/HAG-001.usfm"
+  },
+  "HAG-002": {
+   "book": "HAG",
+   "chapter": 2,
+   "path": "chapters/HAG-002.usfm"
+  },
+  "ZEC-001": {
+   "book": "ZEC",
+   "chapter": 1,
+   "path": "chapters/ZEC-001.usfm"
+  },
+  "ZEC-002": {
+   "book": "ZEC",
+   "chapter": 2,
+   "path": "chapters/ZEC-002.usfm"
+  },
+  "ZEC-003": {
+   "book": "ZEC",
+   "chapter": 3,
+   "path": "chapters/ZEC-003.usfm"
+  },
+  "ZEC-004": {
+   "book": "ZEC",
+   "chapter": 4,
+   "path": "chapters/ZEC-004.usfm"
+  },
+  "ZEC-005": {
+   "book": "ZEC",
+   "chapter": 5,
+   "path": "chapters/ZEC-005.usfm"
+  },
+  "ZEC-006": {
+   "book": "ZEC",
+   "chapter": 6,
+   "path": "chapters/ZEC-006.usfm"
+  },
+  "ZEC-007": {
+   "book": "ZEC",
+   "chapter": 7,
+   "path": "chapters/ZEC-007.usfm"
+  },
+  "ZEC-008": {
+   "book": "ZEC",
+   "chapter": 8,
+   "path": "chapters/ZEC-008.usfm"
+  },
+  "ZEC-009": {
+   "book": "ZEC",
+   "chapter": 9,
+   "path": "chapters/ZEC-009.usfm"
+  },
+  "ZEC-010": {
+   "book": "ZEC",
+   "chapter": 10,
+   "path": "chapters/ZEC-010.usfm"
+  },
+  "ZEC-011": {
+   "book": "ZEC",
+   "chapter": 11,
+   "path": "chapters/ZEC-011.usfm"
+  },
+  "ZEC-012": {
+   "book": "ZEC",
+   "chapter": 12,
+   "path": "chapters/ZEC-012.usfm"
+  },
+  "ZEC-013": {
+   "book": "ZEC",
+   "chapter": 13,
+   "path": "chapters/ZEC-013.usfm"
+  },
+  "ZEC-014": {
+   "book": "ZEC",
+   "chapter": 14,
+   "path": "chapters/ZEC-014.usfm"
+  },
+  "MAL-001": {
+   "book": "MAL",
+   "chapter": 1,
+   "path": "chapters/MAL-001.usfm"
+  },
+  "MAL-002": {
+   "book": "MAL",
+   "chapter": 2,
+   "path": "chapters/MAL-002.usfm"
+  },
+  "MAL-003": {
+   "book": "MAL",
+   "chapter": 3,
+   "path": "chapters/MAL-003.usfm"
+  },
+  "TOB-001": {
+   "book": "TOB",
+   "chapter": 1,
+   "path": "chapters/TOB-001.usfm"
+  },
+  "TOB-002": {
+   "book": "TOB",
+   "chapter": 2,
+   "path": "chapters/TOB-002.usfm"
+  },
+  "TOB-003": {
+   "book": "TOB",
+   "chapter": 3,
+   "path": "chapters/TOB-003.usfm"
+  },
+  "TOB-004": {
+   "book": "TOB",
+   "chapter": 4,
+   "path": "chapters/TOB-004.usfm"
+  },
+  "TOB-005": {
+   "book": "TOB",
+   "chapter": 5,
+   "path": "chapters/TOB-005.usfm"
+  },
+  "TOB-006": {
+   "book": "TOB",
+   "chapter": 6,
+   "path": "chapters/TOB-006.usfm"
+  },
+  "TOB-007": {
+   "book": "TOB",
+   "chapter": 7,
+   "path": "chapters/TOB-007.usfm"
+  },
+  "TOB-008": {
+   "book": "TOB",
+   "chapter": 8,
+   "path": "chapters/TOB-008.usfm"
+  },
+  "TOB-009": {
+   "book": "TOB",
+   "chapter": 9,
+   "path": "chapters/TOB-009.usfm"
+  },
+  "TOB-010": {
+   "book": "TOB",
+   "chapter": 10,
+   "path": "chapters/TOB-010.usfm"
+  },
+  "TOB-011": {
+   "book": "TOB",
+   "chapter": 11,
+   "path": "chapters/TOB-011.usfm"
+  },
+  "TOB-012": {
+   "book": "TOB",
+   "chapter": 12,
+   "path": "chapters/TOB-012.usfm"
+  },
+  "TOB-013": {
+   "book": "TOB",
+   "chapter": 13,
+   "path": "chapters/TOB-013.usfm"
+  },
+  "TOB-014": {
+   "book": "TOB",
+   "chapter": 14,
+   "path": "chapters/TOB-014.usfm"
+  },
+  "JDT-001": {
+   "book": "JDT",
+   "chapter": 1,
+   "path": "chapters/JDT-001.usfm"
+  },
+  "JDT-002": {
+   "book": "JDT",
+   "chapter": 2,
+   "path": "chapters/JDT-002.usfm"
+  },
+  "JDT-003": {
+   "book": "JDT",
+   "chapter": 3,
+   "path": "chapters/JDT-003.usfm"
+  },
+  "JDT-004": {
+   "book": "JDT",
+   "chapter": 4,
+   "path": "chapters/JDT-004.usfm"
+  },
+  "JDT-005": {
+   "book": "JDT",
+   "chapter": 5,
+   "path": "chapters/JDT-005.usfm"
+  },
+  "JDT-006": {
+   "book": "JDT",
+   "chapter": 6,
+   "path": "chapters/JDT-006.usfm"
+  },
+  "JDT-007": {
+   "book": "JDT",
+   "chapter": 7,
+   "path": "chapters/JDT-007.usfm"
+  },
+  "JDT-008": {
+   "book": "JDT",
+   "chapter": 8,
+   "path": "chapters/JDT-008.usfm"
+  },
+  "JDT-009": {
+   "book": "JDT",
+   "chapter": 9,
+   "path": "chapters/JDT-009.usfm"
+  },
+  "JDT-010": {
+   "book": "JDT",
+   "chapter": 10,
+   "path": "chapters/JDT-010.usfm"
+  },
+  "JDT-011": {
+   "book": "JDT",
+   "chapter": 11,
+   "path": "chapters/JDT-011.usfm"
+  },
+  "JDT-012": {
+   "book": "JDT",
+   "chapter": 12,
+   "path": "chapters/JDT-012.usfm"
+  },
+  "JDT-013": {
+   "book": "JDT",
+   "chapter": 13,
+   "path": "chapters/JDT-013.usfm"
+  },
+  "JDT-014": {
+   "book": "JDT",
+   "chapter": 14,
+   "path": "chapters/JDT-014.usfm"
+  },
+  "JDT-015": {
+   "book": "JDT",
+   "chapter": 15,
+   "path": "chapters/JDT-015.usfm"
+  },
+  "JDT-016": {
+   "book": "JDT",
+   "chapter": 16,
+   "path": "chapters/JDT-016.usfm"
+  },
+  "ESG-001": {
+   "book": "ESG",
+   "chapter": 1,
+   "path": "chapters/ESG-001.usfm"
+  },
+  "ESG-002": {
+   "book": "ESG",
+   "chapter": 2,
+   "path": "chapters/ESG-002.usfm"
+  },
+  "ESG-003": {
+   "book": "ESG",
+   "chapter": 3,
+   "path": "chapters/ESG-003.usfm"
+  },
+  "ESG-004": {
+   "book": "ESG",
+   "chapter": 4,
+   "path": "chapters/ESG-004.usfm"
+  },
+  "ESG-005": {
+   "book": "ESG",
+   "chapter": 5,
+   "path": "chapters/ESG-005.usfm"
+  },
+  "ESG-006": {
+   "book": "ESG",
+   "chapter": 6,
+   "path": "chapters/ESG-006.usfm"
+  },
+  "ESG-007": {
+   "book": "ESG",
+   "chapter": 7,
+   "path": "chapters/ESG-007.usfm"
+  },
+  "ESG-008": {
+   "book": "ESG",
+   "chapter": 8,
+   "path": "chapters/ESG-008.usfm"
+  },
+  "ESG-009": {
+   "book": "ESG",
+   "chapter": 9,
+   "path": "chapters/ESG-009.usfm"
+  },
+  "ESG-010": {
+   "book": "ESG",
+   "chapter": 10,
+   "path": "chapters/ESG-010.usfm"
+  },
+  "WIS-001": {
+   "book": "WIS",
+   "chapter": 1,
+   "path": "chapters/WIS-001.usfm"
+  },
+  "WIS-002": {
+   "book": "WIS",
+   "chapter": 2,
+   "path": "chapters/WIS-002.usfm"
+  },
+  "WIS-003": {
+   "book": "WIS",
+   "chapter": 3,
+   "path": "chapters/WIS-003.usfm"
+  },
+  "WIS-004": {
+   "book": "WIS",
+   "chapter": 4,
+   "path": "chapters/WIS-004.usfm"
+  },
+  "WIS-005": {
+   "book": "WIS",
+   "chapter": 5,
+   "path": "chapters/WIS-005.usfm"
+  },
+  "WIS-006": {
+   "book": "WIS",
+   "chapter": 6,
+   "path": "chapters/WIS-006.usfm"
+  },
+  "WIS-007": {
+   "book": "WIS",
+   "chapter": 7,
+   "path": "chapters/WIS-007.usfm"
+  },
+  "WIS-008": {
+   "book": "WIS",
+   "chapter": 8,
+   "path": "chapters/WIS-008.usfm"
+  },
+  "WIS-009": {
+   "book": "WIS",
+   "chapter": 9,
+   "path": "chapters/WIS-009.usfm"
+  },
+  "WIS-010": {
+   "book": "WIS",
+   "chapter": 10,
+   "path": "chapters/WIS-010.usfm"
+  },
+  "WIS-011": {
+   "book": "WIS",
+   "chapter": 11,
+   "path": "chapters/WIS-011.usfm"
+  },
+  "WIS-012": {
+   "book": "WIS",
+   "chapter": 12,
+   "path": "chapters/WIS-012.usfm"
+  },
+  "WIS-013": {
+   "book": "WIS",
+   "chapter": 13,
+   "path": "chapters/WIS-013.usfm"
+  },
+  "WIS-014": {
+   "book": "WIS",
+   "chapter": 14,
+   "path": "chapters/WIS-014.usfm"
+  },
+  "WIS-015": {
+   "book": "WIS",
+   "chapter": 15,
+   "path": "chapters/WIS-015.usfm"
+  },
+  "WIS-016": {
+   "book": "WIS",
+   "chapter": 16,
+   "path": "chapters/WIS-016.usfm"
+  },
+  "WIS-017": {
+   "book": "WIS",
+   "chapter": 17,
+   "path": "chapters/WIS-017.usfm"
+  },
+  "WIS-018": {
+   "book": "WIS",
+   "chapter": 18,
+   "path": "chapters/WIS-018.usfm"
+  },
+  "WIS-019": {
+   "book": "WIS",
+   "chapter": 19,
+   "path": "chapters/WIS-019.usfm"
+  },
+  "SIR-001": {
+   "book": "SIR",
+   "chapter": 1,
+   "path": "chapters/SIR-001.usfm"
+  },
+  "SIR-002": {
+   "book": "SIR",
+   "chapter": 2,
+   "path": "chapters/SIR-002.usfm"
+  },
+  "SIR-003": {
+   "book": "SIR",
+   "chapter": 3,
+   "path": "chapters/SIR-003.usfm"
+  },
+  "SIR-004": {
+   "book": "SIR",
+   "chapter": 4,
+   "path": "chapters/SIR-004.usfm"
+  },
+  "SIR-005": {
+   "book": "SIR",
+   "chapter": 5,
+   "path": "chapters/SIR-005.usfm"
+  },
+  "SIR-006": {
+   "book": "SIR",
+   "chapter": 6,
+   "path": "chapters/SIR-006.usfm"
+  },
+  "SIR-007": {
+   "book": "SIR",
+   "chapter": 7,
+   "path": "chapters/SIR-007.usfm"
+  },
+  "SIR-008": {
+   "book": "SIR",
+   "chapter": 8,
+   "path": "chapters/SIR-008.usfm"
+  },
+  "SIR-009": {
+   "book": "SIR",
+   "chapter": 9,
+   "path": "chapters/SIR-009.usfm"
+  },
+  "SIR-010": {
+   "book": "SIR",
+   "chapter": 10,
+   "path": "chapters/SIR-010.usfm"
+  },
+  "SIR-011": {
+   "book": "SIR",
+   "chapter": 11,
+   "path": "chapters/SIR-011.usfm"
+  },
+  "SIR-012": {
+   "book": "SIR",
+   "chapter": 12,
+   "path": "chapters/SIR-012.usfm"
+  },
+  "SIR-013": {
+   "book": "SIR",
+   "chapter": 13,
+   "path": "chapters/SIR-013.usfm"
+  },
+  "SIR-014": {
+   "book": "SIR",
+   "chapter": 14,
+   "path": "chapters/SIR-014.usfm"
+  },
+  "SIR-015": {
+   "book": "SIR",
+   "chapter": 15,
+   "path": "chapters/SIR-015.usfm"
+  },
+  "SIR-016": {
+   "book": "SIR",
+   "chapter": 16,
+   "path": "chapters/SIR-016.usfm"
+  },
+  "SIR-017": {
+   "book": "SIR",
+   "chapter": 17,
+   "path": "chapters/SIR-017.usfm"
+  },
+  "SIR-018": {
+   "book": "SIR",
+   "chapter": 18,
+   "path": "chapters/SIR-018.usfm"
+  },
+  "SIR-019": {
+   "book": "SIR",
+   "chapter": 19,
+   "path": "chapters/SIR-019.usfm"
+  },
+  "SIR-020": {
+   "book": "SIR",
+   "chapter": 20,
+   "path": "chapters/SIR-020.usfm"
+  },
+  "SIR-021": {
+   "book": "SIR",
+   "chapter": 21,
+   "path": "chapters/SIR-021.usfm"
+  },
+  "SIR-022": {
+   "book": "SIR",
+   "chapter": 22,
+   "path": "chapters/SIR-022.usfm"
+  },
+  "SIR-023": {
+   "book": "SIR",
+   "chapter": 23,
+   "path": "chapters/SIR-023.usfm"
+  },
+  "SIR-024": {
+   "book": "SIR",
+   "chapter": 24,
+   "path": "chapters/SIR-024.usfm"
+  },
+  "SIR-025": {
+   "book": "SIR",
+   "chapter": 25,
+   "path": "chapters/SIR-025.usfm"
+  },
+  "SIR-026": {
+   "book": "SIR",
+   "chapter": 26,
+   "path": "chapters/SIR-026.usfm"
+  },
+  "SIR-027": {
+   "book": "SIR",
+   "chapter": 27,
+   "path": "chapters/SIR-027.usfm"
+  },
+  "SIR-028": {
+   "book": "SIR",
+   "chapter": 28,
+   "path": "chapters/SIR-028.usfm"
+  },
+  "SIR-029": {
+   "book": "SIR",
+   "chapter": 29,
+   "path": "chapters/SIR-029.usfm"
+  },
+  "SIR-030": {
+   "book": "SIR",
+   "chapter": 30,
+   "path": "chapters/SIR-030.usfm"
+  },
+  "SIR-031": {
+   "book": "SIR",
+   "chapter": 31,
+   "path": "chapters/SIR-031.usfm"
+  },
+  "SIR-032": {
+   "book": "SIR",
+   "chapter": 32,
+   "path": "chapters/SIR-032.usfm"
+  },
+  "SIR-033": {
+   "book": "SIR",
+   "chapter": 33,
+   "path": "chapters/SIR-033.usfm"
+  },
+  "SIR-034": {
+   "book": "SIR",
+   "chapter": 34,
+   "path": "chapters/SIR-034.usfm"
+  },
+  "SIR-035": {
+   "book": "SIR",
+   "chapter": 35,
+   "path": "chapters/SIR-035.usfm"
+  },
+  "SIR-036": {
+   "book": "SIR",
+   "chapter": 36,
+   "path": "chapters/SIR-036.usfm"
+  },
+  "SIR-037": {
+   "book": "SIR",
+   "chapter": 37,
+   "path": "chapters/SIR-037.usfm"
+  },
+  "SIR-038": {
+   "book": "SIR",
+   "chapter": 38,
+   "path": "chapters/SIR-038.usfm"
+  },
+  "SIR-039": {
+   "book": "SIR",
+   "chapter": 39,
+   "path": "chapters/SIR-039.usfm"
+  },
+  "SIR-040": {
+   "book": "SIR",
+   "chapter": 40,
+   "path": "chapters/SIR-040.usfm"
+  },
+  "SIR-041": {
+   "book": "SIR",
+   "chapter": 41,
+   "path": "chapters/SIR-041.usfm"
+  },
+  "SIR-042": {
+   "book": "SIR",
+   "chapter": 42,
+   "path": "chapters/SIR-042.usfm"
+  },
+  "SIR-043": {
+   "book": "SIR",
+   "chapter": 43,
+   "path": "chapters/SIR-043.usfm"
+  },
+  "SIR-044": {
+   "book": "SIR",
+   "chapter": 44,
+   "path": "chapters/SIR-044.usfm"
+  },
+  "SIR-045": {
+   "book": "SIR",
+   "chapter": 45,
+   "path": "chapters/SIR-045.usfm"
+  },
+  "SIR-046": {
+   "book": "SIR",
+   "chapter": 46,
+   "path": "chapters/SIR-046.usfm"
+  },
+  "SIR-047": {
+   "book": "SIR",
+   "chapter": 47,
+   "path": "chapters/SIR-047.usfm"
+  },
+  "SIR-048": {
+   "book": "SIR",
+   "chapter": 48,
+   "path": "chapters/SIR-048.usfm"
+  },
+  "SIR-049": {
+   "book": "SIR",
+   "chapter": 49,
+   "path": "chapters/SIR-049.usfm"
+  },
+  "SIR-050": {
+   "book": "SIR",
+   "chapter": 50,
+   "path": "chapters/SIR-050.usfm"
+  },
+  "SIR-051": {
+   "book": "SIR",
+   "chapter": 51,
+   "path": "chapters/SIR-051.usfm"
+  },
+  "BAR-001": {
+   "book": "BAR",
+   "chapter": 1,
+   "path": "chapters/BAR-001.usfm"
+  },
+  "BAR-002": {
+   "book": "BAR",
+   "chapter": 2,
+   "path": "chapters/BAR-002.usfm"
+  },
+  "BAR-003": {
+   "book": "BAR",
+   "chapter": 3,
+   "path": "chapters/BAR-003.usfm"
+  },
+  "BAR-004": {
+   "book": "BAR",
+   "chapter": 4,
+   "path": "chapters/BAR-004.usfm"
+  },
+  "BAR-005": {
+   "book": "BAR",
+   "chapter": 5,
+   "path": "chapters/BAR-005.usfm"
+  },
+  "LJE-001": {
+   "book": "LJE",
+   "chapter": 1,
+   "path": "chapters/LJE-001.usfm"
+  },
+  "SUS-001": {
+   "book": "SUS",
+   "chapter": 1,
+   "path": "chapters/SUS-001.usfm"
+  },
+  "BEL-001": {
+   "book": "BEL",
+   "chapter": 1,
+   "path": "chapters/BEL-001.usfm"
+  },
+  "1MA-001": {
+   "book": "1MA",
+   "chapter": 1,
+   "path": "chapters/1MA-001.usfm"
+  },
+  "1MA-002": {
+   "book": "1MA",
+   "chapter": 2,
+   "path": "chapters/1MA-002.usfm"
+  },
+  "1MA-003": {
+   "book": "1MA",
+   "chapter": 3,
+   "path": "chapters/1MA-003.usfm"
+  },
+  "1MA-004": {
+   "book": "1MA",
+   "chapter": 4,
+   "path": "chapters/1MA-004.usfm"
+  },
+  "1MA-005": {
+   "book": "1MA",
+   "chapter": 5,
+   "path": "chapters/1MA-005.usfm"
+  },
+  "1MA-006": {
+   "book": "1MA",
+   "chapter": 6,
+   "path": "chapters/1MA-006.usfm"
+  },
+  "1MA-007": {
+   "book": "1MA",
+   "chapter": 7,
+   "path": "chapters/1MA-007.usfm"
+  },
+  "1MA-008": {
+   "book": "1MA",
+   "chapter": 8,
+   "path": "chapters/1MA-008.usfm"
+  },
+  "1MA-009": {
+   "book": "1MA",
+   "chapter": 9,
+   "path": "chapters/1MA-009.usfm"
+  },
+  "1MA-010": {
+   "book": "1MA",
+   "chapter": 10,
+   "path": "chapters/1MA-010.usfm"
+  },
+  "1MA-011": {
+   "book": "1MA",
+   "chapter": 11,
+   "path": "chapters/1MA-011.usfm"
+  },
+  "1MA-012": {
+   "book": "1MA",
+   "chapter": 12,
+   "path": "chapters/1MA-012.usfm"
+  },
+  "1MA-013": {
+   "book": "1MA",
+   "chapter": 13,
+   "path": "chapters/1MA-013.usfm"
+  },
+  "1MA-014": {
+   "book": "1MA",
+   "chapter": 14,
+   "path": "chapters/1MA-014.usfm"
+  },
+  "1MA-015": {
+   "book": "1MA",
+   "chapter": 15,
+   "path": "chapters/1MA-015.usfm"
+  },
+  "1MA-016": {
+   "book": "1MA",
+   "chapter": 16,
+   "path": "chapters/1MA-016.usfm"
+  },
+  "2MA-001": {
+   "book": "2MA",
+   "chapter": 1,
+   "path": "chapters/2MA-001.usfm"
+  },
+  "2MA-002": {
+   "book": "2MA",
+   "chapter": 2,
+   "path": "chapters/2MA-002.usfm"
+  },
+  "2MA-003": {
+   "book": "2MA",
+   "chapter": 3,
+   "path": "chapters/2MA-003.usfm"
+  },
+  "2MA-004": {
+   "book": "2MA",
+   "chapter": 4,
+   "path": "chapters/2MA-004.usfm"
+  },
+  "2MA-005": {
+   "book": "2MA",
+   "chapter": 5,
+   "path": "chapters/2MA-005.usfm"
+  },
+  "2MA-006": {
+   "book": "2MA",
+   "chapter": 6,
+   "path": "chapters/2MA-006.usfm"
+  },
+  "2MA-007": {
+   "book": "2MA",
+   "chapter": 7,
+   "path": "chapters/2MA-007.usfm"
+  },
+  "2MA-008": {
+   "book": "2MA",
+   "chapter": 8,
+   "path": "chapters/2MA-008.usfm"
+  },
+  "2MA-009": {
+   "book": "2MA",
+   "chapter": 9,
+   "path": "chapters/2MA-009.usfm"
+  },
+  "2MA-010": {
+   "book": "2MA",
+   "chapter": 10,
+   "path": "chapters/2MA-010.usfm"
+  },
+  "2MA-011": {
+   "book": "2MA",
+   "chapter": 11,
+   "path": "chapters/2MA-011.usfm"
+  },
+  "2MA-012": {
+   "book": "2MA",
+   "chapter": 12,
+   "path": "chapters/2MA-012.usfm"
+  },
+  "2MA-013": {
+   "book": "2MA",
+   "chapter": 13,
+   "path": "chapters/2MA-013.usfm"
+  },
+  "2MA-014": {
+   "book": "2MA",
+   "chapter": 14,
+   "path": "chapters/2MA-014.usfm"
+  },
+  "2MA-015": {
+   "book": "2MA",
+   "chapter": 15,
+   "path": "chapters/2MA-015.usfm"
+  },
+  "1ES-001": {
+   "book": "1ES",
+   "chapter": 1,
+   "path": "chapters/1ES-001.usfm"
+  },
+  "1ES-002": {
+   "book": "1ES",
+   "chapter": 2,
+   "path": "chapters/1ES-002.usfm"
+  },
+  "1ES-003": {
+   "book": "1ES",
+   "chapter": 3,
+   "path": "chapters/1ES-003.usfm"
+  },
+  "1ES-004": {
+   "book": "1ES",
+   "chapter": 4,
+   "path": "chapters/1ES-004.usfm"
+  },
+  "1ES-005": {
+   "book": "1ES",
+   "chapter": 5,
+   "path": "chapters/1ES-005.usfm"
+  },
+  "1ES-006": {
+   "book": "1ES",
+   "chapter": 6,
+   "path": "chapters/1ES-006.usfm"
+  },
+  "1ES-007": {
+   "book": "1ES",
+   "chapter": 7,
+   "path": "chapters/1ES-007.usfm"
+  },
+  "1ES-008": {
+   "book": "1ES",
+   "chapter": 8,
+   "path": "chapters/1ES-008.usfm"
+  },
+  "1ES-009": {
+   "book": "1ES",
+   "chapter": 9,
+   "path": "chapters/1ES-009.usfm"
+  },
+  "MAN-001": {
+   "book": "MAN",
+   "chapter": 1,
+   "path": "chapters/MAN-001.usfm"
+  },
+  "3MA-001": {
+   "book": "3MA",
+   "chapter": 1,
+   "path": "chapters/3MA-001.usfm"
+  },
+  "3MA-002": {
+   "book": "3MA",
+   "chapter": 2,
+   "path": "chapters/3MA-002.usfm"
+  },
+  "3MA-003": {
+   "book": "3MA",
+   "chapter": 3,
+   "path": "chapters/3MA-003.usfm"
+  },
+  "3MA-004": {
+   "book": "3MA",
+   "chapter": 4,
+   "path": "chapters/3MA-004.usfm"
+  },
+  "3MA-005": {
+   "book": "3MA",
+   "chapter": 5,
+   "path": "chapters/3MA-005.usfm"
+  },
+  "3MA-006": {
+   "book": "3MA",
+   "chapter": 6,
+   "path": "chapters/3MA-006.usfm"
+  },
+  "3MA-007": {
+   "book": "3MA",
+   "chapter": 7,
+   "path": "chapters/3MA-007.usfm"
+  },
+  "4MA-001": {
+   "book": "4MA",
+   "chapter": 1,
+   "path": "chapters/4MA-001.usfm"
+  },
+  "4MA-002": {
+   "book": "4MA",
+   "chapter": 2,
+   "path": "chapters/4MA-002.usfm"
+  },
+  "4MA-003": {
+   "book": "4MA",
+   "chapter": 3,
+   "path": "chapters/4MA-003.usfm"
+  },
+  "4MA-004": {
+   "book": "4MA",
+   "chapter": 4,
+   "path": "chapters/4MA-004.usfm"
+  },
+  "4MA-005": {
+   "book": "4MA",
+   "chapter": 5,
+   "path": "chapters/4MA-005.usfm"
+  },
+  "4MA-006": {
+   "book": "4MA",
+   "chapter": 6,
+   "path": "chapters/4MA-006.usfm"
+  },
+  "4MA-007": {
+   "book": "4MA",
+   "chapter": 7,
+   "path": "chapters/4MA-007.usfm"
+  },
+  "4MA-008": {
+   "book": "4MA",
+   "chapter": 8,
+   "path": "chapters/4MA-008.usfm"
+  },
+  "4MA-009": {
+   "book": "4MA",
+   "chapter": 9,
+   "path": "chapters/4MA-009.usfm"
+  },
+  "4MA-010": {
+   "book": "4MA",
+   "chapter": 10,
+   "path": "chapters/4MA-010.usfm"
+  },
+  "4MA-011": {
+   "book": "4MA",
+   "chapter": 11,
+   "path": "chapters/4MA-011.usfm"
+  },
+  "4MA-012": {
+   "book": "4MA",
+   "chapter": 12,
+   "path": "chapters/4MA-012.usfm"
+  },
+  "4MA-013": {
+   "book": "4MA",
+   "chapter": 13,
+   "path": "chapters/4MA-013.usfm"
+  },
+  "4MA-014": {
+   "book": "4MA",
+   "chapter": 14,
+   "path": "chapters/4MA-014.usfm"
+  },
+  "4MA-015": {
+   "book": "4MA",
+   "chapter": 15,
+   "path": "chapters/4MA-015.usfm"
+  },
+  "4MA-016": {
+   "book": "4MA",
+   "chapter": 16,
+   "path": "chapters/4MA-016.usfm"
+  },
+  "4MA-017": {
+   "book": "4MA",
+   "chapter": 17,
+   "path": "chapters/4MA-017.usfm"
+  },
+  "4MA-018": {
+   "book": "4MA",
+   "chapter": 18,
+   "path": "chapters/4MA-018.usfm"
+  },
+  "DAN-001": {
+   "book": "DAN",
+   "chapter": 1,
+   "path": "chapters/DAN-001.usfm"
+  },
+  "DAN-002": {
+   "book": "DAN",
+   "chapter": 2,
+   "path": "chapters/DAN-002.usfm"
+  },
+  "DAN-003": {
+   "book": "DAN",
+   "chapter": 3,
+   "path": "chapters/DAN-003.usfm"
+  },
+  "DAN-004": {
+   "book": "DAN",
+   "chapter": 4,
+   "path": "chapters/DAN-004.usfm"
+  },
+  "DAN-005": {
+   "book": "DAN",
+   "chapter": 5,
+   "path": "chapters/DAN-005.usfm"
+  },
+  "DAN-006": {
+   "book": "DAN",
+   "chapter": 6,
+   "path": "chapters/DAN-006.usfm"
+  },
+  "DAN-007": {
+   "book": "DAN",
+   "chapter": 7,
+   "path": "chapters/DAN-007.usfm"
+  },
+  "DAN-008": {
+   "book": "DAN",
+   "chapter": 8,
+   "path": "chapters/DAN-008.usfm"
+  },
+  "DAN-009": {
+   "book": "DAN",
+   "chapter": 9,
+   "path": "chapters/DAN-009.usfm"
+  },
+  "DAN-010": {
+   "book": "DAN",
+   "chapter": 10,
+   "path": "chapters/DAN-010.usfm"
+  },
+  "DAN-011": {
+   "book": "DAN",
+   "chapter": 11,
+   "path": "chapters/DAN-011.usfm"
+  },
+  "DAN-012": {
+   "book": "DAN",
+   "chapter": 12,
+   "path": "chapters/DAN-012.usfm"
+  },
+  "BAK-001": {
+   "book": "BAK",
+   "chapter": 1,
+   "path": "chapters/BAK-001.usfm"
+  }
+ }
+}

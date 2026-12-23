@@ -1,0 +1,8001 @@
+{
+ "GEN-001": {
+  "applied": 71,
+  "skipped": [
+   "v5 “ 'Night.': anchor not found (matches=0, n=1)",
+   "v5 ” 'Night.': anchor not found (matches=0, n=1)",
+   "v5 p 'And there was evening': anchor not found (matches=0, n=1)",
+   "v8 p 'And there was evening': anchor not found (matches=0, n=1)",
+   "v27 q2 'in the image of God': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 15,
+   "”": 15
+  },
+  "heading_lines": [
+   "\\s1 The Creation",
+   "\\s2 The First Day",
+   "\\s2 The Second Day",
+   "\\s2 The Third Day",
+   "\\s2 The Fourth Day",
+   "\\s2 The Fifth Day",
+   "\\s2 The Sixth Day"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "and the darkness.",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "place,",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "and the dry land appeared.",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "gatherings",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "bearing seed",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "and according to its likeness,",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "to give light",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "having life,",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "whales,",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "every living reptile,",
+    "applied": true
+   },
+   {
+    "v": "24",
+    "anchor": "creature",
+    "applied": true
+   },
+   {
+    "v": "30",
+    "anchor": "breath of life,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-002": {
+  "applied": 46,
+  "skipped": [
+   "v18 “ 'It is not good': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [
+   "v23 q2 'because she was taken'"
+  ],
+  "auto": [
+   "v23: added \\q1 (needed for valid structure)"
+  ],
+  "quotes": {
+   "“": 2,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 The Seventh Day",
+   "\\s1 Man and Woman in the Garden"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v5 p None: would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "world",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "began to do.",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "they were made,",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "to the eye",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "the knowledge of good and evil.",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "mayest freely eat,",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "surely die.",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "suitable to him.",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "that was the name",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "gave names",
+    "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "formed the rib",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "of my bones,",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "woman,",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "of her husband.",
+    "applied": true
+   },
+   {
+    "v": "24",
+    "anchor": "cleave to his wife,",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-003": {
+  "applied": 83,
+  "skipped": [
+   "v13 “ 'The serpent': anchor not found (matches=1, n=2)",
+   "v13 ” 'and I ate.': anchor not found (matches=1, n=2)",
+   "v17 q1 'cursed is the ground': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 12,
+   "”": 12
+  },
+  "heading_lines": [
+   "\\s1 The Serpent’s Deception",
+   "\\s1 God Arraigns Adam and Eve",
+   "\\s1 The Fate of the Serpent",
+   "\\s1 The Punishment of Mankind",
+   "\\s1 The Expulsion from Paradise"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v23 p None: would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "Ye shall not surely die.",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "thy voice",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "was naked",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "wast naked,",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "watch against thy head,",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "watch against his heel.",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "shall be to thy husband,",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "Life,",
+    "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "God said,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-004": {
+  "applied": 55,
+  "skipped": [
+   "v14 ” 'might slay him.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 10,
+   "”": 9
+  },
+  "heading_lines": [
+   "\\s1 Cain and Abel",
+   "\\s1 The Descendants of Cain",
+   "\\s1 Seth and Enosh"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "after some time",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "also brought",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "and I shall be hidden",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "suffer seven-fold vengeance;",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "built a city;",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "invented the psaltery",
+    "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "also bore",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "sorrow",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "grief.",
+    "applied": true
+   },
+   {
+    "v": "26",
+    "anchor": "hoped to call",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-005": {
+  "applied": 23,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 The Descendants of Adam",
+   "\\s1 God Takes Up Enoch",
+   "\\s1 From Methuselah to Noah"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "of men",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "his name Adam,",
+    "applied": true
+   },
+   {
+    "v": "25",
+    "anchor": "an hundred and sixty and seven years,",
+    "applied": true
+   },
+   {
+    "v": "26",
+    "anchor": "eight hundred and two years,",
+    "applied": true
+   },
+   {
+    "v": "32",
+    "anchor": "Cham,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-006": {
+  "applied": 29,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 Corruption on the Earth",
+   "\\s1 Noah’s Favor with God",
+   "\\s1 Preparing the Ark"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "sons of God",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "grieved",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "Cham,",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "A period",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "compartments,",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "on the side;",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "flood of water",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "pairs of all,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-007": {
+  "applied": 13,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The Great Flood"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "family",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "flood-gates",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-008": {
+  "applied": 21,
+  "skipped": [],
+  "ambiguous": [
+   "v21 “ 'I will not'"
+  ],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 The Ark Rests on Ararat",
+   "\\s1 Noah Sends a Raven and a Dove",
+   "\\s1 Exiting the Ark",
+   "\\s1 Noah Builds an Altar"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "7",
+    "anchor": "a raven;",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "and it went forth",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "a dove",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-009": {
+  "applied": 38,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [
+   "v26: added \\p (needed for valid structure)"
+  ],
+  "quotes": {
+   "“": 5,
+   "”": 5
+  },
+  "heading_lines": [
+   "\\s1 The Covenant of the Rainbow",
+   "\\s1 Noah’s Shame and Canaan’s Curse",
+   "\\s1 Shem’s Blessing and Noah’s Death"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "power.",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "green herbs.",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "living creature",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "and all flesh,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-010": {
+  "applied": 10,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The Table of Nations",
+   "\\s2 The Japhethites",
+   "\\s2 The Hamites",
+   "\\s2 The Semites"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "GEN-011": {
+  "applied": 12,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 The Tower of Babel",
+   "\\s1 Genealogy from Shem to Abram",
+   "\\s1 Terah’s Descendants"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "GEN-012": {
+  "applied": 25,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 4,
+   "”": 4,
+   "‘": 2,
+   "’": 2
+  },
+  "heading_lines": [
+   "\\s1 The Call of Abram",
+   "\\s1 Abram and Sarai in Egypt"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "GEN-013": {
+  "applied": 19,
+  "skipped": [
+   "v8 F 'brethren.': anchor is not immediately preceded by a footnote"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 Abram and Lot Part Ways",
+   "\\s1 Lot Proceeds toward Sodom",
+   "\\s1 God Renews the Promise to Abram"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "5",
+    "anchor": "and tents.",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "dust of the earth;",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "removed his tent,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-014": {
+  "applied": 25,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 The War of the Kings",
+   "\\s1 Abram Rescues Lot",
+   "\\s1 Melchizedek Blesses Abram"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "met with one consent",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "Hebrew;",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "power.",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "horses",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-015": {
+  "applied": 37,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "”": 11,
+   "“": 10
+  },
+  "heading_lines": [
+   "\\s1 God’s Covenant with Abram",
+   "\\s1 God Confirms His Promise"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "sat down by them.",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "property.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-016": {
+  "applied": 33,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 8,
+   "”": 9
+  },
+  "heading_lines": [
+   "\\s1 Hagar and Ishmael"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-017": {
+  "applied": 39,
+  "skipped": [
+   "v15 “ 'Sara thy wife—': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 11,
+   "”": 12
+  },
+  "heading_lines": [
+   "\\s1 Abraham to Father Many Nations",
+   "\\s1 The Covenant of Circumcision"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-018": {
+  "applied": 70,
+  "skipped": [
+   "v5 ” 'to thy servant.': anchor not found (matches=0, n=1)",
+   "v31 “ 'I will not destroy it,': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 23,
+   "”": 23
+  },
+  "heading_lines": [
+   "\\s1 The Three Visitors",
+   "\\s1 Sarah Laughs at the Promise",
+   "\\s1 Abraham Intercedes for Sodom"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "12",
+    "anchor": "The thing has not",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "correspond",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-019": {
+  "applied": 52,
+  "skipped": [
+   "v2 “ 'Lo! my lords,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "”": 13,
+   "“": 12
+  },
+  "heading_lines": [
+   "\\s1 Lot Welcomes the Angels",
+   "\\s1 Lot Flees to Zoar",
+   "\\s1 The Destruction of Sodom and Gomorrah",
+   "\\s1 Lot and His Daughters"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "8",
+    "anchor": "roof.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-020": {
+  "applied": 33,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 9,
+   "”": 9,
+   "’": 3,
+   "‘": 2
+  },
+  "heading_lines": [
+   "\\s1 Abraham, Sarah, and Abimelech"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-021": {
+  "applied": 40,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 11,
+   "”": 11
+  },
+  "heading_lines": [
+   "\\s1 The Birth of Isaac",
+   "\\s1 Sarah Turns against Hagar",
+   "\\s1 The Covenant at Beersheba"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "GEN-022": {
+  "applied": 35,
+  "skipped": [
+   "v1 “ 'Lo! I am here.': anchor not found (matches=0, n=1)",
+   "v1 ” 'am here.': anchor not found (matches=0, n=1)",
+   "v8 ” 'my son.': anchor not found (matches=0, n=1)",
+   "v11 “ 'Behold, I am here.': anchor not found (matches=0, n=1)",
+   "v11 ” 'am here.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 10,
+   "”": 9
+  },
+  "heading_lines": [
+   "\\s1 The Offering of Isaac",
+   "\\s1 The LORD Provides the Sacrifice",
+   "\\s1 The Sons of Nahor"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v9 p None: would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [
+   {
+    "v": "13",
+    "anchor": "plant of Sabec;",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-023": {
+  "applied": 22,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 6,
+   "”": 6
+  },
+  "heading_lines": [
+   "\\s1 The Death and Burial of Sarah"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "GEN-024": {
+  "applied": 107,
+  "skipped": [
+   "v14 ’ 'done drinking—': anchor not found (matches=0, n=1)",
+   "v14 ’ 'done drinking—': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 24,
+   "”": 24,
+   "‘": 13,
+   "’": 11
+  },
+  "heading_lines": [
+   "\\s1 A Wife for Isaac",
+   "\\s1 Rebekah Is Chosen",
+   "\\s1 Isaac Marries Rebekah"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v18 p None: would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-025": {
+  "applied": 40,
+  "skipped": [
+   "v23 F 'greater shall serve the less.': anchor is not immediately preceded by a footnote",
+   "v32 ” 'belong to me?': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 6,
+   "”": 5
+  },
+  "heading_lines": [
+   "\\s1 Abraham and Keturah",
+   "\\s1 The Death of Abraham",
+   "\\s1 The Descendants of Ishmael",
+   "\\s1 Jacob and Esau",
+   "\\s1 Esau Sells His Birthright"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "17",
+    "anchor": "fathers.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-026": {
+  "applied": 49,
+  "skipped": [
+   "v20 ‘ 'The water is theirs': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 12,
+   "”": 12,
+   "’": 1
+  },
+  "heading_lines": [
+   "\\s1 God’s Promise to Isaac",
+   "\\s1 Isaac Deceives Abimelech",
+   "\\s1 Isaac’s Prosperity",
+   "\\s1 Isaac’s Covenant with Abimelech",
+   "\\s1 Esau’s Wives"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-027": {
+  "applied": 101,
+  "skipped": [
+   "v1 “ 'Behold, I am here.': anchor not found (matches=0, n=1)",
+   "v1 ” 'am here.': anchor not found (matches=0, n=1)",
+   "v13 ” 'and bring them me.': anchor not found (matches=0, n=1)",
+   "v18 “ 'Behold I am here;': anchor not found (matches=0, n=1)",
+   "v24 “ 'I am.': anchor not found (matches=0, n=1)",
+   "v24 ” 'I am.': anchor not found (matches=0, n=1)",
+   "v38 “ 'Hast thou only one blessing,': anchor not found (matches=0, n=1)",
+   "v39 q1 None: duplicate verse-start marker",
+   "v40 q1 'and there shall be a time': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 28,
+   "”": 28,
+   "‘": 1,
+   "’": 1
+  },
+  "heading_lines": [
+   "\\s1 Isaac Blesses Jacob",
+   "\\s1 Esau’s Lost Hope"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v24 p None: would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "GEN-028": {
+  "applied": 21,
+  "skipped": [
+   "v11 F 'one': anchor is not immediately preceded by a footnote",
+   "v18 F 'he \\\\\\\\add had\\\\\\\\add* laid': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 6,
+   "”": 6
+  },
+  "heading_lines": [
+   "\\s1 Jacob’s Departure",
+   "\\s1 Esau Marries Mahalath",
+   "\\s1 Jacob’s Ladder",
+   "\\s1 The Stone of Bethel"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "13",
+    "anchor": "stood upon it,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-029": {
+  "applied": 43,
+  "skipped": [
+   "v5 “ 'We do know \\\\\\\\add him\\\\\\\\add*.': anchor not found (matches=0, n=1)",
+   "v5 ” '\\\\\\\\add him\\\\\\\\add*.': anchor not found (matches=0, n=1)",
+   "v19 “ '\\\\\\\\add It is\\\\\\\\add* better': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 17,
+   "”": 18
+  },
+  "heading_lines": [
+   "\\s1 Jacob Meets Rachel",
+   "\\s1 Jacob Marries Leah and Rachel",
+   "\\s1 Reuben, Simeon, Levi, and Judah"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "started and went",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "full month.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-030": {
+  "applied": 55,
+  "skipped": [
+   "v41 F 'But he did not put them in': anchor not found (matches=0, n=1)",
+   "v11 “ '\\\\\\\\add It is\\\\\\\\add* happily:': anchor not found (matches=0, n=1)",
+   "v11 ” '\\\\\\\\add It is\\\\\\\\add* happily:': anchor not found (matches=0, n=1)",
+   "v15 “ '\\\\\\\\add Is it\\\\\\\\add* not enough': anchor not found (matches=0, n=1)",
+   "v15 “ 'Not so: let him lie': anchor not found (matches=1, n=2)",
+   "v15 ” \"for thy son's mandrakes.\": anchor not found (matches=1, n=2)",
+   "v28 ” 'I will give \\\\\\\\add them\\\\\\\\add*.': anchor not found (matches=0, n=1)",
+   "v31 “ 'Thou shalt not give me anything;': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 19,
+   "”": 20
+  },
+  "heading_lines": [
+   "\\s1 Dan and Naphtali",
+   "\\s1 Gad and Asher",
+   "\\s1 Issachar, Zebulun, and Dinah",
+   "\\s1 Joseph",
+   "\\s1 Jacob Prospers"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "27",
+    "anchor": "I would augur",
+    "applied": true
+   },
+   {
+    "v": "28",
+    "anchor": "me thy wages,",
+    "applied": true
+   },
+   {
+    "v": "30",
+    "anchor": "since my coming;",
+    "applied": true
+   },
+   {
+    "v": "33",
+    "anchor": "answer for me",
+    "applied": true
+   },
+   {
+    "v": "36",
+    "anchor": "and Jacob.",
+    "applied": true
+   },
+   {
+    "v": "37",
+    "anchor": "he drew off",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-031": {
+  "applied": 58,
+  "skipped": [
+   "v2 F 'before.': anchor is not immediately preceded by a footnote",
+   "v44 ” 'between me and thee.': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [
+   "v8 ” 'thy reward,'",
+   "v8 ” 'thy reward,'"
+  ],
+  "auto": [],
+  "quotes": {
+   "“": 26,
+   "”": 25
+  },
+  "heading_lines": [
+   "\\s1 Jacob Flees from Laban",
+   "\\s1 Laban Pursues Jacob",
+   "\\s1 Jacob’s Covenant with Laban"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "in a dream,",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-032": {
+  "applied": 45,
+  "skipped": [
+   "v5 “ 'Thus saith thy servant Jacob;': anchor not found (matches=1, n=2)",
+   "v10 “ 'Depart quickly': anchor not found (matches=1, n=2)",
+   "v18 “ 'Whose art thou?': anchor not found (matches=1, n=2)",
+   "v27 “ 'I will not let thee go,': anchor not found (matches=1, n=2)",
+   "v30 “ 'Wherefore dost thou ask': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 17,
+   "”": 21
+  },
+  "heading_lines": [
+   "\\s1 Jacob Wrestles with God"
+  ],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "host of God",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "me.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check) (1 MT heading(s) unplaced)"
+ },
+ "GEN-033": {
+  "applied": 24,
+  "skipped": [
+   "v8 “ 'That thy servant might find grace': anchor not found (matches=1, n=2)",
+   "v15 “ 'Why so? it is enough': anchor not found (matches=1, n=2)",
+   "v15 ” 'before thee, \\\\\\\\add my\\\\\\\\add* lord.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 8,
+   "”": 9
+  },
+  "heading_lines": [
+   "\\s1 Jacob Meets Esau",
+   "\\s1 Jacob Settles in Shechem"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "lifted up his eyes,",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "strength of the children,",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "took up a position",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-034": {
+  "applied": 24,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 7,
+   "”": 7
+  },
+  "heading_lines": [
+   "\\s1 The Defiling of Dinah",
+   "\\s1 The Revenge of Dinah’s Brothers"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "Evite,",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "kindly",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "must not be.",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "thing,",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "herds,",
+    "applied": true
+   },
+   {
+    "v": "27",
+    "anchor": "wounded,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-035": {
+  "applied": 23,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [
+   "v22: added \\p (needed for valid structure)"
+  ],
+  "quotes": {
+   "“": 5,
+   "”": 5
+  },
+  "heading_lines": [
+   "\\s1 Jacob Returns to Bethel",
+   "\\s1 Benjamin Born, Rachel Dies",
+   "\\s1 The Sons of Jacob",
+   "\\s1 The Death of Isaac"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "destroyed them to this day.",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "[And Jacob removed from Bæthel,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-036": {
+  "applied": 22,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The Descendants of Esau",
+   "\\s1 The Descendants of Seir",
+   "\\s1 The Kings of Edom"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "GEN-037": {
+  "applied": 49,
+  "skipped": [
+   "v13 “ 'Behold, I \\\\\\\\add am here\\\\\\\\add*.': anchor not found (matches=0, n=1)",
+   "v13 ” '\\\\\\\\add am here\\\\\\\\add*.': anchor not found (matches=0, n=1)",
+   "v16 ” '\\\\\\\\add their flocks\\\\\\\\add*.': anchor not found (matches=0, n=1)",
+   "v17 “ 'Let us go to Dothaim;': anchor not found (matches=1, n=2)",
+   "v17 ” 'Let us go to Dothaim;': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 18,
+   "”": 17
+  },
+  "heading_lines": [
+   "\\s1 Joseph Sold into Egypt",
+   "\\s1 Jacob Mourns Joseph"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "and Joseph brought to Israel",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "dreamed another dream,",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "kill him.",
+    "applied": true
+   },
+   {
+    "v": "25",
+    "anchor": "myrrh;",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-038": {
+  "applied": 39,
+  "skipped": [
+   "v16 “ 'What wilt thou give me': anchor not found (matches=1, n=2)",
+   "v17 “ '\\\\\\\\add Well\\\\\\\\add*, if thou wilt give me': anchor not found (matches=0, n=2)",
+   "v18 “ 'Thy ring, and thy': anchor not found (matches=1, n=2)",
+   "v22 “ 'There is no harlot here.': anchor not found (matches=1, n=2)",
+   "v22 ” 'There is no harlot here.': anchor not found (matches=1, n=2)",
+   "v24 “ 'Bring her out,': anchor not found (matches=1, n=2)",
+   "v25 “ 'See whose is this ring': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 14,
+   "”": 19
+  },
+  "heading_lines": [
+   "\\s1 Judah and Tamar",
+   "\\s1 The Birth of Perez and Zerah"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "16",
+    "anchor": "his way to her,",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "bracelet,",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-039": {
+  "applied": 22,
+  "skipped": [
+   "v14 “ 'Lie with me,': anchor not found (matches=1, n=2)",
+   "v17 “ 'I will lie with thee.': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 6,
+   "”": 8
+  },
+  "heading_lines": [
+   "\\s1 Joseph and Potiphar’s Wife",
+   "\\s1 Joseph Falsely Imprisoned"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "captain of the guard,",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "it came to pass",
+    "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "as many as were",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-040": {
+  "applied": 16,
+  "skipped": [
+   "v8 “ 'Is not the interpretation': anchor not found (matches=1, n=2)",
+   "v8 ” 'tell \\\\\\\\add them\\\\\\\\add* then to me.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 6,
+   "”": 6
+  },
+  "heading_lines": [
+   "\\s1 The Cupbearer and the Baker"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "5",
+    "anchor": "had a dream",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "dream a vine",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-041": {
+  "applied": 42,
+  "skipped": [
+   "v2 F 'And lo, there came up': anchor is not immediately preceded by a footnote",
+   "v44 ” 'land of Egypt.': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 12,
+   "”": 11
+  },
+  "heading_lines": [
+   "\\s1 The Dreams of Pharaoh",
+   "\\s1 Joseph Interprets Pharaoh’s Dreams",
+   "\\s1 Joseph Given Charge of Egypt",
+   "\\s1 The Seven Years of Plenty",
+   "\\s1 The Famine Begins"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "full years",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "interpret it to Pharao.",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "had a dream",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "say concerning thee",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "it was not perceptible",
+    "applied": true
+   },
+   {
+    "v": "40",
+    "anchor": "word;",
+    "applied": true
+   },
+   {
+    "v": "51",
+    "anchor": "my father's house.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-042": {
+  "applied": 46,
+  "skipped": [
+   "v28 “ 'What is this that': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 19,
+   "”": 20
+  },
+  "heading_lines": [
+   "\\s1 Joseph’s Brothers Sent to Egypt",
+   "\\s1 Joseph’s Brothers Return to Canaan"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "23",
+    "anchor": "understood them;",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-043": {
+  "applied": 40,
+  "skipped": [
+   "v3 “ 'Ye shall not see': anchor not found (matches=1, n=2)",
+   "v5 ” 'unless your younger brother be with you.': anchor not found (matches=1, n=2)",
+   "v7 “ 'Does your father yet live,': anchor not found (matches=1, n=2)",
+   "v7 “ 'Bring your brother?': anchor not found (matches=1, n=3)",
+   "v7 ” 'Bring your brother?': anchor not found (matches=1, n=2)",
+   "v20 “ 'We pray \\\\\\\\add thee\\\\\\\\add*, Sir;': anchor not found (matches=0, n=1)",
+   "v23 “ '\\\\\\\\add God deal\\\\\\\\add* mercifully': anchor not found (matches=0, n=1)",
+   "v27 “ 'Is your father,': anchor not found (matches=1, n=2)",
+   "v28 “ 'Blessed be that man': anchor not found (matches=1, n=2)",
+   "v28 ” 'by God;—': anchor not found (matches=0, n=1)",
+   "v29 “ 'God have mercy on thee,': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 13,
+   "”": 18
+  },
+  "heading_lines": [
+   "\\s1 The Return to Egypt with Benjamin",
+   "\\s1 Joseph’s Hospitality to His Brothers"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "23",
+    "anchor": "I have enough",
+    "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "lifted up his eyes,",
+    "applied": true
+   },
+   {
+    "v": "33",
+    "anchor": "looked with amazement",
+    "applied": true
+   },
+   {
+    "v": "34",
+    "anchor": "five times as much",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-044": {
+  "applied": 44,
+  "skipped": [
+   "v31 F 'the grave.': anchor is not immediately preceded by a footnote",
+   "v4 “ 'Why have ye returned': anchor not found (matches=1, n=2)",
+   "v5 ” 'in that which ye have done.': anchor not found (matches=1, n=2)",
+   "v28 “ 'devoured of wild beasts,': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 18,
+   "”": 19
+  },
+  "heading_lines": [
+   "\\s1 Benjamin and the Silver Cup",
+   "\\s1 Judah Pleads for Benjamin"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "5",
+    "anchor": "out of which",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "whereas God",
+    "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "the grave.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-045": {
+  "applied": 32,
+  "skipped": [
+   "v4 “ 'I am your brother Joseph,': anchor not found (matches=1, n=2)",
+   "v17 “ 'Do this;': anchor not found (matches=1, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 11,
+   "”": 12
+  },
+  "heading_lines": [
+   "\\s1 Joseph Reveals His Identity",
+   "\\s1 Joseph Sends for His Father",
+   "\\s1 Pharaoh Invites Jacob to Egypt",
+   "\\s1 The Revival of Jacob"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "26",
+    "anchor": "amazed,",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-046": {
+  "applied": 53,
+  "skipped": [
+   "v13 li1 'were Esron,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 5,
+   "”": 5,
+   "‘": 3,
+   "’": 3
+  },
+  "heading_lines": [
+   "\\s1 Jacob’s Journey to Egypt",
+   "\\s1 Those Who Went to Egypt",
+   "\\s2 The Children of Leah",
+   "\\s2 The Children of Zilpah",
+   "\\s2 The Children of Rachel",
+   "\\s2 The Children of Bilhah",
+   "\\s1 Jacob Arrives in Egypt"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "26",
+    "anchor": "loins,",
+    "applied": true
+   },
+   {
+    "v": "28",
+    "anchor": "Heroes,",
+    "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "made ready",
+    "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "abundant weeping.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-047": {
+  "applied": 53,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 15,
+   "”": 15
+  },
+  "heading_lines": [
+   "\\s1 Jacob Settles in Goshen",
+   "\\s1 The Famine Continues",
+   "\\s1 The Israelites Prosper in Goshen"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "we will dwell",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "GEN-048": {
+  "applied": 45,
+  "skipped": [
+   "v9 p None: duplicate verse-start marker",
+   "v16 q2 'may He bless': anchor not found (matches=0, n=1)",
+   "v20 q1 None: duplicate verse-start marker",
+   "v20 q2 '‘God make thee': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 12,
+   "”": 12,
+   "‘": 1,
+   "’": 2
+  },
+  "heading_lines": [
+   "\\s1 Jacob Blesses Ephraim and Manasseh"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "GEN-049": {
+  "applied": 106,
+  "skipped": [
+   "v3 F 'art my first-born,': anchor not found (matches=0, n=1)",
+   "v13 q2 'and he shall': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 Jacob Blesses His Sons",
+   "\\s1 The Death of Jacob"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "REJECTED: text differs near ' of thy father and thy mother—it has prevailed above the ble'"
+ },
+ "GEN-050": {
+  "applied": 43,
+  "skipped": [
+   "v15 “ 'Let us take heed,': anchor not found (matches=0, n=1)",
+   "v18 “ 'We, these persons,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 8,
+   "‘": 2,
+   "’": 2,
+   "”": 10
+  },
+  "heading_lines": [
+   "\\s1 Mourning and Burial for Jacob",
+   "\\s1 Joseph Comforts His Brothers",
+   "\\s1 The Death of Joseph"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "17",
+    "anchor": "pardon",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "sides",
+    "applied": true
+   },
+   {
+    "v": "26",
+    "anchor": "they prepared his corpse,",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "EXO-001": {
+  "applied": 23,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 5,
+   "”": 5
+  },
+  "heading_lines": [
+   "\\s1 The Israelites Multiply in Egypt",
+   "\\s1 Oppression by a New King"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "EXO-002": {
+  "status": "no valid result"
+ },
+ "EXO-003": {
+  "status": "no valid result"
+ },
+ "EXO-004": {
+  "status": "no valid result"
+ },
+ "EXO-005": {
+  "status": "no valid result"
+ },
+ "EXO-006": {
+  "status": "no valid result"
+ },
+ "EXO-007": {
+  "status": "no valid result"
+ },
+ "EXO-008": {
+  "status": "no valid result"
+ },
+ "EXO-009": {
+  "status": "no valid result"
+ },
+ "EXO-010": {
+  "status": "no valid result"
+ },
+ "EXO-011": {
+  "status": "no valid result"
+ },
+ "EXO-012": {
+  "status": "no valid result"
+ },
+ "EXO-013": {
+  "status": "no valid result"
+ },
+ "EXO-014": {
+  "status": "no valid result"
+ },
+ "EXO-015": {
+  "status": "no valid result"
+ },
+ "EXO-016": {
+  "status": "no valid result"
+ },
+ "EXO-017": {
+  "status": "no valid result"
+ },
+ "EXO-018": {
+  "status": "no valid result"
+ },
+ "EXO-019": {
+  "status": "no valid result"
+ },
+ "EXO-020": {
+  "status": "no valid result"
+ },
+ "EXO-021": {
+  "status": "no valid result"
+ },
+ "EXO-022": {
+  "status": "no valid result"
+ },
+ "EXO-023": {
+  "status": "no valid result"
+ },
+ "EXO-024": {
+  "status": "no valid result"
+ },
+ "EXO-025": {
+  "status": "no valid result"
+ },
+ "EXO-026": {
+  "status": "no valid result"
+ },
+ "EXO-027": {
+  "status": "no valid result"
+ },
+ "EXO-028": {
+  "status": "no valid result"
+ },
+ "EXO-029": {
+  "status": "no valid result"
+ },
+ "EXO-030": {
+  "status": "no valid result"
+ },
+ "EXO-031": {
+  "status": "no valid result"
+ },
+ "EXO-032": {
+  "status": "no valid result"
+ },
+ "EXO-033": {
+  "status": "no valid result"
+ },
+ "EXO-034": {
+  "status": "no valid result"
+ },
+ "EXO-035": {
+  "status": "no valid result"
+ },
+ "EXO-036": {
+  "status": "no valid result"
+ },
+ "EXO-037": {
+  "status": "no valid result"
+ },
+ "EXO-038": {
+  "status": "no valid result"
+ },
+ "EXO-039": {
+  "status": "no valid result"
+ },
+ "EXO-040": {
+  "status": "no valid result"
+ },
+ "LEV-001": {
+  "status": "no valid result"
+ },
+ "LEV-002": {
+  "status": "no valid result"
+ },
+ "LEV-003": {
+  "status": "no valid result"
+ },
+ "LEV-004": {
+  "status": "no valid result"
+ },
+ "LEV-005": {
+  "status": "no valid result"
+ },
+ "LEV-006": {
+  "status": "no valid result"
+ },
+ "LEV-007": {
+  "status": "no valid result"
+ },
+ "LEV-008": {
+  "status": "no valid result"
+ },
+ "LEV-009": {
+  "status": "no valid result"
+ },
+ "LEV-010": {
+  "status": "no valid result"
+ },
+ "LEV-011": {
+  "status": "no valid result"
+ },
+ "LEV-012": {
+  "status": "no valid result"
+ },
+ "LEV-013": {
+  "status": "no valid result"
+ },
+ "LEV-014": {
+  "status": "no valid result"
+ },
+ "LEV-015": {
+  "status": "no valid result"
+ },
+ "LEV-016": {
+  "status": "no valid result"
+ },
+ "LEV-017": {
+  "status": "no valid result"
+ },
+ "LEV-018": {
+  "status": "no valid result"
+ },
+ "LEV-019": {
+  "status": "no valid result"
+ },
+ "LEV-020": {
+  "status": "no valid result"
+ },
+ "LEV-021": {
+  "status": "no valid result"
+ },
+ "LEV-022": {
+  "status": "no valid result"
+ },
+ "LEV-023": {
+  "status": "no valid result"
+ },
+ "LEV-024": {
+  "status": "no valid result"
+ },
+ "LEV-025": {
+  "status": "no valid result"
+ },
+ "LEV-026": {
+  "status": "no valid result"
+ },
+ "LEV-027": {
+  "status": "no valid result"
+ },
+ "NUM-001": {
+  "status": "no valid result"
+ },
+ "NUM-002": {
+  "status": "no valid result"
+ },
+ "NUM-003": {
+  "status": "no valid result"
+ },
+ "NUM-004": {
+  "status": "no valid result"
+ },
+ "NUM-005": {
+  "status": "no valid result"
+ },
+ "NUM-006": {
+  "status": "no valid result"
+ },
+ "NUM-007": {
+  "status": "no valid result"
+ },
+ "NUM-008": {
+  "status": "no valid result"
+ },
+ "NUM-009": {
+  "status": "no valid result"
+ },
+ "NUM-010": {
+  "status": "no valid result"
+ },
+ "NUM-011": {
+  "status": "no valid result"
+ },
+ "NUM-012": {
+  "status": "no valid result"
+ },
+ "NUM-013": {
+  "status": "no valid result"
+ },
+ "NUM-014": {
+  "status": "no valid result"
+ },
+ "NUM-015": {
+  "status": "no valid result"
+ },
+ "NUM-016": {
+  "status": "no valid result"
+ },
+ "NUM-017": {
+  "status": "no valid result"
+ },
+ "NUM-018": {
+  "status": "no valid result"
+ },
+ "NUM-019": {
+  "status": "no valid result"
+ },
+ "NUM-020": {
+  "status": "no valid result"
+ },
+ "NUM-021": {
+  "status": "no valid result"
+ },
+ "NUM-022": {
+  "status": "no valid result"
+ },
+ "NUM-023": {
+  "status": "no valid result"
+ },
+ "NUM-024": {
+  "status": "no valid result"
+ },
+ "NUM-025": {
+  "status": "no valid result"
+ },
+ "NUM-026": {
+  "status": "no valid result"
+ },
+ "NUM-027": {
+  "status": "no valid result"
+ },
+ "NUM-028": {
+  "status": "no valid result"
+ },
+ "NUM-029": {
+  "status": "no valid result"
+ },
+ "NUM-030": {
+  "status": "no valid result"
+ },
+ "NUM-031": {
+  "status": "no valid result"
+ },
+ "NUM-032": {
+  "status": "no valid result"
+ },
+ "NUM-033": {
+  "status": "no valid result"
+ },
+ "NUM-034": {
+  "status": "no valid result"
+ },
+ "NUM-035": {
+  "status": "no valid result"
+ },
+ "NUM-036": {
+  "status": "no valid result"
+ },
+ "DEU-001": {
+  "status": "no valid result"
+ },
+ "DEU-002": {
+  "status": "no valid result"
+ },
+ "DEU-003": {
+  "status": "no valid result"
+ },
+ "DEU-004": {
+  "status": "no valid result"
+ },
+ "DEU-005": {
+  "status": "no valid result"
+ },
+ "DEU-006": {
+  "status": "no valid result"
+ },
+ "DEU-007": {
+  "status": "no valid result"
+ },
+ "DEU-008": {
+  "status": "no valid result"
+ },
+ "DEU-009": {
+  "status": "no valid result"
+ },
+ "DEU-010": {
+  "status": "no valid result"
+ },
+ "DEU-011": {
+  "status": "no valid result"
+ },
+ "DEU-012": {
+  "status": "no valid result"
+ },
+ "DEU-013": {
+  "status": "no valid result"
+ },
+ "DEU-014": {
+  "status": "no valid result"
+ },
+ "DEU-015": {
+  "status": "no valid result"
+ },
+ "DEU-016": {
+  "status": "no valid result"
+ },
+ "DEU-017": {
+  "status": "no valid result"
+ },
+ "DEU-018": {
+  "status": "no valid result"
+ },
+ "DEU-019": {
+  "status": "no valid result"
+ },
+ "DEU-020": {
+  "status": "no valid result"
+ },
+ "DEU-021": {
+  "status": "no valid result"
+ },
+ "DEU-022": {
+  "status": "no valid result"
+ },
+ "DEU-023": {
+  "status": "no valid result"
+ },
+ "DEU-024": {
+  "status": "no valid result"
+ },
+ "DEU-025": {
+  "status": "no valid result"
+ },
+ "DEU-026": {
+  "status": "no valid result"
+ },
+ "DEU-027": {
+  "status": "no valid result"
+ },
+ "DEU-028": {
+  "status": "no valid result"
+ },
+ "DEU-029": {
+  "status": "no valid result"
+ },
+ "DEU-030": {
+  "status": "no valid result"
+ },
+ "DEU-031": {
+  "status": "no valid result"
+ },
+ "DEU-032": {
+  "status": "no valid result"
+ },
+ "DEU-033": {
+  "status": "no valid result"
+ },
+ "DEU-034": {
+  "status": "no valid result"
+ },
+ "JOS-001": {
+  "status": "no valid result"
+ },
+ "JOS-002": {
+  "status": "no valid result"
+ },
+ "JOS-003": {
+  "status": "no valid result"
+ },
+ "JOS-004": {
+  "status": "no valid result"
+ },
+ "JOS-005": {
+  "status": "no valid result"
+ },
+ "JOS-006": {
+  "status": "no valid result"
+ },
+ "JOS-007": {
+  "status": "no valid result"
+ },
+ "JOS-008": {
+  "status": "no valid result"
+ },
+ "JOS-009": {
+  "status": "no valid result"
+ },
+ "JOS-010": {
+  "status": "no valid result"
+ },
+ "JOS-011": {
+  "status": "no valid result"
+ },
+ "JOS-012": {
+  "status": "no valid result"
+ },
+ "JOS-013": {
+  "status": "no valid result"
+ },
+ "JOS-014": {
+  "status": "no valid result"
+ },
+ "JOS-015": {
+  "status": "no valid result"
+ },
+ "JOS-016": {
+  "status": "no valid result"
+ },
+ "JOS-017": {
+  "status": "no valid result"
+ },
+ "JOS-018": {
+  "status": "no valid result"
+ },
+ "JOS-019": {
+  "status": "no valid result"
+ },
+ "JOS-020": {
+  "status": "no valid result"
+ },
+ "JOS-021": {
+  "status": "no valid result"
+ },
+ "JOS-022": {
+  "status": "no valid result"
+ },
+ "JOS-023": {
+  "status": "no valid result"
+ },
+ "JOS-024": {
+  "status": "no valid result"
+ },
+ "JDG-001": {
+  "status": "no valid result"
+ },
+ "JDG-002": {
+  "status": "no valid result"
+ },
+ "JDG-003": {
+  "status": "no valid result"
+ },
+ "JDG-004": {
+  "status": "no valid result"
+ },
+ "JDG-005": {
+  "status": "no valid result"
+ },
+ "JDG-006": {
+  "status": "no valid result"
+ },
+ "JDG-007": {
+  "status": "no valid result"
+ },
+ "JDG-008": {
+  "status": "no valid result"
+ },
+ "JDG-009": {
+  "status": "no valid result"
+ },
+ "JDG-010": {
+  "status": "no valid result"
+ },
+ "JDG-011": {
+  "status": "no valid result"
+ },
+ "JDG-012": {
+  "status": "no valid result"
+ },
+ "JDG-013": {
+  "status": "no valid result"
+ },
+ "JDG-014": {
+  "status": "no valid result"
+ },
+ "JDG-015": {
+  "status": "no valid result"
+ },
+ "JDG-016": {
+  "status": "no valid result"
+ },
+ "JDG-017": {
+  "status": "no valid result"
+ },
+ "JDG-018": {
+  "status": "no valid result"
+ },
+ "JDG-019": {
+  "status": "no valid result"
+ },
+ "JDG-020": {
+  "status": "no valid result"
+ },
+ "JDG-021": {
+  "status": "no valid result"
+ },
+ "RUT-001": {
+  "applied": 41,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 7,
+   "”": 7
+  },
+  "heading_lines": [
+   "\\s1 Naomi Becomes a Widow",
+   "\\s1 Ruth’s Loyalty to Naomi",
+   "\\s1 The Return to Bethlehem"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v4 p 'and they dwelt': would start a paragraph/heading mid-sentence",
+   "v9 p 'and she kissed them': would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "RUT-002": {
+  "status": "no valid result"
+ },
+ "RUT-003": {
+  "status": "no valid result"
+ },
+ "RUT-004": {
+  "status": "no valid result"
+ },
+ "1SA-001": {
+  "status": "no valid result"
+ },
+ "1SA-002": {
+  "status": "no valid result"
+ },
+ "1SA-003": {
+  "status": "no valid result"
+ },
+ "1SA-004": {
+  "status": "no valid result"
+ },
+ "1SA-005": {
+  "status": "no valid result"
+ },
+ "1SA-006": {
+  "status": "no valid result"
+ },
+ "1SA-007": {
+  "status": "no valid result"
+ },
+ "1SA-008": {
+  "status": "no valid result"
+ },
+ "1SA-009": {
+  "status": "no valid result"
+ },
+ "1SA-010": {
+  "status": "no valid result"
+ },
+ "1SA-011": {
+  "status": "no valid result"
+ },
+ "1SA-012": {
+  "status": "no valid result"
+ },
+ "1SA-013": {
+  "status": "no valid result"
+ },
+ "1SA-014": {
+  "status": "no valid result"
+ },
+ "1SA-015": {
+  "status": "no valid result"
+ },
+ "1SA-016": {
+  "status": "no valid result"
+ },
+ "1SA-017": {
+  "status": "no valid result"
+ },
+ "1SA-018": {
+  "status": "no valid result"
+ },
+ "1SA-019": {
+  "status": "no valid result"
+ },
+ "1SA-020": {
+  "status": "no valid result"
+ },
+ "1SA-021": {
+  "status": "no valid result"
+ },
+ "1SA-022": {
+  "status": "no valid result"
+ },
+ "1SA-023": {
+  "status": "no valid result"
+ },
+ "1SA-024": {
+  "status": "no valid result"
+ },
+ "1SA-025": {
+  "status": "no valid result"
+ },
+ "1SA-026": {
+  "status": "no valid result"
+ },
+ "1SA-027": {
+  "status": "no valid result"
+ },
+ "1SA-028": {
+  "status": "no valid result"
+ },
+ "1SA-029": {
+  "status": "no valid result"
+ },
+ "1SA-030": {
+  "status": "no valid result"
+ },
+ "1SA-031": {
+  "status": "no valid result"
+ },
+ "2SA-001": {
+  "status": "no valid result"
+ },
+ "2SA-002": {
+  "status": "no valid result"
+ },
+ "2SA-003": {
+  "status": "no valid result"
+ },
+ "2SA-004": {
+  "status": "no valid result"
+ },
+ "2SA-005": {
+  "status": "no valid result"
+ },
+ "2SA-006": {
+  "status": "no valid result"
+ },
+ "2SA-007": {
+  "status": "no valid result"
+ },
+ "2SA-008": {
+  "status": "no valid result"
+ },
+ "2SA-009": {
+  "status": "no valid result"
+ },
+ "2SA-010": {
+  "status": "no valid result"
+ },
+ "2SA-011": {
+  "status": "no valid result"
+ },
+ "2SA-012": {
+  "status": "no valid result"
+ },
+ "2SA-013": {
+  "status": "no valid result"
+ },
+ "2SA-014": {
+  "status": "no valid result"
+ },
+ "2SA-015": {
+  "status": "no valid result"
+ },
+ "2SA-016": {
+  "status": "no valid result"
+ },
+ "2SA-017": {
+  "status": "no valid result"
+ },
+ "2SA-018": {
+  "status": "no valid result"
+ },
+ "2SA-019": {
+  "status": "no valid result"
+ },
+ "2SA-020": {
+  "status": "no valid result"
+ },
+ "2SA-021": {
+  "status": "no valid result"
+ },
+ "2SA-022": {
+  "status": "no valid result"
+ },
+ "2SA-023": {
+  "status": "no valid result"
+ },
+ "2SA-024": {
+  "status": "no valid result"
+ },
+ "1KI-001": {
+  "status": "no valid result"
+ },
+ "1KI-002": {
+  "status": "no valid result"
+ },
+ "1KI-003": {
+  "status": "no valid result"
+ },
+ "1KI-004": {
+  "status": "no valid result"
+ },
+ "1KI-005": {
+  "status": "no valid result"
+ },
+ "1KI-006": {
+  "status": "no valid result"
+ },
+ "1KI-007": {
+  "status": "no valid result"
+ },
+ "1KI-008": {
+  "status": "no valid result"
+ },
+ "1KI-009": {
+  "status": "no valid result"
+ },
+ "1KI-010": {
+  "status": "no valid result"
+ },
+ "1KI-011": {
+  "status": "no valid result"
+ },
+ "1KI-012": {
+  "status": "no valid result"
+ },
+ "1KI-013": {
+  "status": "no valid result"
+ },
+ "1KI-014": {
+  "status": "no valid result"
+ },
+ "1KI-015": {
+  "status": "no valid result"
+ },
+ "1KI-016": {
+  "status": "no valid result"
+ },
+ "1KI-017": {
+  "status": "no valid result"
+ },
+ "1KI-018": {
+  "status": "no valid result"
+ },
+ "1KI-019": {
+  "status": "no valid result"
+ },
+ "1KI-020": {
+  "status": "no valid result"
+ },
+ "1KI-021": {
+  "status": "no valid result"
+ },
+ "1KI-022": {
+  "status": "no valid result"
+ },
+ "2KI-001": {
+  "status": "no valid result"
+ },
+ "2KI-002": {
+  "status": "no valid result"
+ },
+ "2KI-003": {
+  "status": "no valid result"
+ },
+ "2KI-004": {
+  "status": "no valid result"
+ },
+ "2KI-005": {
+  "status": "no valid result"
+ },
+ "2KI-006": {
+  "status": "no valid result"
+ },
+ "2KI-007": {
+  "status": "no valid result"
+ },
+ "2KI-008": {
+  "status": "no valid result"
+ },
+ "2KI-009": {
+  "status": "no valid result"
+ },
+ "2KI-010": {
+  "status": "no valid result"
+ },
+ "2KI-011": {
+  "status": "no valid result"
+ },
+ "2KI-012": {
+  "status": "no valid result"
+ },
+ "2KI-013": {
+  "status": "no valid result"
+ },
+ "2KI-014": {
+  "status": "no valid result"
+ },
+ "2KI-015": {
+  "status": "no valid result"
+ },
+ "2KI-016": {
+  "status": "no valid result"
+ },
+ "2KI-017": {
+  "status": "no valid result"
+ },
+ "2KI-018": {
+  "status": "no valid result"
+ },
+ "2KI-019": {
+  "status": "no valid result"
+ },
+ "2KI-020": {
+  "status": "no valid result"
+ },
+ "2KI-021": {
+  "status": "no valid result"
+ },
+ "2KI-022": {
+  "status": "no valid result"
+ },
+ "2KI-023": {
+  "status": "no valid result"
+ },
+ "2KI-024": {
+  "status": "no valid result"
+ },
+ "2KI-025": {
+  "status": "no valid result"
+ },
+ "1CH-001": {
+  "applied": 67,
+  "skipped": [
+   "v4 b 'the sons of Noe': \\b only allowed at verse start",
+   "v32 b 'and the sons of Jexan': \\b only allowed at verse start",
+   "v43 b 'Balac the son of Beor': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [
+   "v29: added \\q1 (needed for valid structure)"
+  ],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 From Adam to Abraham",
+   "\\s1 The Descendants of Abraham",
+   "\\s1 The Descendants of Esau",
+   "\\s1 The Descendants of Seir",
+   "\\s1 The Kings of Edom"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v2 p None: would start a paragraph/heading mid-sentence",
+   "v3 p None: would start a paragraph/heading mid-sentence",
+   "v4 p None: would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "1CH-002": {
+  "status": "no valid result"
+ },
+ "1CH-003": {
+  "status": "no valid result"
+ },
+ "1CH-004": {
+  "status": "no valid result"
+ },
+ "1CH-005": {
+  "status": "no valid result"
+ },
+ "1CH-006": {
+  "status": "no valid result"
+ },
+ "1CH-007": {
+  "status": "no valid result"
+ },
+ "1CH-008": {
+  "status": "no valid result"
+ },
+ "1CH-009": {
+  "status": "no valid result"
+ },
+ "1CH-010": {
+  "status": "no valid result"
+ },
+ "1CH-011": {
+  "status": "no valid result"
+ },
+ "1CH-012": {
+  "status": "no valid result"
+ },
+ "1CH-013": {
+  "status": "no valid result"
+ },
+ "1CH-014": {
+  "status": "no valid result"
+ },
+ "1CH-015": {
+  "status": "no valid result"
+ },
+ "1CH-016": {
+  "status": "no valid result"
+ },
+ "1CH-017": {
+  "status": "no valid result"
+ },
+ "1CH-018": {
+  "status": "no valid result"
+ },
+ "1CH-019": {
+  "status": "no valid result"
+ },
+ "1CH-020": {
+  "status": "no valid result"
+ },
+ "1CH-021": {
+  "status": "no valid result"
+ },
+ "1CH-022": {
+  "status": "no valid result"
+ },
+ "1CH-023": {
+  "status": "no valid result"
+ },
+ "1CH-024": {
+  "status": "no valid result"
+ },
+ "1CH-025": {
+  "status": "no valid result"
+ },
+ "1CH-026": {
+  "status": "no valid result"
+ },
+ "1CH-027": {
+  "status": "no valid result"
+ },
+ "1CH-028": {
+  "status": "no valid result"
+ },
+ "1CH-029": {
+  "status": "no valid result"
+ },
+ "2CH-001": {
+  "status": "no valid result"
+ },
+ "2CH-002": {
+  "status": "no valid result"
+ },
+ "2CH-003": {
+  "status": "no valid result"
+ },
+ "2CH-004": {
+  "status": "no valid result"
+ },
+ "2CH-005": {
+  "status": "no valid result"
+ },
+ "2CH-006": {
+  "status": "no valid result"
+ },
+ "2CH-007": {
+  "status": "no valid result"
+ },
+ "2CH-008": {
+  "status": "no valid result"
+ },
+ "2CH-009": {
+  "status": "no valid result"
+ },
+ "2CH-010": {
+  "status": "no valid result"
+ },
+ "2CH-011": {
+  "status": "no valid result"
+ },
+ "2CH-012": {
+  "status": "no valid result"
+ },
+ "2CH-013": {
+  "status": "no valid result"
+ },
+ "2CH-014": {
+  "status": "no valid result"
+ },
+ "2CH-015": {
+  "status": "no valid result"
+ },
+ "2CH-016": {
+  "status": "no valid result"
+ },
+ "2CH-017": {
+  "status": "no valid result"
+ },
+ "2CH-018": {
+  "status": "no valid result"
+ },
+ "2CH-019": {
+  "status": "no valid result"
+ },
+ "2CH-020": {
+  "status": "no valid result"
+ },
+ "2CH-021": {
+  "status": "no valid result"
+ },
+ "2CH-022": {
+  "status": "no valid result"
+ },
+ "2CH-023": {
+  "status": "no valid result"
+ },
+ "2CH-024": {
+  "status": "no valid result"
+ },
+ "2CH-025": {
+  "status": "no valid result"
+ },
+ "2CH-026": {
+  "status": "no valid result"
+ },
+ "2CH-027": {
+  "status": "no valid result"
+ },
+ "2CH-028": {
+  "status": "no valid result"
+ },
+ "2CH-029": {
+  "status": "no valid result"
+ },
+ "2CH-030": {
+  "status": "no valid result"
+ },
+ "2CH-031": {
+  "status": "no valid result"
+ },
+ "2CH-032": {
+  "status": "no valid result"
+ },
+ "2CH-033": {
+  "status": "no valid result"
+ },
+ "2CH-034": {
+  "status": "no valid result"
+ },
+ "2CH-035": {
+  "status": "no valid result"
+ },
+ "2CH-036": {
+  "status": "no valid result"
+ },
+ "EZR-001": {
+  "status": "no valid result"
+ },
+ "EZR-002": {
+  "status": "no valid result"
+ },
+ "EZR-003": {
+  "status": "no valid result"
+ },
+ "EZR-004": {
+  "status": "no valid result"
+ },
+ "EZR-005": {
+  "status": "no valid result"
+ },
+ "EZR-006": {
+  "status": "no valid result"
+ },
+ "EZR-007": {
+  "status": "no valid result"
+ },
+ "EZR-008": {
+  "status": "no valid result"
+ },
+ "EZR-009": {
+  "status": "no valid result"
+ },
+ "EZR-010": {
+  "status": "no valid result"
+ },
+ "EZR-011": {
+  "status": "no valid result"
+ },
+ "EZR-012": {
+  "status": "no valid result"
+ },
+ "EZR-013": {
+  "status": "no valid result"
+ },
+ "EZR-014": {
+  "status": "no valid result"
+ },
+ "EZR-015": {
+  "status": "no valid result"
+ },
+ "EZR-016": {
+  "status": "no valid result"
+ },
+ "EZR-017": {
+  "status": "no valid result"
+ },
+ "EZR-018": {
+  "status": "no valid result"
+ },
+ "EZR-019": {
+  "status": "no valid result"
+ },
+ "EZR-020": {
+  "status": "no valid result"
+ },
+ "EZR-021": {
+  "status": "no valid result"
+ },
+ "EZR-022": {
+  "status": "no valid result"
+ },
+ "EZR-023": {
+  "status": "no valid result"
+ },
+ "NEH-001": {
+  "applied": 18,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 5,
+   "”": 2,
+   "‘": 1,
+   "’": 1
+  },
+  "heading_lines": [
+   "\\s1 Nehemiah’s Prayer"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v5 p 'Nay, I pray thee': would start a paragraph/heading mid-sentence",
+   "v6 p 'and make confession': would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "NEH-002": {
+  "status": "no valid result"
+ },
+ "NEH-003": {
+  "status": "no valid result"
+ },
+ "NEH-004": {
+  "status": "no valid result"
+ },
+ "NEH-005": {
+  "status": "no valid result"
+ },
+ "NEH-006": {
+  "status": "no valid result"
+ },
+ "NEH-007": {
+  "status": "no valid result"
+ },
+ "NEH-008": {
+  "status": "no valid result"
+ },
+ "NEH-009": {
+  "status": "no valid result"
+ },
+ "NEH-010": {
+  "status": "no valid result"
+ },
+ "NEH-011": {
+  "status": "no valid result"
+ },
+ "NEH-012": {
+  "status": "no valid result"
+ },
+ "NEH-013": {
+  "status": "no valid result"
+ },
+ "JOB-001": {
+  "applied": 45,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 11,
+   "”": 11
+  },
+  "heading_lines": [
+   "\\s1 Job’s Character and Wealth",
+   "\\s1 Satan’s First Attack",
+   "\\s1 Job Loses His Children and Possessions"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "JOB-002": {
+  "status": "no valid result"
+ },
+ "JOB-003": {
+  "status": "no valid result"
+ },
+ "JOB-004": {
+  "status": "no valid result"
+ },
+ "JOB-005": {
+  "status": "no valid result"
+ },
+ "JOB-006": {
+  "status": "no valid result"
+ },
+ "JOB-007": {
+  "status": "no valid result"
+ },
+ "JOB-008": {
+  "status": "no valid result"
+ },
+ "JOB-009": {
+  "status": "no valid result"
+ },
+ "JOB-010": {
+  "status": "no valid result"
+ },
+ "JOB-011": {
+  "status": "no valid result"
+ },
+ "JOB-012": {
+  "status": "no valid result"
+ },
+ "JOB-013": {
+  "status": "no valid result"
+ },
+ "JOB-014": {
+  "status": "no valid result"
+ },
+ "JOB-015": {
+  "status": "no valid result"
+ },
+ "JOB-016": {
+  "status": "no valid result"
+ },
+ "JOB-017": {
+  "status": "no valid result"
+ },
+ "JOB-018": {
+  "status": "no valid result"
+ },
+ "JOB-019": {
+  "status": "no valid result"
+ },
+ "JOB-020": {
+  "status": "no valid result"
+ },
+ "JOB-021": {
+  "status": "no valid result"
+ },
+ "JOB-022": {
+  "status": "no valid result"
+ },
+ "JOB-023": {
+  "status": "no valid result"
+ },
+ "JOB-024": {
+  "status": "no valid result"
+ },
+ "JOB-025": {
+  "status": "no valid result"
+ },
+ "JOB-026": {
+  "status": "no valid result"
+ },
+ "JOB-027": {
+  "status": "no valid result"
+ },
+ "JOB-028": {
+  "status": "no valid result"
+ },
+ "JOB-029": {
+  "status": "no valid result"
+ },
+ "JOB-030": {
+  "status": "no valid result"
+ },
+ "JOB-031": {
+  "status": "no valid result"
+ },
+ "JOB-032": {
+  "status": "no valid result"
+ },
+ "JOB-033": {
+  "status": "no valid result"
+ },
+ "JOB-034": {
+  "status": "no valid result"
+ },
+ "JOB-035": {
+  "status": "no valid result"
+ },
+ "JOB-036": {
+  "status": "no valid result"
+ },
+ "JOB-037": {
+  "status": "no valid result"
+ },
+ "JOB-038": {
+  "status": "no valid result"
+ },
+ "JOB-039": {
+  "status": "no valid result"
+ },
+ "JOB-040": {
+  "status": "no valid result"
+ },
+ "JOB-041": {
+  "status": "no valid result"
+ },
+ "JOB-042": {
+  "status": "no valid result"
+ },
+ "PSA-001": {
+  "applied": 22,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\ms BOOK I",
+   "\\s1 The Two Paths"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "evil men.",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "pleasure",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "chaff",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-002": {
+  "applied": 39,
+  "skipped": [
+   "v6 q2 'upon Sion': anchor not found (matches=0, n=1)",
+   "v12 b 'blessed are all': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 The Triumphant Messiah"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "9",
+    "anchor": "rule them",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-003": {
+  "applied": 24,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Deliver Me, O LORD!"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-004": {
+  "applied": 28,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Answer Me When I Call!"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "slow of heart?",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "both lie down",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-005": {
+  "applied": 46,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Give Ear to My Words"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "attend to my cry.",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "fail of their counsels:",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "compassed us",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-006": {
+  "applied": 28,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Do Not Rebuke Me in Your Anger"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "7",
+    "anchor": "I am wearied",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-007": {
+  "applied": 48,
+  "skipped": [
+   "v10 q2 'and thou shalt direct': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 I Take Refuge in You"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "Benjamite.",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "in the utmost",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "raging ones.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-008": {
+  "applied": 30,
+  "skipped": [
+   "v2 b 'for thy magnificence': \\b only allowed at verse start",
+   "v9 q2 'the passing through': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 How Majestic Is Your Name!"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "8",
+    "anchor": "oxen,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-009": {
+  "applied": 106,
+  "skipped": [
+   "v34 ” 'require it.': anchor not found (matches=0, n=1)",
+   "v38 q1 'to plead for the': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 I Will Give Thanks to the LORD",
+   "\\s1 The Perils of the Pilgrim"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-010": {
+  "applied": 25,
+  "skipped": [
+   "v1 b 'Flee to the mountains': \\b only allowed at verse start",
+   "v2 q2 'privily at the upright': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 In the LORD I Take Refuge"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "privily",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "righteousness;",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-011": {
+  "applied": 28,
+  "skipped": [
+   "v6 q2 'I will set them': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 The Godly Are No More"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "truth is diminished",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "a furnace of earth,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-012": {
+  "applied": 19,
+  "skipped": [
+   "v3 q2 'having sorrows in my heart': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 How Long, O LORD?"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-013": {
+  "applied": 29,
+  "skipped": [
+   "v1 b 'They have corrupted': \\b only allowed at verse start",
+   "v4 b 'who eat up my': \\b only allowed at verse start",
+   "v7 b 'when the Lord brings': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The Fool Says There Is No God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-014": {
+  "applied": 19,
+  "skipped": [
+   "v5 b 'He that does these': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Who May Dwell on Your Holy Mountain?"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "5",
+    "anchor": "lent",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-015": {
+  "applied": 33,
+  "skipped": [
+   "v2 ⃒ 'my goodness.': unknown op"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1
+  },
+  "heading_lines": [
+   "\\s1 The Presence of the LORD"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "goodness.",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "till night.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-016": {
+  "applied": 48,
+  "skipped": [
+   "v4 F 'guarded myself': anchor not found (matches=0, n=1)",
+   "v1 q2 'not uttered with': anchor not found (matches=0, n=1)",
+   "v4 q2 'guarded myself from': anchor not found (matches=0, n=1)",
+   "v7 q2 'from those that resist': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Hear My Righteous Plea"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "of my righteousness,",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "uncleanness,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-017": {
+  "applied": 132,
+  "skipped": [
+   "v42 q2 'even to the Lord,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The LORD Is My Rock"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "36",
+    "anchor": "secure",
+    "applied": true
+   },
+   {
+    "v": "45",
+    "anchor": "lied",
+    "applied": true
+   },
+   {
+    "v": "49",
+    "anchor": "above them",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-018": {
+  "applied": 50,
+  "skipped": [
+   "v4 q2 'in which their voices': anchor not found (matches=0, n=1)",
+   "v7 q2 'and his circuit to': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The Heavens Declare the Glory of God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "utters speech,",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "in which",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "circuit",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "perfect,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-019": {
+  "applied": 26,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The Day of Trouble"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "sacrifice,",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "glory in the name",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-020": {
+  "applied": 36,
+  "skipped": [
+   "v10 b 'the Lord shall trouble': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 After the Battle"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-021": {
+  "applied": 92,
+  "skipped": [
+   "v3 q2 'and it shall not': anchor not found (matches=0, n=1)",
+   "v22 q2 'and regard my lowliness': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The Psalm of the Cross"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "13",
+    "anchor": "bullocks",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-022": {
+  "applied": 17,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The LORD Is My Shepherd"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-023": {
+  "applied": 28,
+  "skipped": [
+   "v1 b 'The earth': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The Earth Is the LORD’s"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "to his neighbour.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-024": {
+  "applied": 56,
+  "skipped": [
+   "v14 F 'truth to them.': anchor not found (matches=0, n=1)",
+   "v1 b 'To thee,': \\b only allowed at verse start",
+   "v7 q2 'nor my sins': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 To You I Lift Up My Soul"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "8",
+    "anchor": "instruct sinners in",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-025": {
+  "applied": 33,
+  "skipped": [
+   "v1 b 'for I have': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Vindicate Me, O LORD"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "innocency,",
+    "applied": true
+   },
+   {
+    "v": "12",
+    "anchor": "an even place:",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-026": {
+  "applied": 55,
+  "skipped": [
+   "v14 b 'yea, wait on': \\b only allowed at verse start"
+  ],
+  "ambiguous": [
+   "v1 q2 'whom shall I'"
+  ],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The LORD Is My Salvation"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-027": {
+  "applied": 35,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The LORD Is My Strength"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-028": {
+  "applied": 31,
+  "skipped": [],
+  "ambiguous": [
+   "v3 q2 'the Lord is'"
+  ],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Ascribe Glory to the LORD"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "9",
+    "anchor": "strengthens the hinds,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-029": {
+  "applied": 43,
+  "skipped": [
+   "v8 b 'but thou didst': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 You Turned My Mourning into Dancing"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "and Song at",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-030": {
+  "applied": 88,
+  "skipped": [
+   "v24 q2 'and renders a': anchor not found (matches=0, n=1)",
+   "v25 b 'all ye that': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 Into Your Hands I Commit My Spirit"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "extreme fear.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-031": {
+  "applied": 38,
+  "skipped": [
+   "v1 q1 'Blessed are they': anchor not found (matches=0, n=1)",
+   "v2 q2 'whose iniquity': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The Joy of Forgiveness"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "instruction by David.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-032": {
+  "applied": 53,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Praise to the Creator"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "Praise the Lord",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-033": {
+  "applied": 52,
+  "skipped": [
+   "v17 b 'The righteous cried,': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Taste and See That the LORD Is Good"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-034": {
+  "applied": 89,
+  "skipped": [
+   "v14 q2 'as if it had': anchor not found (matches=0, n=1)",
+   "v21 ” 'seen it.': anchor not found (matches=0, n=1)",
+   "v23 q2 'even to my': anchor not found (matches=0, n=1)",
+   "v28 q2 'and on thy': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 6,
+   "”": 5
+  },
+  "heading_lines": [
+   "\\s1 Contend with My Opponents, O LORD"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-035": {
+  "applied": 33,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The Transgression of the Wicked"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "REJECTED: text differs near ' regard to the discovering.\\\\f*to discover his iniquity and h'"
+ },
+ "PSA-036": {
+  "applied": 115,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Delight Yourself in the LORD"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "26",
+    "anchor": "blessed.",
+    "applied": true
+   },
+   {
+    "v": "28",
+    "anchor": "avenged,",
+    "applied": true
+   },
+   {
+    "v": "31",
+    "anchor": "slide.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-037": {
+  "applied": 56,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Do Not Rebuke Me in Your Anger"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "18",
+    "anchor": "plagues,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-038": {
+  "applied": 49,
+  "skipped": [
+   "v4 b 'I spoke with': \\b only allowed at verse start",
+   "v8 q2 'is it not': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 I Will Watch My Ways"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "old;",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "shadow;",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "dumb,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-039": {
+  "applied": 70,
+  "skipped": [
+   "v4 q2 'even a hymn': anchor not found (matches=0, n=1)",
+   "v5 q1 'and who has': anchor not found (matches=0, n=1)",
+   "v11 q1 'I have not concealed': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 I Waited Patiently for the LORD"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "8",
+    "anchor": "come:",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-040": {
+  "applied": 42,
+  "skipped": [
+   "v10 q2 'lifted up his': anchor not found (matches=0, n=1)",
+   "v14 b 'So be it,': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 Victory over Betrayal"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-041": {
+  "applied": 47,
+  "skipped": [
+   "v5 q1 'even to the': anchor not found (matches=0, n=1)",
+   "v6 q2 'he is the': anchor not found (matches=0, n=1)",
+   "v9 q2 'and manifest it': anchor not found (matches=0, n=1)",
+   "v9 q2 'with me is': anchor not found (matches=0, n=1)",
+   "v10 ” 'oppresses me?': anchor not found (matches=0, n=1)",
+   "v12 q2 'he is the': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\ms BOOK II",
+   "\\s1 As the Deer Pants for the Water"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-042": {
+  "applied": 22,
+  "skipped": [
+   "v5 q2 'who is the': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Send Out Your Light"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-043": {
+  "applied": 66,
+  "skipped": [
+   "v1 F 'understanding.': anchor is not immediately preceded by a footnote",
+   "v9 F 'will be praised': anchor is not immediately preceded by a footnote",
+   "v1 q1 None: duplicate verse-start marker",
+   "v18 q2 'though we have not': anchor not found (matches=0, n=1)",
+   "v22 q2 'for he knows': duplicate verse-start marker"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Redeem Us, O God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-044": {
+  "applied": 54,
+  "skipped": [
+   "v8 q2 'above thy fellows.': anchor not found (matches=0, n=1)",
+   "v9 q2 'have gladdened thee': anchor not found (matches=0, n=2)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 My Heart Is Stirred by a Noble Theme"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "alternate \\add strains\\add*",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "has uttered",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "favour.",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "of Esebon,",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "for ever,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-045": {
+  "applied": 32,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 God Is Our Refuge and Strength"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "with his countenance.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-046": {
+  "applied": 25,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Clap Your Hands, All You Peoples"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-047": {
+  "applied": 42,
+  "skipped": [
+   "v3 q2 'The city of the great King': duplicate verse-start marker"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Broken Bondage"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "praise",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-048": {
+  "applied": 55,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The Evanescence of Wealth"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "sons of mean men,",
+    "applied": true
+   },
+   {
+    "v": "5",
+    "anchor": "riddle",
+    "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "should I fear",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "to the generation",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-049": {
+  "applied": 65,
+  "skipped": [
+   "v19 F 'From these words': anchor is not immediately preceded by a footnote",
+   "v23 q2 'and \\x0c + \\x0cr 49:23 \\x0cqa Gr. \\x0ct there.\\x0c*that is the way': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 The Mighty One Calls"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "for Asaph.",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "rannest along with him,",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "that is the way",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-050": {
+  "applied": 53,
+  "skipped": [
+   "v21 q2 'in whole-burnt-sacrifices:': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [
+   "v2: added \\q1 (needed for valid structure)"
+  ],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Create in Me a Clean Heart, O God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "14",
+    "anchor": "directing Spirit.",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "offering,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-051": {
+  "applied": 33,
+  "skipped": [
+   "v10 q2 'flourishing in the': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [
+   "v2: added \\q1 (needed for valid structure)"
+  ],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Why Do You Boast of Evil?"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "instruction",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-052": {
+  "applied": 32,
+  "skipped": [
+   "v2 b 'They have corrupted': \\b only allowed at verse start",
+   "v5 b 'who devour my people': \\b only allowed at verse start",
+   "v7 b 'When the Lord turns': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The Fool Says There Is No God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-053": {
+  "applied": 18,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [
+   "v2: added \\q1 (needed for valid structure)"
+  ],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Save Me by Your Name"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-054": {
+  "applied": 70,
+  "skipped": [
+   "v12 q2 'oppression and deceit': anchor not found (matches=0, n=1)",
+   "v20 q1 'For they suffer no': anchor not found (matches=0, n=1)",
+   "v23 q2 'and he shall \\x0c + \\x0cr 54:23 \\x0cqa Or, \\x0ct nourish.\\x0c*sustain thee;': anchor not found (matches=0, n=1)",
+   "v24 q2 'will not live out': anchor not found (matches=0, n=1)",
+   "v24 b 'but I will hope': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Cast Your Burden upon the LORD"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "he shall go",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "For they suffer",
+    "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "them.",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "sustain thee;",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-055": {
+  "applied": 43,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Be Merciful to Me, O God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "sanctuary,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-056": {
+  "applied": 37,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 In You My Soul Takes Refuge"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-057": {
+  "applied": 35,
+  "skipped": [
+   "v6 q2 'nor \\\\add heed\\\\add* the \\x0c + \\x0cr 57:6 \\x0cqa Gr. \\x0ct poison.\\x0c*charm': anchor not found (matches=0, n=1)",
+   "v10 q2 'whether green or dry—': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 God Judges the Earth"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "charm prepared skilfully",
+    "applied": true
+   },
+   {
+    "v": "12",
+    "anchor": "a reward for",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-058": {
+  "applied": 58,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Deliver Me from My Enemies"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "12",
+    "anchor": "law;",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-059": {
+  "applied": 41,
+  "skipped": [
+   "malformed op {'v': 'F', 'a': 'strength of my head;', 'h': None, 'n': 1}"
+  ],
+  "ambiguous": [],
+  "auto": [
+   "v2: added \\q1 (needed for valid structure)"
+  ],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Victory with God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "14",
+    "anchor": "do valiantly;",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-060": {
+  "applied": 24,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 You Have Heard My Vows"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-061": {
+  "applied": 43,
+  "skipped": [
+   "v10 q2 'they are \\x0c + \\x0cr 61:10 \\x0cqa Gr. \\x0ct altogether.\\x0c*all alike': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Waiting on God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "very much.",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "In God",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "all alike",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-062": {
+  "applied": 35,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Thirsting for God"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "life:",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "Forasmuch as",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "kept very close",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-063": {
+  "applied": 34,
+  "skipped": [
+   "v7 “ 'We have perfected': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 The Hurtful Tongue"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-064": {
+  "applied": 37,
+  "skipped": [
+   "v1 q1 'For the end,': duplicate verse-start marker",
+   "v9 q2 'and the tumult': anchor not found (matches=0, n=1)",
+   "v11 q2 'the crop springing': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Praise Awaits God in Zion"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "7",
+    "anchor": "establish",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-065": {
+  "applied": 52,
+  "skipped": [
+   "v4 qr 'Pause.': unknown op",
+   "v5 q2 'he is terrible': anchor not found (matches=0, n=1)",
+   "v7 qr 'Pause.': unknown op",
+   "v15 qr 'Pause.': unknown op"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Make a Joyful Noise"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "7",
+    "anchor": "is Lord",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-066": {
+  "applied": 18,
+  "skipped": [
+   "v2 q2 'and cause his face': anchor not found (matches=0, n=1)",
+   "v2 qr 'Pause.': unknown op",
+   "v5 qr 'Pause.': unknown op"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 May God Cause His Face to Shine upon Us"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-067": {
+  "applied": 107,
+  "skipped": [
+   "v17 q2 'this is the mountain': anchor not found (matches=0, n=1)",
+   "v19 q2 'yea, for rebellious,': anchor not found (matches=0, n=1)",
+   "v20 q2 'who daily': anchor not found (matches=0, n=1)",
+   "v23 q2 'I will bring my people again': anchor not found (matches=0, n=1)",
+   "v24 q2 'and the tongue of thy dogs': anchor not found (matches=0, n=1)",
+   "v24 q2 'with that of thine enemies.': anchor not found (matches=0, n=1)",
+   "v36 b 'blessed be God.': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 God’s Enemies Are Scattered"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "creatures",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "yellow gold.",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "swelling mountain,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-068": {
+  "applied": 94,
+  "skipped": [
+   "v3 q2 'where there is no standing:': anchor not found (matches=0, n=1)",
+   "v5 q2 'outnumber the hairs': anchor not found (matches=0, n=1)",
+   "v14 q2 'is for a time of favor.': anchor not found (matches=0, n=1)",
+   "v15 q2 'that I stick not in it:': anchor not found (matches=0, n=1)",
+   "v21 q1 'for comforters,': anchor not found (matches=0, n=1)",
+   "v36 q2 'and men shall dwell there,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The Waters Are up to My Neck"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-069": {
+  "applied": 21,
+  "skipped": [
+   "v3 q2 'be ashamed and confounded;': anchor not found (matches=0, n=1)",
+   "v5 q2 'rejoice and be glad in thee;': anchor not found (matches=0, n=1)",
+   "v5 q2 '“Let God be magnified.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 Hurry, O LORD, to Help Me!"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-070": {
+  "applied": 71,
+  "skipped": [
+   "v5 q2 'O Lord, thou art my hope': anchor not found (matches=0, n=1)",
+   "v7 q2 'but thou art my strong helper.': anchor not found (matches=0, n=1)",
+   "v8 q2 'and thy majesty all the day.': anchor not found (matches=0, n=1)",
+   "v11 q2 'for there is none to deliver him.': anchor not found (matches=0, n=1)",
+   "v11 ” 'deliver him.': anchor not found (matches=0, n=1)",
+   "v15 q2 'and thy salvation all the day;': anchor not found (matches=0, n=1)",
+   "v21 q2 'and didst turn and comfort me.': anchor not found (matches=0, n=1)",
+   "v22 q2 'because of thy truth,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1
+  },
+  "heading_lines": [
+   "\\s1 Be My Rock of Refuge"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "praise continually.",
+    "applied": true
+   },
+   {
+    "v": "24",
+    "anchor": "dwell all the day",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-071": {
+  "applied": 54,
+  "skipped": [
+   "v14 q2 'and their name shall be precious': anchor not found (matches=0, n=1)",
+   "v15 q1 'and men shall pray for him': anchor not found (matches=0, n=1)",
+   "v15 q2 'and all the day shall they praise him.': anchor not found (matches=0, n=1)",
+   "v19 b 'So be it, so be it.': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Endow the King with Your Justice"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "17",
+    "anchor": "longer than the sun:",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-072": {
+  "applied": 68,
+  "skipped": [
+   "v4 q2 'and they have firmness': anchor not found (matches=0, n=1)",
+   "v14 q2 'and my reproof was every morning.': anchor not found (matches=0, n=1)",
+   "v15 q2 'behold, I should have broken': anchor not found (matches=0, n=1)",
+   "v16 q2 'but it is too hard for me,': anchor not found (matches=0, n=1)",
+   "v17 q2 'and so understand the latter end.': anchor not found (matches=0, n=1)",
+   "v20 q2 'so You, O Lord, awaken': anchor not found (matches=0, n=1)",
+   "v26 q2 'but God is the strength of my heart,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\ms BOOK III",
+   "\\s1 Surely God Is Good to Israel"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "10",
+    "anchor": "with them.",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "is there knowledge",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "gladdened.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-073": {
+  "applied": 53,
+  "skipped": [
+   "v1 q2 'wherefore is thy wrath': anchor not found (matches=0, n=1)",
+   "v3 q2 'because of all that the enemy': anchor not found (matches=0, n=1)",
+   "v9 q2 'and God will not know': anchor not found (matches=0, n=1)",
+   "v20 q2 'for the dark places': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Why Have You Rejected Us Forever?"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-074": {
+  "applied": 37,
+  "skipped": [
+   "v9 q1 'and he has turned it': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "‘": 2,
+   "’": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 God’s Righteous Judgment"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-075": {
+  "applied": 28,
+  "skipped": [
+   "v5 q2 'more majestic than mountains': anchor not found (matches=0, n=1)",
+   "v12 q2 'even to him that is terrible,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 God’s Name Is Great in Israel"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "peace,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-076": {
+  "applied": 52,
+  "skipped": [
+   "v2 q2 'yea, my voice was addressed': anchor not found (matches=0, n=1)",
+   "v3 q2 'even with my hands': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 In the Day of Trouble I Sought the Lord"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-077": {
+  "applied": 183,
+  "skipped": [
+   "v9 q2 'turned back in the day of battle.': anchor not found (matches=0, n=1)",
+   "v38 q2 'and will not destroy them:': anchor not found (matches=0, n=1)",
+   "v40 q2 'and anger him in a dry land!': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 I Will Open My Mouth in Parables"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-078": {
+  "applied": 45,
+  "skipped": [
+   "v3 q2 'and there was none to bury them.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 A Prayer for Deliverance"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-079": {
+  "applied": 51,
+  "skipped": [
+   "v11 q2 'and its shoots equalled': anchor not found (matches=0, n=1)",
+   "v15 q2 'look on us from heaven,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Hear Us, O Shepherd of Israel"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "goodly cedars.",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "presence.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-080": {
+  "applied": 45,
+  "skipped": [
+   "v9 q2 'O Israel, if thou wilt hearken': anchor not found (matches=0, n=1)",
+   "v16 q2 'but their time shall be for ever.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Sing for Joy to God Our Strength"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "Asaph,",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "your feast.",
+    "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "it",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "Strife.",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "their time",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-081": {
+  "applied": 23,
+  "skipped": [
+   "v1 q2 'and in the midst of them': anchor not found (matches=0, n=1)",
+   "v3 q2 'do justice to the low': anchor not found (matches=0, n=1)",
+   "v6 q2 'and all of you children': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "‘": 1,
+   "’": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 God Presides in the Divine Assembly"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "do justice",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-082": {
+  "applied": 44,
+  "skipped": [
+   "v10 q2 'as to Sisera': anchor not found (matches=0, n=1)",
+   "v19 q2 'whose name is Lord,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 O God, Be Not Silent"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-083": {
+  "applied": 36,
+  "skipped": [
+   "v4 q2 'even thine altars,': anchor not found (matches=0, n=1)",
+   "v7 q2 'for there the law-giver': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Better Is One Day in Your Courts"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-084": {
+  "applied": 32,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 You Showed Favor to Your Land"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-085": {
+  "applied": 44,
+  "skipped": [
+   "v8 q2 'and there are no works': anchor not found (matches=0, n=1)",
+   "v10 q2 'thou art the only and the great God.': anchor not found (matches=0, n=1)",
+   "v14 q2 'and an assembly of violent men': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Tried but Trusting"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-086": {
+  "applied": 23,
+  "skipped": [
+   "v5 q2 '“This one and that one': anchor not found (matches=0, n=1)",
+   "v5 “ 'Sion is my mother;': anchor not found (matches=0, n=1)",
+   "v6 “ 'these were born in her.': anchor not found (matches=0, n=1)",
+   "v6 ” 'her.': inside footnote/xref",
+   "v7 “ 'All my springs': anchor not found (matches=0, n=1)",
+   "v7 q2 'is as the dwelling of those that rejoice.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [
+   "v6 ” 'her.'"
+  ],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 3
+  },
+  "heading_lines": [
+   "\\s1 The LORD Loves the Gates of Zion"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-087": {
+  "applied": 48,
+  "skipped": [
+   "v19 F 'friend,': anchor is not immediately preceded by a footnote",
+   "v7 q2 'in dark places,': anchor not found (matches=0, n=1)",
+   "v11 q2 'or shall physicians raise them up,': anchor not found (matches=0, n=1)",
+   "v15 q2 'and turn thy face away': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 I Cry Out before You"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "instruction for Æman",
+    "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "cast out,",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "physicians",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "prayer,",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "despair.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-088": {
+  "applied": 129,
+  "skipped": [
+   "v29 q2 'and my covenant shall be firm': anchor not found (matches=0, n=1)",
+   "v49 q2 'shall any one deliver': anchor not found (matches=0, n=1)",
+   "v53 b 'So be it, so be it.': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3,
+   "‘": 1,
+   "’": 1
+  },
+  "heading_lines": [
+   "\\s1 I Will Sing of His Love Forever"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "45",
+    "anchor": "glory:",
+    "applied": true
+   },
+   {
+    "v": "46",
+    "anchor": "throne:",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-089": {
+  "applied": 49,
+  "skipped": [
+   "v17 F 'the works of our hands.': anchor is not immediately preceded by a footnote",
+   "v2 q2 'and before the earth': anchor not found (matches=0, n=1)",
+   "v10 q2 'and if men should be in strength,': anchor not found (matches=0, n=1)",
+   "v10 q1 'and the greater part of them': anchor not found (matches=0, n=1)",
+   "v11 q2 'Who knows the power': duplicate verse-start marker",
+   "v17 q2 'yea, prosper thou': inside footnote/xref"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\ms BOOK IV",
+   "\\s1 From Everlasting to Everlasting"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "5",
+    "anchor": "vanity",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "spun out",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "the greater part",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "direct",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-090": {
+  "applied": 43,
+  "skipped": [
+   "v3 q2 'from every troublesome matter.': anchor not found (matches=0, n=1)",
+   "v6 q2 'nor of calamity,': anchor not found (matches=0, n=1)",
+   "v14 “ 'Because he has hoped': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 You Are My Refuge and My Fortress"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "thing that walks",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-091": {
+  "applied": 42,
+  "skipped": [
+   "v10 q2 'surely Your enemies will perish;': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 How Great Are Your Works!"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "8",
+    "anchor": "have watched;",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "For, behold,",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "mercy.",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "fine old age;",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-092": {
+  "applied": 21,
+  "skipped": [
+   "v3 F 'voices,': anchor is not immediately preceded by a footnote",
+   "v3 q2 'the seas lift up': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 The LORD Reigns!"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "the day before the Sabbath,",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "the voices",
+    "applied": true
+   },
+   {
+    "v": "5",
+    "anchor": "for ever.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-093": {
+  "applied": 58,
+  "skipped": [
+   "v10 q2 'even he that teaches man': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [
+   "\\s1 The LORD Will Not Forget His People"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "has declared himself.",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "soothed my soul.",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-094": {
+  "applied": 36,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 1
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "in the Lord;",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "for the Lord will not cast off his people.",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "irritation in the wilderness:",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check) (1 MT heading(s) unplaced)"
+ },
+ "PSA-095": {
+  "applied": 40,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-096": {
+  "applied": 32,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-097": {
+  "applied": 26,
+  "skipped": [
+   "v8 F '+ before the Lord, for he comes.': anchor is not immediately preceded by a footnote",
+   "v9 q2 'for he is come to judge the earth;': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-098": {
+  "applied": 29,
+  "skipped": [
+   "v1 q1 'it is he that sits': anchor not found (matches=0, n=1)",
+   "v5 q2 'and worship at his footstool;': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "REJECTED: text differs near 'lm of David. The Lord reigns;—let the people rage; \\\\add it i'"
+ },
+ "PSA-099": {
+  "applied": 14,
+  "skipped": [
+   "v1 b 'Make a joyful noise': \\b only allowed at verse start",
+   "v3 q2 'we are his people,': anchor not found (matches=0, n=1)",
+   "v5 q2 'and his truth endures to generation': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-100": {
+  "applied": 28,
+  "skipped": [
+   "v3 q2 'before mine eyes;': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "REJECTED: text differs near 'look and insatiable in heart,—with him I have not eaten. \\\\v '"
+ },
+ "PSA-101": {
+  "applied": 68,
+  "skipped": [
+   "v3 q2 'in the day when I am afflicted,': anchor not found (matches=0, n=1)",
+   "v3 q1 'incline thine ear to me;': anchor not found (matches=0, n=1)",
+   "v14 q2 'for it is time to have mercy': anchor not found (matches=0, n=1)",
+   "v25 q2 'thy years are through all generations.': anchor not found (matches=0, n=1)",
+   "v27 q2 'and they all shall wax old': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "17",
+    "anchor": "and shall appear in his glory.",
+    "applied": true
+   },
+   {
+    "v": "26",
+    "anchor": "beginning thou, O Lord, didst lay",
+    "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "prosper for ever.",
+    "applied": true
+   }
+  ],
+  "status": "ok (quote imbalance - check) (1 MT heading(s) unplaced)"
+ },
+ "PSA-102": {
+  "applied": 46,
+  "skipped": [
+   "v1 q2 'and all that is within me,': anchor not found (matches=0, n=1)",
+   "v5 q2 'so that thy youth shall be renewed': anchor not found (matches=0, n=1)",
+   "v11 q2 'the Lord has so increased his mercy': anchor not found (matches=0, n=1)",
+   "v12 q2 'so far has he removed': anchor not found (matches=0, n=1)",
+   "v20 q2 'ready to hearken': anchor not found (matches=0, n=1)",
+   "v21 q2 'ye ministers of his': anchor not found (matches=0, n=1)",
+   "v22 b 'bless the Lord, O my soul.': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-103": {
+  "applied": 89,
+  "skipped": [
+   "v1 b 'O Lord my God,': \\b only allowed at verse start",
+   "v16 q2 'even the cedars of Libanus': anchor not found (matches=0, n=1)",
+   "v18 q2 'and the rock for the rabbits.': anchor not found (matches=0, n=1)",
+   "v26 q2 'and this dragon whom thou hast made': anchor not found (matches=0, n=1)",
+   "v27 q2 'to give them their food': anchor not found (matches=0, n=1)",
+   "v28 q2 'they will gather it;': anchor not found (matches=0, n=1)",
+   "v35 b 'Bless the Lord, O my soul.': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-104": {
+  "applied": 95,
+  "skipped": [
+   "v1 q1 'Give thanks to the Lord;': anchor not found (matches=0, n=1)",
+   "v6 q2 'ye children of Jacob,': anchor not found (matches=0, n=1)",
+   "v9 q2 'and he remembered his oath to Isaac.': anchor not found (matches=0, n=1)",
+   "v13 q2 'and from one kingdom to another people.': anchor not found (matches=0, n=1)",
+   "v20 q2 'even the prince of the people,': anchor not found (matches=0, n=1)",
+   "v26 q2 'and Aaron whom he had chosen.': anchor not found (matches=0, n=1)",
+   "v27 q2 'and wonders in the land of Cham.': anchor not found (matches=0, n=1)",
+   "v32 q2 'and sent flaming fire in their land.': anchor not found (matches=0, n=1)",
+   "v42 q2 'which he promised to Abraam': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 2,
+   "”": 2
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "18",
+    "anchor": "hurt his feet with fetters;",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "his soul passed into iron,",
+    "applied": true
+   },
+   {
+    "v": "28",
+    "anchor": "rebelled against his words.",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-105": {
+  "applied": 115,
+  "skipped": [
+   "v33 F 'spoke unadvisedly with his lips.': anchor not found (matches=0, n=1)",
+   "v1 b 'Give thanks to the Lord;': \\b only allowed at verse start",
+   "v1 q2 'for his mercy endures for ever.': anchor not found (matches=0, n=1)",
+   "v2 q2 'who shall cause all his praises': anchor not found (matches=0, n=1)",
+   "v7 q1 'but provoked him as they went up': anchor not found (matches=0, n=1)",
+   "v14 q2 'and tempted God in the dry land.': anchor not found (matches=0, n=1)",
+   "v23 q2 'to turn him away': anchor not found (matches=0, n=1)",
+   "v29 q2 'and destruction was multiplied': duplicate verse-start marker",
+   "v33 q2 'and he spoke unadvisedly': anchor not found (matches=0, n=1)",
+   "v34 q2 'which the Lord told them to destroy;': anchor not found (matches=0, n=1)",
+   "v46 q2 'to all who carried them captive.': anchor not found (matches=0, n=1)",
+   "v48 b 'and all the people shall say,': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "38",
+    "anchor": "defiled with blood,",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-106": {
+  "applied": 100,
+  "skipped": [
+   "v1 b 'Give thanks to the Lord,': \\b only allowed at verse start",
+   "v1 q2 'for his mercy endures for ever.': anchor not found (matches=0, n=1)",
+   "v41 q2 'and makes him families as a flock.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\ms BOOK V",
+   "\\s1 Thanksgiving for Deliverance"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "south.",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "rebelled against the words",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "He helped them out",
+    "applied": true
+   },
+   {
+    "v": "33",
+    "anchor": "water into \\f + \\fr 106:33 \\fqa Gr. \\ft thirst.\\f*a dry land;",
+    "applied": true
+   },
+   {
+    "v": "33",
+    "anchor": "a dry land;",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-107": {
+  "applied": 34,
+  "skipped": [
+   "v5 q2 'and thy truth reaches to the clouds.': anchor not found (matches=0, n=1)",
+   "v7 b 'God has spoken': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "14",
+    "anchor": "do valiantly;",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-108": {
+  "applied": 68,
+  "skipped": [
+   "v16 q2 'and to slay him': anchor not found (matches=0, n=1)",
+   "v25 q2 'when they saw me they shook': anchor not found (matches=0, n=1)",
+   "v27 q2 'and that thou, Lord, hast wrought it.': anchor not found (matches=0, n=1)",
+   "v31 q2 'to save me from them': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "Instead of loving me,",
+    "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "the devil stand",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-109": {
+  "applied": 30,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 3,
+   "”": 3
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "3",
+    "anchor": "thy saints:",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-110": {
+  "applied": 28,
+  "skipped": [
+   "v1 b 'I will give thee thanks,': \\b only allowed at verse start",
+   "v10 b 'his praise endures': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "according to all his will.",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "beginning of wisdom,",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-111": {
+  "applied": 24,
+  "skipped": [
+   "v1 b 'Blessed is the man': \\b only allowed at verse start",
+   "v8 q2 'till he shall see his desire': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-112": {
+  "applied": 18,
+  "skipped": [
+   "v1 b 'Praise the Lord, ye servants': \\b only allowed at verse start",
+   "v2 q2 'both now and forevermore.': anchor not found (matches=0, n=1)",
+   "v8 q2 'even with the princes of his people:': anchor not found (matches=0, n=1)",
+   "v9 q2 'as a mother rejoicing over children.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-113": {
+  "applied": 67,
+  "skipped": [
+   "v22 F 'add blessings to you': anchor not found (matches=0, n=1)",
+   "v24 F 'heavens belongs to the Lord:': anchor not found (matches=0, n=1)",
+   "v1 q1 None: duplicate verse-start marker",
+   "v2 q2 'and Israel his dominion.': anchor not found (matches=0, n=1)",
+   "v6 q2 'and ye hills, like lambs?': anchor not found (matches=0, n=1)",
+   "v8 q2 'and the flint into fountains of water.': anchor not found (matches=0, n=1)",
+   "v9 q1 'because of thy mercy,': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 A Psalm of Exodus",
+   "\\s1 To Your Name Be the Glory"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "sanctuary,",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "flint into fountains",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "cannot speak;",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-114": {
+  "applied": 26,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "the simple:",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-115": {
+  "applied": 26,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "”": 2,
+   "“": 1
+  },
+  "heading_lines": [],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-116": {
+  "applied": 6,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [
+   "\\s1 Extol Him, All You Peoples"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "PSA-117": {
+  "applied": 64,
+  "skipped": [
+   "v27 F 'thick branches, binding the victims': anchor not found (matches=0, n=1)",
+   "v1 q2 'for his mercy endures for ever.': anchor not found (matches=0, n=1)",
+   "v2 “ 'that he is good:': anchor not found (matches=0, n=1)",
+   "v2 q2 'for his mercy endures for ever.': anchor not found (matches=0, n=1)",
+   "v2 ” 'endures for ever.': anchor not found (matches=0, n=1)",
+   "v3 “ 'that he is good:': anchor not found (matches=0, n=1)",
+   "v3 q2 'for his mercy endures for ever.': anchor not found (matches=0, n=1)",
+   "v3 ” 'endures for ever.': anchor not found (matches=0, n=1)",
+   "v4 “ 'that he is good:': anchor not found (matches=0, n=1)",
+   "v4 q2 'for his mercy endures for ever.': anchor not found (matches=0, n=1)",
+   "v4 ” 'endures for ever.': anchor not found (matches=0, n=1)",
+   "v15 “ 'The right hand of the Lord': anchor not found (matches=0, n=2)",
+   "v29 q2 'for his mercy endures for ever.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 The LORD Is on My Side"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "PSA-118": {
+  "applied": 413,
+  "skipped": [
+   "v33 F 'the way of thine ordinances,': anchor is not immediately preceded by a footnote",
+   "v112 F 'in return for thy mercies.': anchor not found (matches=0, n=1)",
+   "v1 b 'Blessed are the blameless': \\b only allowed at verse start",
+   "v14 q2 'as much as in all riches.': anchor not found (matches=0, n=1)",
+   "v17 q2 'so shall I live, and keep thy words.': anchor not found (matches=0, n=1)",
+   "v41 q2 'even thy salvation,': anchor not found (matches=0, n=1)",
+   "v75 q2 'and that thou in truthfulness': anchor not found (matches=0, n=1)",
+   "v83 q2 'yet I have not forgotten': anchor not found (matches=0, n=1)",
+   "v94 q2 'for I have sought out thy ordinances.': anchor not found (matches=0, n=1)",
+   "v95 q2 'but I understood thy testimonies.': anchor not found (matches=0, n=1)",
+   "v96 q2 'but thy commandment is very broad.': anchor not found (matches=0, n=1)",
+   "v112 q2 'in return for thy mercies.': anchor not found (matches=0, n=1)",
+   "v141 q2 'yet I have not forgotten': anchor not found (matches=0, n=1)",
+   "v143 q2 'but thy commandments were my meditation.': anchor not found (matches=0, n=1)",
+   "v157 q2 'but I have not declined from thy testimonies.': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 1,
+   "”": 1
+  },
+  "heading_lines": [
+   "\\s1 Your Word Is a Lamp to My Feet",
+   "\\qa א",
+   "\\qa ALEPH",
+   "\\qa ב",
+   "\\qa BETH",
+   "\\qa ג",
+   "\\qa GIMEL",
+   "\\qa ד",
+   "\\qa DALETH",
+   "\\qa ה",
+   "\\qa HE",
+   "\\qa ו",
+   "\\qa WAW",
+   "\\qa ז",
+   "\\qa ZAYIN",
+   "\\qa ח",
+   "\\qa HETH",
+   "\\qa ט",
+   "\\qa TETH",
+   "\\qa י",
+   "\\qa YODH",
+   "\\qa כ",
+   "\\qa KAPH",
+   "\\qa ל",
+   "\\qa LAMEDH",
+   "\\qa מ",
+   "\\qa MEM",
+   "\\qa נ",
+   "\\qa NUN",
+   "\\qa ס",
+   "\\qa SAMEKH",
+   "\\qa ע",
+   "\\qa AYIN",
+   "\\qa פ",
+   "\\qa PE",
+   "\\qa צ",
+   "\\qa TZADE",
+   "\\qa ק",
+   "\\qa KOPH",
+   "\\qa ר",
+   "\\qa RESH",
+   "\\qa ש",
+   "\\qa SIN and SHIN",
+   "\\qa ת",
+   "\\qa TAW"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "29",
+    "anchor": "by thy law.",
+    "applied": true
+   },
+   {
+    "v": "47",
+    "anchor": "meditated on thy commandments,",
+    "applied": true
+   },
+   {
+    "v": "58",
+    "anchor": "favour with my whole heart:",
+    "applied": true
+   },
+   {
+    "v": "102",
+    "anchor": "instructed me.",
+    "applied": true
+   },
+   {
+    "v": "109",
+    "anchor": "thine hands;",
+    "applied": true
+   },
+   {
+    "v": "151",
+    "anchor": "ways are truth.",
+    "applied": true
+   },
+   {
+    "v": "152",
+    "anchor": "concerning thy testimonies,",
+    "applied": true
+   }
+  ],
+  "status": "ok"
+ },
+ "PSA-119": {
+  "applied": 18,
+  "skipped": [
+   "v1 b 'In mine affliction': \\b only allowed at verse start",
+   "v3 q2 'for thy crafty tongue?': anchor not found (matches=0, n=1)"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [
+   {
+    "v": "5",
+    "anchor": "prolonged;",
+    "applied": true
+   }
+  ],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-120": {
+  "applied": 20,
+  "skipped": [
+   "v1 b 'I lifted up mine eyes': \\b only allowed at verse start"
+  ],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [
+   "H1"
+  ],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok (1 MT heading(s) unplaced)"
+ },
+ "PSA-121": {
+  "status": "no valid result"
+ },
+ "PSA-122": {
+  "status": "no valid result"
+ },
+ "PSA-123": {
+  "status": "no valid result"
+ },
+ "PSA-124": {
+  "status": "no valid result"
+ },
+ "PSA-125": {
+  "status": "no valid result"
+ },
+ "PSA-126": {
+  "status": "no valid result"
+ },
+ "PSA-127": {
+  "status": "no valid result"
+ },
+ "PSA-128": {
+  "status": "no valid result"
+ },
+ "PSA-129": {
+  "status": "no valid result"
+ },
+ "PSA-130": {
+  "status": "no valid result"
+ },
+ "PSA-131": {
+  "status": "no valid result"
+ },
+ "PSA-132": {
+  "status": "no valid result"
+ },
+ "PSA-133": {
+  "status": "no valid result"
+ },
+ "PSA-134": {
+  "status": "no valid result"
+ },
+ "PSA-135": {
+  "status": "no valid result"
+ },
+ "PSA-136": {
+  "status": "no valid result"
+ },
+ "PSA-137": {
+  "status": "no valid result"
+ },
+ "PSA-138": {
+  "status": "no valid result"
+ },
+ "PSA-139": {
+  "status": "no valid result"
+ },
+ "PSA-140": {
+  "status": "no valid result"
+ },
+ "PSA-141": {
+  "status": "no valid result"
+ },
+ "PSA-142": {
+  "status": "no valid result"
+ },
+ "PSA-143": {
+  "status": "no valid result"
+ },
+ "PSA-144": {
+  "status": "no valid result"
+ },
+ "PSA-145": {
+  "status": "no valid result"
+ },
+ "PSA-146": {
+  "status": "no valid result"
+ },
+ "PSA-147": {
+  "status": "no valid result"
+ },
+ "PSA-148": {
+  "status": "no valid result"
+ },
+ "PSA-149": {
+  "status": "no valid result"
+ },
+ "PSA-150": {
+  "status": "no valid result"
+ },
+ "PSA-151": {
+  "status": "no valid result"
+ },
+ "PRO-001": {
+  "status": "no valid result"
+ },
+ "PRO-002": {
+  "status": "no valid result"
+ },
+ "PRO-003": {
+  "status": "no valid result"
+ },
+ "PRO-004": {
+  "status": "no valid result"
+ },
+ "PRO-005": {
+  "status": "no valid result"
+ },
+ "PRO-006": {
+  "status": "no valid result"
+ },
+ "PRO-007": {
+  "status": "no valid result"
+ },
+ "PRO-008": {
+  "status": "no valid result"
+ },
+ "PRO-009": {
+  "status": "no valid result"
+ },
+ "PRO-010": {
+  "status": "no valid result"
+ },
+ "PRO-011": {
+  "status": "no valid result"
+ },
+ "PRO-012": {
+  "status": "no valid result"
+ },
+ "PRO-013": {
+  "status": "no valid result"
+ },
+ "PRO-014": {
+  "status": "no valid result"
+ },
+ "PRO-015": {
+  "status": "no valid result"
+ },
+ "PRO-016": {
+  "status": "no valid result"
+ },
+ "PRO-017": {
+  "status": "no valid result"
+ },
+ "PRO-018": {
+  "status": "no valid result"
+ },
+ "PRO-019": {
+  "status": "no valid result"
+ },
+ "PRO-020": {
+  "status": "no valid result"
+ },
+ "PRO-021": {
+  "status": "no valid result"
+ },
+ "PRO-022": {
+  "status": "no valid result"
+ },
+ "PRO-023": {
+  "status": "no valid result"
+ },
+ "PRO-024": {
+  "status": "no valid result"
+ },
+ "PRO-025": {
+  "status": "no valid result"
+ },
+ "PRO-026": {
+  "status": "no valid result"
+ },
+ "PRO-027": {
+  "status": "no valid result"
+ },
+ "PRO-028": {
+  "status": "no valid result"
+ },
+ "PRO-029": {
+  "status": "no valid result"
+ },
+ "PRO-030": {
+  "status": "no valid result"
+ },
+ "PRO-031": {
+  "status": "no valid result"
+ },
+ "ECC-001": {
+  "applied": 57,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 4,
+   "”": 4
+  },
+  "heading_lines": [
+   "\\s1 Everything Is Futile",
+   "\\s1 With Wisdom Comes Sorrow"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "ECC-002": {
+  "status": "no valid result"
+ },
+ "ECC-003": {
+  "status": "no valid result"
+ },
+ "ECC-004": {
+  "status": "no valid result"
+ },
+ "ECC-005": {
+  "status": "no valid result"
+ },
+ "ECC-006": {
+  "status": "no valid result"
+ },
+ "ECC-007": {
+  "status": "no valid result"
+ },
+ "ECC-008": {
+  "status": "no valid result"
+ },
+ "ECC-009": {
+  "status": "no valid result"
+ },
+ "ECC-010": {
+  "status": "no valid result"
+ },
+ "ECC-011": {
+  "status": "no valid result"
+ },
+ "ECC-012": {
+  "status": "no valid result"
+ },
+ "SNG-001": {
+  "status": "no valid result"
+ },
+ "SNG-002": {
+  "status": "no valid result"
+ },
+ "SNG-003": {
+  "status": "no valid result"
+ },
+ "SNG-004": {
+  "status": "no valid result"
+ },
+ "SNG-005": {
+  "status": "no valid result"
+ },
+ "SNG-006": {
+  "status": "no valid result"
+ },
+ "SNG-007": {
+  "status": "no valid result"
+ },
+ "SNG-008": {
+  "status": "no valid result"
+ },
+ "ISA-001": {
+  "applied": 139,
+  "skipped": [],
+  "ambiguous": [
+   "v18 q2 'I will make'",
+   "v18 q2 'I will make'"
+  ],
+  "auto": [],
+  "quotes": {
+   "“": 6,
+   "”": 6
+  },
+  "heading_lines": [
+   "\\s1 Judah’s Rebellion",
+   "\\s1 Meaningless Offerings",
+   "\\s1 The Corruption of Zion"
+  ],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "ISA-002": {
+  "status": "no valid result"
+ },
+ "ISA-003": {
+  "status": "no valid result"
+ },
+ "ISA-004": {
+  "status": "no valid result"
+ },
+ "ISA-005": {
+  "status": "no valid result"
+ },
+ "ISA-006": {
+  "status": "no valid result"
+ },
+ "ISA-007": {
+  "status": "no valid result"
+ },
+ "ISA-008": {
+  "status": "no valid result"
+ },
+ "ISA-009": {
+  "status": "no valid result"
+ },
+ "ISA-010": {
+  "status": "no valid result"
+ },
+ "ISA-011": {
+  "status": "no valid result"
+ },
+ "ISA-012": {
+  "status": "no valid result"
+ },
+ "ISA-013": {
+  "status": "no valid result"
+ },
+ "ISA-014": {
+  "status": "no valid result"
+ },
+ "ISA-015": {
+  "status": "no valid result"
+ },
+ "ISA-016": {
+  "status": "no valid result"
+ },
+ "ISA-017": {
+  "status": "no valid result"
+ },
+ "ISA-018": {
+  "status": "no valid result"
+ },
+ "ISA-019": {
+  "status": "no valid result"
+ },
+ "ISA-020": {
+  "status": "no valid result"
+ },
+ "ISA-021": {
+  "status": "no valid result"
+ },
+ "ISA-022": {
+  "status": "no valid result"
+ },
+ "ISA-023": {
+  "status": "no valid result"
+ },
+ "ISA-024": {
+  "status": "no valid result"
+ },
+ "ISA-025": {
+  "status": "no valid result"
+ },
+ "ISA-026": {
+  "status": "no valid result"
+ },
+ "ISA-027": {
+  "status": "no valid result"
+ },
+ "ISA-028": {
+  "status": "no valid result"
+ },
+ "ISA-029": {
+  "status": "no valid result"
+ },
+ "ISA-030": {
+  "status": "no valid result"
+ },
+ "ISA-031": {
+  "status": "no valid result"
+ },
+ "ISA-032": {
+  "status": "no valid result"
+ },
+ "ISA-033": {
+  "status": "no valid result"
+ },
+ "ISA-034": {
+  "status": "no valid result"
+ },
+ "ISA-035": {
+  "status": "no valid result"
+ },
+ "ISA-036": {
+  "status": "no valid result"
+ },
+ "ISA-037": {
+  "status": "no valid result"
+ },
+ "ISA-038": {
+  "status": "no valid result"
+ },
+ "ISA-039": {
+  "status": "no valid result"
+ },
+ "ISA-040": {
+  "status": "no valid result"
+ },
+ "ISA-041": {
+  "status": "no valid result"
+ },
+ "ISA-042": {
+  "status": "no valid result"
+ },
+ "ISA-043": {
+  "status": "no valid result"
+ },
+ "ISA-044": {
+  "status": "no valid result"
+ },
+ "ISA-045": {
+  "status": "no valid result"
+ },
+ "ISA-046": {
+  "status": "no valid result"
+ },
+ "ISA-047": {
+  "status": "no valid result"
+ },
+ "ISA-048": {
+  "status": "no valid result"
+ },
+ "ISA-049": {
+  "status": "no valid result"
+ },
+ "ISA-050": {
+  "status": "no valid result"
+ },
+ "ISA-051": {
+  "status": "no valid result"
+ },
+ "ISA-052": {
+  "status": "no valid result"
+ },
+ "ISA-053": {
+  "status": "no valid result"
+ },
+ "ISA-054": {
+  "status": "no valid result"
+ },
+ "ISA-055": {
+  "status": "no valid result"
+ },
+ "ISA-056": {
+  "status": "no valid result"
+ },
+ "ISA-057": {
+  "status": "no valid result"
+ },
+ "ISA-058": {
+  "status": "no valid result"
+ },
+ "ISA-059": {
+  "status": "no valid result"
+ },
+ "ISA-060": {
+  "status": "no valid result"
+ },
+ "ISA-061": {
+  "status": "no valid result"
+ },
+ "ISA-062": {
+  "status": "no valid result"
+ },
+ "ISA-063": {
+  "status": "no valid result"
+ },
+ "ISA-064": {
+  "status": "no valid result"
+ },
+ "ISA-065": {
+  "status": "no valid result"
+ },
+ "ISA-066": {
+  "status": "no valid result"
+ },
+ "JER-001": {
+  "applied": 62,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {
+   "“": 12,
+   "”": 11
+  },
+  "heading_lines": [
+   "\\s1 The Call of Jeremiah"
+  ],
+  "unplaced_headings": [],
+  "declined": [
+   "v2 p None: would start a paragraph/heading mid-sentence"
+  ],
+  "fn_moves": [],
+  "status": "ok (quote imbalance - check)"
+ },
+ "JER-002": {
+  "status": "no valid result"
+ },
+ "JER-003": {
+  "status": "no valid result"
+ },
+ "JER-004": {
+  "status": "no valid result"
+ },
+ "JER-005": {
+  "status": "no valid result"
+ },
+ "JER-006": {
+  "status": "no valid result"
+ },
+ "JER-007": {
+  "status": "no valid result"
+ },
+ "JER-008": {
+  "status": "no valid result"
+ },
+ "JER-009": {
+  "status": "no valid result"
+ },
+ "JER-010": {
+  "status": "no valid result"
+ },
+ "JER-011": {
+  "status": "no valid result"
+ },
+ "JER-012": {
+  "status": "no valid result"
+ },
+ "JER-013": {
+  "status": "no valid result"
+ },
+ "JER-014": {
+  "status": "no valid result"
+ },
+ "JER-015": {
+  "status": "no valid result"
+ },
+ "JER-016": {
+  "status": "no valid result"
+ },
+ "JER-017": {
+  "status": "no valid result"
+ },
+ "JER-018": {
+  "status": "no valid result"
+ },
+ "JER-019": {
+  "status": "no valid result"
+ },
+ "JER-020": {
+  "status": "no valid result"
+ },
+ "JER-021": {
+  "status": "no valid result"
+ },
+ "JER-022": {
+  "status": "no valid result"
+ },
+ "JER-023": {
+  "status": "no valid result"
+ },
+ "JER-024": {
+  "status": "no valid result"
+ },
+ "JER-025": {
+  "status": "no valid result"
+ },
+ "JER-026": {
+  "status": "no valid result"
+ },
+ "JER-027": {
+  "status": "no valid result"
+ },
+ "JER-028": {
+  "status": "no valid result"
+ },
+ "JER-029": {
+  "status": "no valid result"
+ },
+ "JER-030": {
+  "status": "no valid result"
+ },
+ "JER-031": {
+  "status": "no valid result"
+ },
+ "JER-032": {
+  "status": "no valid result"
+ },
+ "JER-033": {
+  "status": "no valid result"
+ },
+ "JER-034": {
+  "status": "no valid result"
+ },
+ "JER-035": {
+  "status": "no valid result"
+ },
+ "JER-036": {
+  "status": "no valid result"
+ },
+ "JER-037": {
+  "status": "no valid result"
+ },
+ "JER-038": {
+  "status": "no valid result"
+ },
+ "JER-039": {
+  "status": "no valid result"
+ },
+ "JER-040": {
+  "status": "no valid result"
+ },
+ "JER-041": {
+  "status": "no valid result"
+ },
+ "JER-042": {
+  "status": "no valid result"
+ },
+ "JER-043": {
+  "status": "no valid result"
+ },
+ "JER-044": {
+  "status": "no valid result"
+ },
+ "JER-045": {
+  "status": "no valid result"
+ },
+ "JER-046": {
+  "status": "no valid result"
+ },
+ "JER-047": {
+  "status": "no valid result"
+ },
+ "JER-048": {
+  "status": "no valid result"
+ },
+ "JER-049": {
+  "status": "no valid result"
+ },
+ "JER-050": {
+  "status": "no valid result"
+ },
+ "JER-051": {
+  "status": "no valid result"
+ },
+ "JER-052": {
+  "status": "no valid result"
+ },
+ "LAM-001": {
+  "status": "no valid result"
+ },
+ "LAM-002": {
+  "status": "no valid result"
+ },
+ "LAM-003": {
+  "status": "no valid result"
+ },
+ "LAM-004": {
+  "status": "no valid result"
+ },
+ "LAM-005": {
+  "status": "no valid result"
+ },
+ "EZK-001": {
+  "status": "no valid result"
+ },
+ "EZK-002": {
+  "status": "no valid result"
+ },
+ "EZK-003": {
+  "status": "no valid result"
+ },
+ "EZK-004": {
+  "status": "no valid result"
+ },
+ "EZK-005": {
+  "status": "no valid result"
+ },
+ "EZK-006": {
+  "status": "no valid result"
+ },
+ "EZK-007": {
+  "status": "no valid result"
+ },
+ "EZK-008": {
+  "status": "no valid result"
+ },
+ "EZK-009": {
+  "status": "no valid result"
+ },
+ "EZK-010": {
+  "status": "no valid result"
+ },
+ "EZK-011": {
+  "status": "no valid result"
+ },
+ "EZK-012": {
+  "status": "no valid result"
+ },
+ "EZK-013": {
+  "status": "no valid result"
+ },
+ "EZK-014": {
+  "status": "no valid result"
+ },
+ "EZK-015": {
+  "status": "no valid result"
+ },
+ "EZK-016": {
+  "status": "no valid result"
+ },
+ "EZK-017": {
+  "status": "no valid result"
+ },
+ "EZK-018": {
+  "status": "no valid result"
+ },
+ "EZK-019": {
+  "status": "no valid result"
+ },
+ "EZK-020": {
+  "status": "no valid result"
+ },
+ "EZK-021": {
+  "status": "no valid result"
+ },
+ "EZK-022": {
+  "status": "no valid result"
+ },
+ "EZK-023": {
+  "status": "no valid result"
+ },
+ "EZK-024": {
+  "status": "no valid result"
+ },
+ "EZK-025": {
+  "status": "no valid result"
+ },
+ "EZK-026": {
+  "status": "no valid result"
+ },
+ "EZK-027": {
+  "status": "no valid result"
+ },
+ "EZK-028": {
+  "status": "no valid result"
+ },
+ "EZK-029": {
+  "status": "no valid result"
+ },
+ "EZK-030": {
+  "status": "no valid result"
+ },
+ "EZK-031": {
+  "status": "no valid result"
+ },
+ "EZK-032": {
+  "status": "no valid result"
+ },
+ "EZK-033": {
+  "status": "no valid result"
+ },
+ "EZK-034": {
+  "status": "no valid result"
+ },
+ "EZK-035": {
+  "status": "no valid result"
+ },
+ "EZK-036": {
+  "status": "no valid result"
+ },
+ "EZK-037": {
+  "status": "no valid result"
+ },
+ "EZK-038": {
+  "status": "no valid result"
+ },
+ "EZK-039": {
+  "status": "no valid result"
+ },
+ "EZK-040": {
+  "status": "no valid result"
+ },
+ "EZK-041": {
+  "status": "no valid result"
+ },
+ "EZK-042": {
+  "status": "no valid result"
+ },
+ "EZK-043": {
+  "status": "no valid result"
+ },
+ "EZK-044": {
+  "status": "no valid result"
+ },
+ "EZK-045": {
+  "status": "no valid result"
+ },
+ "EZK-046": {
+  "status": "no valid result"
+ },
+ "EZK-047": {
+  "status": "no valid result"
+ },
+ "EZK-048": {
+  "status": "no valid result"
+ },
+ "HOS-001": {
+  "status": "no valid result"
+ },
+ "HOS-002": {
+  "status": "no valid result"
+ },
+ "HOS-003": {
+  "status": "no valid result"
+ },
+ "HOS-004": {
+  "status": "no valid result"
+ },
+ "HOS-005": {
+  "status": "no valid result"
+ },
+ "HOS-006": {
+  "status": "no valid result"
+ },
+ "HOS-007": {
+  "status": "no valid result"
+ },
+ "HOS-008": {
+  "status": "no valid result"
+ },
+ "HOS-009": {
+  "status": "no valid result"
+ },
+ "HOS-010": {
+  "status": "no valid result"
+ },
+ "HOS-011": {
+  "status": "no valid result"
+ },
+ "HOS-012": {
+  "status": "no valid result"
+ },
+ "HOS-013": {
+  "status": "no valid result"
+ },
+ "HOS-014": {
+  "status": "no valid result"
+ },
+ "JOL-001": {
+  "status": "no valid result"
+ },
+ "JOL-002": {
+  "status": "no valid result"
+ },
+ "JOL-003": {
+  "status": "no valid result"
+ },
+ "JOL-004": {
+  "status": "no valid result"
+ },
+ "AMO-001": {
+  "status": "no valid result"
+ },
+ "AMO-002": {
+  "status": "no valid result"
+ },
+ "AMO-003": {
+  "status": "no valid result"
+ },
+ "AMO-004": {
+  "status": "no valid result"
+ },
+ "AMO-005": {
+  "status": "no valid result"
+ },
+ "AMO-006": {
+  "status": "no valid result"
+ },
+ "AMO-007": {
+  "status": "no valid result"
+ },
+ "AMO-008": {
+  "status": "no valid result"
+ },
+ "AMO-009": {
+  "status": "no valid result"
+ },
+ "OBA-001": {
+  "status": "no valid result"
+ },
+ "JON-001": {
+  "status": "no valid result"
+ },
+ "JON-002": {
+  "status": "no valid result"
+ },
+ "JON-003": {
+  "status": "no valid result"
+ },
+ "JON-004": {
+  "status": "no valid result"
+ },
+ "MIC-001": {
+  "status": "no valid result"
+ },
+ "MIC-002": {
+  "status": "no valid result"
+ },
+ "MIC-003": {
+  "status": "no valid result"
+ },
+ "MIC-004": {
+  "status": "no valid result"
+ },
+ "MIC-005": {
+  "status": "no valid result"
+ },
+ "MIC-006": {
+  "status": "no valid result"
+ },
+ "MIC-007": {
+  "status": "no valid result"
+ },
+ "NAM-001": {
+  "status": "no valid result"
+ },
+ "NAM-002": {
+  "status": "no valid result"
+ },
+ "NAM-003": {
+  "status": "no valid result"
+ },
+ "HAB-001": {
+  "status": "no valid result"
+ },
+ "HAB-002": {
+  "status": "no valid result"
+ },
+ "HAB-003": {
+  "status": "no valid result"
+ },
+ "ZEP-001": {
+  "status": "no valid result"
+ },
+ "ZEP-002": {
+  "status": "no valid result"
+ },
+ "ZEP-003": {
+  "status": "no valid result"
+ },
+ "HAG-001": {
+  "status": "no valid result"
+ },
+ "HAG-002": {
+  "status": "no valid result"
+ },
+ "ZEC-001": {
+  "status": "no valid result"
+ },
+ "ZEC-002": {
+  "status": "no valid result"
+ },
+ "ZEC-003": {
+  "status": "no valid result"
+ },
+ "ZEC-004": {
+  "status": "no valid result"
+ },
+ "ZEC-005": {
+  "status": "no valid result"
+ },
+ "ZEC-006": {
+  "status": "no valid result"
+ },
+ "ZEC-007": {
+  "status": "no valid result"
+ },
+ "ZEC-008": {
+  "status": "no valid result"
+ },
+ "ZEC-009": {
+  "status": "no valid result"
+ },
+ "ZEC-010": {
+  "status": "no valid result"
+ },
+ "ZEC-011": {
+  "status": "no valid result"
+ },
+ "ZEC-012": {
+  "status": "no valid result"
+ },
+ "ZEC-013": {
+  "status": "no valid result"
+ },
+ "ZEC-014": {
+  "status": "no valid result"
+ },
+ "MAL-001": {
+  "status": "no valid result"
+ },
+ "MAL-002": {
+  "status": "no valid result"
+ },
+ "MAL-003": {
+  "status": "no valid result"
+ },
+ "TOB-001": {
+  "status": "no valid result"
+ },
+ "TOB-002": {
+  "status": "no valid result"
+ },
+ "TOB-003": {
+  "status": "no valid result"
+ },
+ "TOB-004": {
+  "status": "no valid result"
+ },
+ "TOB-005": {
+  "status": "no valid result"
+ },
+ "TOB-006": {
+  "status": "no valid result"
+ },
+ "TOB-007": {
+  "status": "no valid result"
+ },
+ "TOB-008": {
+  "status": "no valid result"
+ },
+ "TOB-009": {
+  "status": "no valid result"
+ },
+ "TOB-010": {
+  "status": "no valid result"
+ },
+ "TOB-011": {
+  "status": "no valid result"
+ },
+ "TOB-012": {
+  "status": "no valid result"
+ },
+ "TOB-013": {
+  "status": "no valid result"
+ },
+ "TOB-014": {
+  "status": "no valid result"
+ },
+ "JDT-001": {
+  "status": "no valid result"
+ },
+ "JDT-002": {
+  "status": "no valid result"
+ },
+ "JDT-003": {
+  "status": "no valid result"
+ },
+ "JDT-004": {
+  "status": "no valid result"
+ },
+ "JDT-005": {
+  "status": "no valid result"
+ },
+ "JDT-006": {
+  "status": "no valid result"
+ },
+ "JDT-007": {
+  "status": "no valid result"
+ },
+ "JDT-008": {
+  "status": "no valid result"
+ },
+ "JDT-009": {
+  "status": "no valid result"
+ },
+ "JDT-010": {
+  "status": "no valid result"
+ },
+ "JDT-011": {
+  "status": "no valid result"
+ },
+ "JDT-012": {
+  "status": "no valid result"
+ },
+ "JDT-013": {
+  "status": "no valid result"
+ },
+ "JDT-014": {
+  "status": "no valid result"
+ },
+ "JDT-015": {
+  "status": "no valid result"
+ },
+ "JDT-016": {
+  "status": "no valid result"
+ },
+ "ESG-001": {
+  "status": "no valid result"
+ },
+ "ESG-002": {
+  "status": "no valid result"
+ },
+ "ESG-003": {
+  "status": "no valid result"
+ },
+ "ESG-004": {
+  "status": "no valid result"
+ },
+ "ESG-005": {
+  "status": "no valid result"
+ },
+ "ESG-006": {
+  "status": "no valid result"
+ },
+ "ESG-007": {
+  "status": "no valid result"
+ },
+ "ESG-008": {
+  "status": "no valid result"
+ },
+ "ESG-009": {
+  "status": "no valid result"
+ },
+ "ESG-010": {
+  "status": "no valid result"
+ },
+ "WIS-001": {
+  "status": "no valid result"
+ },
+ "WIS-002": {
+  "status": "no valid result"
+ },
+ "WIS-003": {
+  "status": "no valid result"
+ },
+ "WIS-004": {
+  "status": "no valid result"
+ },
+ "WIS-005": {
+  "status": "no valid result"
+ },
+ "WIS-006": {
+  "status": "no valid result"
+ },
+ "WIS-007": {
+  "status": "no valid result"
+ },
+ "WIS-008": {
+  "status": "no valid result"
+ },
+ "WIS-009": {
+  "status": "no valid result"
+ },
+ "WIS-010": {
+  "status": "no valid result"
+ },
+ "WIS-011": {
+  "status": "no valid result"
+ },
+ "WIS-012": {
+  "status": "no valid result"
+ },
+ "WIS-013": {
+  "status": "no valid result"
+ },
+ "WIS-014": {
+  "status": "no valid result"
+ },
+ "WIS-015": {
+  "status": "no valid result"
+ },
+ "WIS-016": {
+  "status": "no valid result"
+ },
+ "WIS-017": {
+  "status": "no valid result"
+ },
+ "WIS-018": {
+  "status": "no valid result"
+ },
+ "WIS-019": {
+  "status": "no valid result"
+ },
+ "SIR-001": {
+  "status": "no valid result"
+ },
+ "SIR-002": {
+  "status": "no valid result"
+ },
+ "SIR-003": {
+  "status": "no valid result"
+ },
+ "SIR-004": {
+  "status": "no valid result"
+ },
+ "SIR-005": {
+  "status": "no valid result"
+ },
+ "SIR-006": {
+  "status": "no valid result"
+ },
+ "SIR-007": {
+  "status": "no valid result"
+ },
+ "SIR-008": {
+  "status": "no valid result"
+ },
+ "SIR-009": {
+  "status": "no valid result"
+ },
+ "SIR-010": {
+  "status": "no valid result"
+ },
+ "SIR-011": {
+  "status": "no valid result"
+ },
+ "SIR-012": {
+  "status": "no valid result"
+ },
+ "SIR-013": {
+  "status": "no valid result"
+ },
+ "SIR-014": {
+  "status": "no valid result"
+ },
+ "SIR-015": {
+  "status": "no valid result"
+ },
+ "SIR-016": {
+  "status": "no valid result"
+ },
+ "SIR-017": {
+  "status": "no valid result"
+ },
+ "SIR-018": {
+  "status": "no valid result"
+ },
+ "SIR-019": {
+  "status": "no valid result"
+ },
+ "SIR-020": {
+  "status": "no valid result"
+ },
+ "SIR-021": {
+  "status": "no valid result"
+ },
+ "SIR-022": {
+  "status": "no valid result"
+ },
+ "SIR-023": {
+  "status": "no valid result"
+ },
+ "SIR-024": {
+  "status": "no valid result"
+ },
+ "SIR-025": {
+  "status": "no valid result"
+ },
+ "SIR-026": {
+  "status": "no valid result"
+ },
+ "SIR-027": {
+  "status": "no valid result"
+ },
+ "SIR-028": {
+  "status": "no valid result"
+ },
+ "SIR-029": {
+  "status": "no valid result"
+ },
+ "SIR-030": {
+  "status": "no valid result"
+ },
+ "SIR-031": {
+  "status": "no valid result"
+ },
+ "SIR-032": {
+  "status": "no valid result"
+ },
+ "SIR-033": {
+  "status": "no valid result"
+ },
+ "SIR-034": {
+  "status": "no valid result"
+ },
+ "SIR-035": {
+  "status": "no valid result"
+ },
+ "SIR-036": {
+  "status": "no valid result"
+ },
+ "SIR-037": {
+  "status": "no valid result"
+ },
+ "SIR-038": {
+  "status": "no valid result"
+ },
+ "SIR-039": {
+  "status": "no valid result"
+ },
+ "SIR-040": {
+  "status": "no valid result"
+ },
+ "SIR-041": {
+  "status": "no valid result"
+ },
+ "SIR-042": {
+  "status": "no valid result"
+ },
+ "SIR-043": {
+  "status": "no valid result"
+ },
+ "SIR-044": {
+  "status": "no valid result"
+ },
+ "SIR-045": {
+  "status": "no valid result"
+ },
+ "SIR-046": {
+  "status": "no valid result"
+ },
+ "SIR-047": {
+  "status": "no valid result"
+ },
+ "SIR-048": {
+  "status": "no valid result"
+ },
+ "SIR-049": {
+  "status": "no valid result"
+ },
+ "SIR-050": {
+  "status": "no valid result"
+ },
+ "SIR-051": {
+  "status": "no valid result"
+ },
+ "BAR-001": {
+  "status": "no valid result"
+ },
+ "BAR-002": {
+  "status": "no valid result"
+ },
+ "BAR-003": {
+  "status": "no valid result"
+ },
+ "BAR-004": {
+  "status": "no valid result"
+ },
+ "BAR-005": {
+  "status": "no valid result"
+ },
+ "LJE-001": {
+  "status": "no valid result"
+ },
+ "SUS-001": {
+  "status": "no valid result"
+ },
+ "BEL-001": {
+  "status": "no valid result"
+ },
+ "1MA-001": {
+  "status": "no valid result"
+ },
+ "1MA-002": {
+  "status": "no valid result"
+ },
+ "1MA-003": {
+  "status": "no valid result"
+ },
+ "1MA-004": {
+  "status": "no valid result"
+ },
+ "1MA-005": {
+  "status": "no valid result"
+ },
+ "1MA-006": {
+  "status": "no valid result"
+ },
+ "1MA-007": {
+  "status": "no valid result"
+ },
+ "1MA-008": {
+  "status": "no valid result"
+ },
+ "1MA-009": {
+  "status": "no valid result"
+ },
+ "1MA-010": {
+  "status": "no valid result"
+ },
+ "1MA-011": {
+  "status": "no valid result"
+ },
+ "1MA-012": {
+  "status": "no valid result"
+ },
+ "1MA-013": {
+  "status": "no valid result"
+ },
+ "1MA-014": {
+  "status": "no valid result"
+ },
+ "1MA-015": {
+  "status": "no valid result"
+ },
+ "1MA-016": {
+  "status": "no valid result"
+ },
+ "2MA-001": {
+  "status": "no valid result"
+ },
+ "2MA-002": {
+  "status": "no valid result"
+ },
+ "2MA-003": {
+  "status": "no valid result"
+ },
+ "2MA-004": {
+  "status": "no valid result"
+ },
+ "2MA-005": {
+  "status": "no valid result"
+ },
+ "2MA-006": {
+  "status": "no valid result"
+ },
+ "2MA-007": {
+  "status": "no valid result"
+ },
+ "2MA-008": {
+  "status": "no valid result"
+ },
+ "2MA-009": {
+  "status": "no valid result"
+ },
+ "2MA-010": {
+  "status": "no valid result"
+ },
+ "2MA-011": {
+  "status": "no valid result"
+ },
+ "2MA-012": {
+  "status": "no valid result"
+ },
+ "2MA-013": {
+  "status": "no valid result"
+ },
+ "2MA-014": {
+  "status": "no valid result"
+ },
+ "2MA-015": {
+  "status": "no valid result"
+ },
+ "1ES-001": {
+  "status": "no valid result"
+ },
+ "1ES-002": {
+  "status": "no valid result"
+ },
+ "1ES-003": {
+  "status": "no valid result"
+ },
+ "1ES-004": {
+  "status": "no valid result"
+ },
+ "1ES-005": {
+  "status": "no valid result"
+ },
+ "1ES-006": {
+  "status": "no valid result"
+ },
+ "1ES-007": {
+  "status": "no valid result"
+ },
+ "1ES-008": {
+  "status": "no valid result"
+ },
+ "1ES-009": {
+  "status": "no valid result"
+ },
+ "MAN-001": {
+  "status": "no valid result"
+ },
+ "3MA-001": {
+  "status": "no valid result"
+ },
+ "3MA-002": {
+  "status": "no valid result"
+ },
+ "3MA-003": {
+  "status": "no valid result"
+ },
+ "3MA-004": {
+  "status": "no valid result"
+ },
+ "3MA-005": {
+  "status": "no valid result"
+ },
+ "3MA-006": {
+  "status": "no valid result"
+ },
+ "3MA-007": {
+  "status": "no valid result"
+ },
+ "4MA-001": {
+  "status": "no valid result"
+ },
+ "4MA-002": {
+  "status": "no valid result"
+ },
+ "4MA-003": {
+  "status": "no valid result"
+ },
+ "4MA-004": {
+  "status": "no valid result"
+ },
+ "4MA-005": {
+  "status": "no valid result"
+ },
+ "4MA-006": {
+  "status": "no valid result"
+ },
+ "4MA-007": {
+  "status": "no valid result"
+ },
+ "4MA-008": {
+  "status": "no valid result"
+ },
+ "4MA-009": {
+  "status": "no valid result"
+ },
+ "4MA-010": {
+  "status": "no valid result"
+ },
+ "4MA-011": {
+  "status": "no valid result"
+ },
+ "4MA-012": {
+  "status": "no valid result"
+ },
+ "4MA-013": {
+  "status": "no valid result"
+ },
+ "4MA-014": {
+  "status": "no valid result"
+ },
+ "4MA-015": {
+  "status": "no valid result"
+ },
+ "4MA-016": {
+  "status": "no valid result"
+ },
+ "4MA-017": {
+  "status": "no valid result"
+ },
+ "4MA-018": {
+  "status": "no valid result"
+ },
+ "DAN-001": {
+  "applied": 9,
+  "skipped": [],
+  "ambiguous": [],
+  "auto": [],
+  "quotes": {},
+  "heading_lines": [],
+  "unplaced_headings": [],
+  "declined": [],
+  "fn_moves": [],
+  "status": "ok"
+ },
+ "DAN-002": {
+  "status": "no valid result"
+ },
+ "DAN-003": {
+  "status": "no valid result"
+ },
+ "DAN-004": {
+  "status": "no valid result"
+ },
+ "DAN-005": {
+  "status": "no valid result"
+ },
+ "DAN-006": {
+  "status": "no valid result"
+ },
+ "DAN-007": {
+  "status": "no valid result"
+ },
+ "DAN-008": {
+  "status": "no valid result"
+ },
+ "DAN-009": {
+  "status": "no valid result"
+ },
+ "DAN-010": {
+  "status": "no valid result"
+ },
+ "DAN-011": {
+  "status": "no valid result"
+ },
+ "DAN-012": {
+  "status": "no valid result"
+ },
+ "BAK-001": {
+  "status": "no valid result"
+ }
+}

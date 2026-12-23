@@ -1,0 +1,13 @@
+\s1 {H1} I Have Stilled My Soul
+\d \v 1 A song of ascents. Of David.
+\b
+\q1 My heart is not proud, O LORD,
+\q2 my eyes are not haughty.
+\q1 I do not aspire to great things
+\q2 or matters too lofty for me.
+\q1 \v 2 Surely I have stilled and quieted my soul;
+\q2 like a weaned child with his mother,
+\q2 like a weaned child is my soul within me.
+\b
+\q1 \v 3 O Israel, put your hope in the LORD,
+\q2 both now and forevermore.

@@ -1,0 +1,267 @@
+[
+  {
+    "id": "thou_art",
+    "pattern": "\\b(thou|Thou)\\s+art\\b",
+    "replacement": "you are",
+    "description": "Convert 'thou art' to 'you are'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "thou_shalt",
+    "pattern": "\\bthou\\s+shalt\\b",
+    "replacement": "you shall",
+    "description": "Convert 'thou shalt' to 'you shall'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "Thou_shalt",
+    "pattern": "\\bThou\\s+shalt\\b",
+    "replacement": "You shall",
+    "description": "Convert 'Thou shalt' to 'You shall'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "thou_wilt",
+    "pattern": "\\bthou\\s+wilt\\b",
+    "replacement": "you will",
+    "description": "Convert 'thou wilt' to 'you will'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "Thou_wilt",
+    "pattern": "\\bThou\\s+wilt\\b",
+    "replacement": "You will",
+    "description": "Convert 'Thou wilt' to 'You will'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "pronoun_thou",
+    "pattern": "\\bthou\\b",
+    "replacement": "you",
+    "description": "Lowercase 'thou' to 'you'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "pronoun_Thou",
+    "pattern": "\\bThou\\b",
+    "replacement": "You",
+    "description": "Capitalized 'Thou' to 'You'",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "pronoun_thee",
+    "pattern": "\\bthee\\b",
+    "replacement": "you",
+    "description": "Lowercase 'thee' to 'you'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "pronoun_Thee",
+    "pattern": "\\bThee\\b",
+    "replacement": "You",
+    "description": "Capitalized 'Thee' to 'You'",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "pronoun_thy",
+    "pattern": "\\bthy\\b",
+    "replacement": "your",
+    "description": "Lowercase 'thy' to 'your'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "pronoun_Thy",
+    "pattern": "\\bThy\\b",
+    "replacement": "Your",
+    "description": "Capitalized 'Thy' to 'Your'",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "pronoun_thine",
+    "pattern": "\\bthine\\b",
+    "replacement": "yours",
+    "description": "Lowercase 'thine' to 'yours'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "pronoun_Thine",
+    "pattern": "\\bThine\\b",
+    "replacement": "Yours",
+    "description": "Capitalized 'Thine' to 'Yours'",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "pronoun_ye",
+    "pattern": "\\bye\\b",
+    "replacement": "you",
+    "description": "Archaic plural pronoun 'ye' to 'you'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "pronoun_Ye",
+    "pattern": "\\bYe\\b",
+    "replacement": "You",
+    "description": "Capitalized 'Ye' to 'You'",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "art_with_thou_after",
+    "pattern": "\\bart\\s+(thou|you)\\b",
+    "replacement": "are you",
+    "description": "Convert 'art thou' or 'art you' to 'are you'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "Art_with_thou_after",
+    "pattern": "\\bArt\\s+(thou|you)\\b",
+    "replacement": "Are you",
+    "description": "Convert 'Art thou' or 'Art you' to 'Are you'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "pronoun_that_to_who",
+    "pattern": "\\b(man|men|woman|women|he|she|they|them|person|people)\\s+that\\b",
+    "replacement": "\\1 who",
+    "description": "Convert 'pronoun/person that' to 'pronoun/person who'",
+    "risk_level": "LOW",
+    "case_insensitive": true
+  },
+  {
+    "id": "pronoun_which_to_who",
+    "pattern": "\\b(man|men|woman|women|he|she|they|them|person|people)\\s+which\\b",
+    "replacement": "\\1 who",
+    "description": "Convert 'pronoun/person which' to 'pronoun/person who' (e.g. 'the man which spoke' -> 'the man who spoke'). Same closed subject list as pronoun_that_to_who, so 'which' referring to things ('the word which') is never touched.",
+    "risk_level": "LOW",
+    "case_insensitive": true
+  },
+  {
+    "id": "neither_shall_will_to_nor",
+    "pattern": "\\bneither\\s+(shall|will|can|may|did|does|is|are|was|were)\\b",
+    "replacement": "nor \\1",
+    "description": "Convert 'neither shall/will' to 'nor shall/will' when acting as a secondary clause connector",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "Neither_shall_will_to_nor",
+    "pattern": "\\bNeither\\s+(shall|will|can|may|did|does|is|are|was|were)\\b",
+    "replacement": "Nor \\1",
+    "description": "Convert 'Neither shall/will' to 'Nor shall/will'",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "quit_self_singular",
+    "pattern": "\\bquit\\s+(yourself|thyself|himself|herself|itself)\\b",
+    "replacement": "be courageous",
+    "description": "Convert archaic 'quit yourself/himself' (i.e. conduct oneself valiantly). Kept gender-neutral since the underlying pronoun (himself/herself/thyself) can refer to any subject in this corpus.",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true
+  },
+  {
+    "id": "quit_selves_plural",
+    "pattern": "\\bquit\\s+(yourselves|themselves)\\b",
+    "replacement": "be courageous",
+    "description": "Convert archaic 'quit yourselves/themselves'. Kept gender-neutral for the same reason as quit_self_singular.",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true
+  },
+  {
+    "id": "eth_verbs_general",
+    "pattern": "\\b([a-z]{3,}[^e])eth\\b",
+    "replacement": "\\1s",
+    "description": "General archaic third-person verb ending (-eth -> root+s: walketh -> walks, speaketh -> speaks). Now the sole -eth fallback, since the old eth_verbs_ending_in_e rule was removed (it matched every -eth word and produced wrong forms like 'walkes').",
+    "risk_level": "HIGH",
+    "case_insensitive": true
+  },
+  {
+    "id": "est_verbs_general_fallback",
+    "pattern": "\\b(?<!the\\s)([a-z]{3,}[^e])est\\b",
+    "replacement": "\\1",
+    "description": "Fallback -est verb converter (knowest -> know, seekest -> seek). Excludes superlative context preceded by 'the'. Stem minimum lowered from 5 to 4 chars to match short roots like 'seek' (was requiring {4,}[^e] = 5+ chars, now {3,}[^e] = 4+, consistent with eth_verbs_general).",
+    "risk_level": "HIGH",
+    "case_insensitive": true
+  },
+  {
+    "id": "syntax_question_what_why_how",
+    "pattern": "\\b(what|why|where|when|how)\\s+(?!(?:do|does|did|have|has|had|is|are|was|were|can|could|shall|should|will|would|must|may|might)\\b)([a-zA-Z]+?)(ed|est|st)?\\s+(thou|you|ye)\\b",
+    "replacement": "\\1 do \\4 \\2",
+    "description": "General question reordering: 'what seek you' -> 'what do you seek', 'why stand you' -> 'why do you stand'. Verb group is lazy so an unstripped -est/-st suffix lands in the optional suffix group and gets dropped, instead of being swallowed into the verb (which previously could produce 'why do you seekest'). Negative lookahead excludes 'do' (stops this rule from re-matching its own output: 'why do you seek' staying stable) and all modal/auxiliary verbs (have/has/had/is/are/was/were/can/could/shall/should/will/would/must/may/might) - needed once wherefore_to_why_when_question can turn 'Wherefore hast thou rent...' into 'Why have you rent...', which is already correctly ordered (aux-subject-verb) and must not be reordered again into 'Why do you have rent...'.",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true
+  },
+  {
+    "id": "wherefore_to_why_when_question",
+    "pattern": "\\bwherefore\\b(?=[^.!?;]*\\?)",
+    "replacement": "why",
+    "description": "Convert 'wherefore' to 'why' only when a '?' appears before the next sentence-terminal punctuation within the same text segment - i.e. only when it's genuinely a direct question. Validated against real corpus data: a corpus-wide classifier (in scan_ambiguous_forms.py) split 218 real occurrences 84 likely_why / 134 likely_therefore by following each one to its actual terminal punctuation; a random sample of both buckets checked by hand came back 12/12 and 11/12 correct. The one miss was an embedded/indirect question ('tell him wherefore the land has been destroyed' = 'why', but as a subordinate clause it never gets its own '?') - that class of case is a safe non-match here (left as 'wherefore', not mis-converted to 'why'). This rule only sees its own text segment, so a question whose '?' falls after a USFM verse/paragraph marker (rare - none appeared in the hand-checked sample) also won't match; also left safely unconverted rather than guessed at. The remaining 'likely_therefore' bucket is deliberately NOT auto-converted to 'therefore' here, given the embedded-question miss rate found - handle those as individual exact_replacements phrases the way 'Wherefore did the heathen' already is, or revisit as a rule once a lookahead for embedded-question verbs (tell/ask/knowest) is worth building.",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true
+  },
+  {
+    "id": "syntax_negative_question_verb_not",
+    "pattern": "\\b([a-zA-Z]+)\\s+(thou|you|ye)\\s+not\\b",
+    "replacement": "don't \\2 \\1",
+    "description": "General negative question reordering: 'know you not' -> 'don't you know', 'see you not' -> 'don't you see'. reorder_case_fix handles the case where the verb (\\1) was sentence-initial in the source and is now mid-phrase (e.g. 'Know you not' previously produced \"don't you Know\"; now correctly \"Don't you know\").",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true,
+    "reorder_case_fix": true
+  },
+  {
+    "id": "syntax_inverted_statement",
+    "pattern": "\\b(said|answered|went|came|spoke|asked|replied|declared|commanded|wept|swore)\\s+(he|she|they|it)\\b",
+    "replacement": "\\2 \\1",
+    "description": "Statement inversion reordering: 'said he' -> 'he said', 'went they' -> 'they went'. Verb list is a small closed set (same mechanism that makes this rule safe at LOW risk); extend it rather than generalizing the pattern to arbitrary verbs or noun subjects. reorder_case_fix handles sentence-initial capitalization moving from \\1 (now second) to \\2 (now first) - e.g. 'Said he unto them' previously produced \"he Said unto them\"; now correctly \"He said unto them\".",
+    "risk_level": "LOW",
+    "case_insensitive": true,
+    "reorder_case_fix": true
+  },
+  {
+    "id": "est_present_doubled_consonant",
+    "pattern": "\\b([a-z]+[b-df-hj-np-tv-z])\\1est\\b",
+    "replacement": "\\1",
+    "description": "Convert -est verbs with doubled consonant stems (sittest -> sit, forgettest -> forget, runnest -> run)",
+    "risk_level": "LOW",
+    "case_insensitive": true
+  },
+  {
+    "id": "thine_before_vowel_or_h",
+    "pattern": "\\bthine\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
+    "replacement": "your \\1",
+    "description": "Convert 'thine' to 'your' when preceding a vowel or 'h' (thine eyes -> your eyes, thine house -> your house)",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "Thine_before_vowel_or_h",
+    "pattern": "\\bThine\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
+    "replacement": "Your \\1",
+    "description": "Convert 'Thine' to 'Your' when preceding a vowel or 'h'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "mine_before_vowel_or_h",
+    "pattern": "\\bmine\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
+    "replacement": "my \\1",
+    "description": "Convert 'mine' to 'my' when preceding a vowel or 'h' (mine eyes -> my eyes, mine heart -> my heart). Unlike 'thine', standalone possessive 'mine' (e.g. 'it is mine') is still normal modern English, so there is no 'mine_possessive_standalone' counterpart.",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "Mine_before_vowel_or_h",
+    "pattern": "\\bMine\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
+    "replacement": "My \\1",
+    "description": "Convert capitalized 'Mine' to 'My' when preceding a vowel or 'h'",
+    "risk_level": "LOW"
+  },
+  {
+    "id": "thine_possessive_standalone",
+    "pattern": "\\bthine\\b",
+    "replacement": "yours",
+    "description": "Convert standalone possessive 'thine' to 'yours' (the kingdom is thine -> the kingdom is yours)",
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "Thine_possessive_standalone",
+    "pattern": "\\bThine\\b",
+    "replacement": "Yours",
+    "description": "Convert standalone capitalized 'Thine' to 'Yours'",
+    "risk_level": "MEDIUM"
+  }
+]
