@@ -9,6 +9,42 @@ import re
 import json
 from typing import List, Dict, Any, Tuple
 
+from grammar import PAST
+from repair import N as PLACE_NAMES, like, modern_verb, name_for
+
+
+def archaic_verb(word: str):
+    """Modern form of an -eth / -est verb: teacheth -> teaches, buriest -> bury, sittest -> sit; None
+    leaves the word alone (priest, honest, twentieth).
+
+    A capitalized word may be a name (Shibboleth, Tapheth). It gets the plain suffix-stripping these
+    rules always did, and the repair stage, which knows each name's correct form in each book, puts it
+    right; it can only do that when the word was changed. A capitalized word with a stem of three
+    letters or fewer (Peleth, Daleth) is left alone: the rules never reached those, so they are names."""
+    if word[:1].isupper():
+        if len(word) <= 6:
+            return None
+        return word[:-3] + ('s' if word.lower().endswith('eth') else '')
+    good = modern_verb(word)
+    return like(word, good) if good else None
+
+
+def question_do(m):
+    """'what seek you' -> 'what do you seek'; with a past tense, 'where went you' -> 'where did you go'."""
+    wh, verb, suffix, pronoun = m.group(1), m.group(2), m.group(3) or '', m.group(4)
+    base = PAST.get((verb + suffix).lower())
+    if base:
+        return f"{wh} did {pronoun} {base}"
+    return f"{wh} do {pronoun} {verb}"
+
+
+# Rules whose "function" names one of these compute their replacement in code: fn(match) -> new text,
+# or None for no change.
+RULE_FUNCTIONS = {
+    "archaic_verb": lambda m: archaic_verb(m.group(0)),
+    "question_do": question_do,
+}
+
 class USFMModernizer:
     def __init__(self, dict_dir: str = "dictionaries"):
         self.dict_dir = dict_dir
@@ -48,7 +84,13 @@ class USFMModernizer:
 
         # Compile every pattern once (there are over a thousand exact replacements; compiling them
         # per text segment was most of the run time).
-        self._exact = [(orig, replacement, re.compile(rf'\b{re.escape(orig)}\b', re.IGNORECASE))
+        # A single capitalized word is a name: match it only as written or in capitals (titles), or
+        # "Shammah" would replace "some" too. Everything else matches in any case, keeping its case.
+        def exact_pattern(key):
+            if ' ' not in key and key[:1].isupper():
+                return re.compile(rf'\b(?:{re.escape(key)}|{re.escape(key.upper())})\b')
+            return re.compile(rf'\b{re.escape(key)}\b', re.IGNORECASE)
+        self._exact = [(orig, replacement, exact_pattern(orig))
                        for orig, replacement in self.exact_replacements.items()]
         self._rules = [(rule, re.compile(rule["pattern"], re.IGNORECASE if rule.get("case_insensitive") else 0))
                        for rule in self.context_rules]
@@ -94,7 +136,10 @@ class USFMModernizer:
             result = result[0].upper() + result[1:]
         return result
 
-    def process_text_segment(self, text: str, verse_ref: str, filename: str) -> Tuple[str, List[Dict[str, Any]]]:
+    def process_text_segment(self, text: str, verse_ref: str, filename: str,
+                             place: Tuple[str, str, str] = None) -> Tuple[str, List[Dict[str, Any]]]:
+        """`place` is (book, chapter, verse). With it, a Brenton name that stands for different people
+        or places (Bersabee: Bathsheba or Beersheba) gets the right one from repair.N."""
         logs = []
         modified_text = text
 
@@ -116,10 +161,20 @@ class USFMModernizer:
                     continue
 
                 final_rep = replacement
-                if matched_str.isupper():
+                if place and matched_str == orig and orig in PLACE_NAMES:
+                    here = name_for(orig, *place)       # None: the dictionary's name is right here
+                    if here == orig:
+                        continue                        # Brenton's own spelling is kept here
+                    if here:
+                        final_rep = here
+                elif matched_str.isupper():
                     final_rep = replacement.upper()
                 elif matched_str[0].isupper():
                     final_rep = replacement.capitalize()
+                elif orig[:1].isupper() and replacement[:1].isupper():
+                    # a capitalized key matched in lowercase: "he that" in mid-sentence -> "he who",
+                    # not "He who". (A lowercase key with a capitalized value is a name: keep it.)
+                    final_rep = replacement[0].lower() + replacement[1:]
 
                 start, end = m.span()
                 modified_text = modified_text[:start] + final_rep + modified_text[end:]
@@ -182,6 +237,23 @@ class USFMModernizer:
                     })
                     continue
 
+                if rule.get("function"):
+                    replaced_segment = RULE_FUNCTIONS[rule["function"]](m)
+                    if replaced_segment is None or replaced_segment == matched_str:
+                        continue
+                    start, end = m.span()
+                    modified_text = modified_text[:start] + replaced_segment + modified_text[end:]
+                    logs.append({
+                        "file": filename,
+                        "verse": verse_ref,
+                        "original_segment": text,
+                        "match": matched_str,
+                        "proposed_change": replaced_segment,
+                        "risk_level": rule.get("risk_level", "MEDIUM"),
+                        "flag_reason": rule.get("description", f"Matched rule {rule['id']}")
+                    })
+                    continue
+
                 try:
                     replaced_segment = m.expand(rule["replacement"])
                 except Exception:
@@ -216,6 +288,8 @@ class USFMModernizer:
         new_lines = []
         all_logs = []
         current_verse = "Header/Structure"
+        book, chapter, verse = filename[:3], '0', '0'
+        prev_tag = None
 
         for line in io.StringIO(text).readlines():
             v_match = re.match(r'^\\v\s+(\d+[\w\-]*)', line)
@@ -227,10 +301,20 @@ class USFMModernizer:
             processed_line_parts = []
 
             for part in parts:
+                if part.startswith("\\"):
+                    prev_tag = part
+                elif prev_tag in ("\\c", "\\v") and part.strip():
+                    # the text after \c or \v starts with its number
+                    if prev_tag == "\\c":
+                        chapter, verse = part.split()[0], '0'
+                    else:
+                        verse = part.split()[0]
+                    prev_tag = None
                 if part.startswith("\\") or not part.strip():
                     processed_line_parts.append(part)
                 else:
-                    mod_text, logs = self.process_text_segment(part, current_verse, filename)
+                    mod_text, logs = self.process_text_segment(part, current_verse, filename,
+                                                               (book, chapter, verse))
                     processed_line_parts.append(mod_text)
                     all_logs.extend(logs)
 

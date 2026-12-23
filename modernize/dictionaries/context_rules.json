@@ -78,16 +78,16 @@
   },
   {
     "id": "pronoun_thine",
-    "pattern": "\\bthine\\b",
-    "replacement": "yours",
-    "description": "Lowercase 'thine' to 'yours'",
+    "pattern": "\\bthine\\b(?!\\s*(?:[^\\w\\s]|$|(?:is|are|be|from|upon|and|also|you|even|appear|shall|will|were|was)\\b))",
+    "replacement": "your",
+    "description": "Lowercase 'thine' before a noun or adjective to 'your'; 'thine' that stands alone ('the kingdom is thine') is left for the thine_possessive_standalone rule ('yours')",
     "risk_level": "LOW"
   },
   {
     "id": "pronoun_Thine",
-    "pattern": "\\bThine\\b",
-    "replacement": "Yours",
-    "description": "Capitalized 'Thine' to 'Yours'",
+    "pattern": "\\bThine\\b(?!\\s*(?:[^\\w\\s]|$|(?:is|are|be|from|upon|and|also|you|even|appear|shall|will|were|was)\\b))",
+    "replacement": "Your",
+    "description": "Capitalized 'Thine' before a noun or adjective to 'Your'; 'thine' that stands alone ('the kingdom is thine') is left for the Thine_possessive_standalone rule ('yours')",
     "risk_level": "MEDIUM"
   },
   {
@@ -166,8 +166,9 @@
   },
   {
     "id": "eth_verbs_general",
-    "pattern": "\\b([a-z]{3,}[^e])eth\\b",
+    "pattern": "\\b([a-z]{2,}[^e])eth\\b",
     "replacement": "\\1s",
+    "function": "archaic_verb",
     "description": "General archaic third-person verb ending (-eth -> root+s: walketh -> walks, speaketh -> speaks). Now the sole -eth fallback, since the old eth_verbs_ending_in_e rule was removed (it matched every -eth word and produced wrong forms like 'walkes').",
     "risk_level": "HIGH",
     "case_insensitive": true
@@ -176,6 +177,7 @@
     "id": "est_verbs_general_fallback",
     "pattern": "\\b(?<!the\\s)([a-z]{3,}[^e])est\\b",
     "replacement": "\\1",
+    "function": "archaic_verb",
     "description": "Fallback -est verb converter (knowest -> know, seekest -> seek). Excludes superlative context preceded by 'the'. Stem minimum lowered from 5 to 4 chars to match short roots like 'seek' (was requiring {4,}[^e] = 5+ chars, now {3,}[^e] = 4+, consistent with eth_verbs_general).",
     "risk_level": "HIGH",
     "case_insensitive": true
@@ -184,7 +186,16 @@
     "id": "syntax_question_what_why_how",
     "pattern": "\\b(what|why|where|when|how)\\s+(?!(?:do|does|did|have|has|had|is|are|was|were|can|could|shall|should|will|would|must|may|might)\\b)([a-zA-Z]+?)(ed|est|st)?\\s+(thou|you|ye)\\b",
     "replacement": "\\1 do \\4 \\2",
-    "description": "General question reordering: 'what seek you' -> 'what do you seek', 'why stand you' -> 'why do you stand'. Verb group is lazy so an unstripped -est/-st suffix lands in the optional suffix group and gets dropped, instead of being swallowed into the verb (which previously could produce 'why do you seekest'). Negative lookahead excludes 'do' (stops this rule from re-matching its own output: 'why do you seek' staying stable) and all modal/auxiliary verbs (have/has/had/is/are/was/were/can/could/shall/should/will/would/must/may/might) - needed once wherefore_to_why_when_question can turn 'Wherefore hast thou rent...' into 'Why have you rent...', which is already correctly ordered (aux-subject-verb) and must not be reordered again into 'Why do you have rent...'.",
+    "function": "question_do",
+    "description": "General question reordering: 'what seek you' -> 'what do you seek', 'why stand you' -> 'why do you stand'; with a past tense (question_do, using grammar.PAST), 'where went you' -> 'where did you go'. Verb group is lazy so an unstripped -est/-st suffix lands in the optional suffix group and gets dropped, instead of being swallowed into the verb (which previously could produce 'why do you seekest'). Negative lookahead excludes 'do' (stops this rule from re-matching its own output: 'why do you seek' staying stable) and all modal/auxiliary verbs (have/has/had/is/are/was/were/can/could/shall/should/will/would/must/may/might) - needed once wherefore_to_why_when_question can turn 'Wherefore hast thou rent...' into 'Why have you rent...', which is already correctly ordered (aux-subject-verb) and must not be reordered again into 'Why do you have rent...'.",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true
+  },
+  {
+    "id": "question_do_verb_not",
+    "pattern": "\\b(do|did)\\s+you\\s+(?!not\\b)([a-z]+)\\s+not\\b",
+    "replacement": "\\1 you not \\2",
+    "description": "Puts 'not' before the verb after the question rule: 'why did you go not forth' -> 'why did you not go forth'.",
     "risk_level": "MEDIUM",
     "case_insensitive": true
   },
@@ -197,10 +208,27 @@
     "case_insensitive": true
   },
   {
+    "id": "syntax_command_verb_you_not",
+    "pattern": "\\b(go|be|fear|learn|trust|spare|listen|enter|walk|press|forsake|remember)\\s+(?:thou|you|ye)\\s+not\\b(?![^?!.;:]*\\?)",
+    "replacement": "do not \\1",
+    "description": "A negative command, not a question: 'Go ye not after' -> 'Do not go after'.",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true,
+    "reorder_case_fix": true
+  },
+  {
+    "id": "syntax_shall_you_not_statement",
+    "pattern": "\\bshall\\s+(?:thou|you|ye)\\s+not\\b(?![^?!.;]*\\?)",
+    "replacement": "you shall not",
+    "description": "'shall ye not' in a statement, not a question: 'so shall ye not prosper' -> 'so you shall not prosper'.",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true
+  },
+  {
     "id": "syntax_negative_question_verb_not",
-    "pattern": "\\b([a-zA-Z]+)\\s+(thou|you|ye)\\s+not\\b",
+    "pattern": "\\b(?!(?:have|did|do|will|shall|are|were|wert|dost)\\b)([a-zA-Z]+)\\s+(thou|you|ye)\\s+not\\b",
     "replacement": "don't \\2 \\1",
-    "description": "General negative question reordering: 'know you not' -> 'don't you know', 'see you not' -> 'don't you see'. reorder_case_fix handles the case where the verb (\\1) was sentence-initial in the source and is now mid-phrase (e.g. 'Know you not' previously produced \"don't you Know\"; now correctly \"Don't you know\").",
+    "description": "General negative question reordering: 'know you not' -> 'don't you know', 'see you not' -> 'don't you see'. reorder_case_fix handles the case where the verb (\\1) was sentence-initial in the source and is now mid-phrase (e.g. 'Know you not' previously produced \"don't you Know\"; now correctly \"Don't you know\"). Not after a helper verb: 'have you not heard' is already modern.",
     "risk_level": "MEDIUM",
     "case_insensitive": true,
     "reorder_case_fix": true
@@ -223,15 +251,23 @@
     "case_insensitive": true
   },
   {
+    "id": "art_verb_to_are",
+    "pattern": "(?<!\\bin )(?<!\\bof )(?<!\\bthe )(?<!\\ban )(?<!\\band )(?<!\\bby )(?<!\\bhis )(?<!\\btheir )(?<!\\bwith )(?<!\\bevery )(?<!\\bshow )(?<!'s )\\bart\\b(?!\\.\\s*$)",
+    "replacement": "are",
+    "description": "Any 'art' left after the 'thou art' rules is the verb ('you \\add art\\add*', 'who art'): 'are'. Not after in/of/the/an/and/by/his/their/with/every/show or a possessive, where it is the noun ('skilled in art', 'the engraver's art'), and not as 'art.' ending a segment: the footnote abbreviation 'Gr. art.' (Greek article).",
+    "risk_level": "MEDIUM",
+    "case_insensitive": true
+  },
+  {
     "id": "thine_before_vowel_or_h",
-    "pattern": "\\bthine\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
+    "pattern": "\\bthine(?!\\s*(?:[^\\w\\s]|$|(?:is|are|be|from|upon|and|also|you|even|appear|shall|will|were|was)\\b))\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
     "replacement": "your \\1",
     "description": "Convert 'thine' to 'your' when preceding a vowel or 'h' (thine eyes -> your eyes, thine house -> your house)",
     "risk_level": "LOW"
   },
   {
     "id": "Thine_before_vowel_or_h",
-    "pattern": "\\bThine\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
+    "pattern": "\\bThine(?!\\s*(?:[^\\w\\s]|$|(?:is|are|be|from|upon|and|also|you|even|appear|shall|will|were|was)\\b))\\s+([aeiouhAEIOUH][a-zA-Z]*)\\b",
     "replacement": "Your \\1",
     "description": "Convert 'Thine' to 'Your' when preceding a vowel or 'h'",
     "risk_level": "LOW"

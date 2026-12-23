@@ -49,6 +49,27 @@ SAMPLE_LINES = [
     r"\v 17 and now I will return to fight with the prince of Persia?",
 ]
 
+# Errors the rules used to make (see MODERNIZER_FIXES.md), with the output they must give now.
+EXPECTED = [
+    ("Hast thou not heard?", "Have you not heard?"),
+    ("so shall ye not prosper.", "so you shall not prosper."),
+    ("Go ye not after other gods.", "Do not go after other gods."),
+    ("Know ye not that the Lord is God?", "Don't you know that the Lord is God?"),
+    ("he teacheth them, and burieth the dead, and sitteth in the gate", "he teaches them, and buries the dead, and sits in the gate"),
+    ("he leaveth and changeth and humbleth", "he leaves and changes and humbles"),
+    ("he layeth it down and hideth it", "he lays it down and hides it"),
+    ("in the twentieth year the strongest priest", "in the twentieth year the strongest priest"),
+    ("some of the people, and the same day", "some of the people, and the same day"),
+    ("for the kingdom is thine, and thine house", "for the kingdom is yours, and your house"),
+    ("and thine hand is upon thine enemies", "and your hand is upon your enemies"),
+    ("all the men that he that came", "all the men who he who came"),
+    ("he went from whence he came, and from thence to the sea", "he went from where he came, and from there to the sea"),
+    ("he was fain to flee", "he was glad to flee"),
+    ("a man skilled in every art, who art my servant", "a man skilled in every art, who are my servant"),
+    ("shewn and shewing, builded and digged", "shown and showing, built and dug"),
+    ("Whither went ye? and why wentest thou not forth", "Where did you go? and why did you not go forth"),
+]
+
 
 def run_pass(modernizer, lines, label):
     print(f"\n=== {label} ===")
@@ -71,7 +92,7 @@ def run_pass(modernizer, lines, label):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dictionaries", default="dictionaries")
+    parser.add_argument("--dictionaries", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "dictionaries"))
     args = parser.parse_args()
 
     modernizer = USFMModernizer(dict_dir=args.dictionaries)
@@ -91,6 +112,17 @@ def main():
         print("  All sample lines are stable under a second pass.")
     else:
         print("  ^ Investigate the rule(s) responsible before trusting this on the full corpus.")
+
+    print("\n=== Known past errors ===")
+    bad = 0
+    for src, want in EXPECTED:
+        got, _ = modernizer.process_text_segment(src, "test", "sample")
+        if got != want:
+            bad += 1
+            print(f"  FAIL: {src}\n    want: {want}\n    got:  {got}")
+    print(f"  {len(EXPECTED) - bad}/{len(EXPECTED)} correct")
+    if bad or not ok:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
