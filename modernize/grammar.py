@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Tier 1 for the whole Brenton Modernized: grammar and spelling only, no vocabulary.
-  python3 grammar_pass.py ORIGINAL_DIR MODERNIZED_DIR OUT_DIR LOG.tsv
-Needs verbs.json (base -> past, third person) and thereof.json (from the Swete alignment) beside it.
+"""Stage 3 of the modernizer: grammar and spelling only, no vocabulary.
+
+"know not" -> "do not know", "did eat" -> "ate", "is come" -> "has come", "them that" -> "those who",
+"wherein" -> "in which", "if it be" -> "if it is", "let not X" -> "do not let X".
+Uses data/verbs.json (base -> past, third person) and data/thereof.json (from the Swete alignment).
 Footnotes, tags, headings and quotation marks are never changed. PATCH holds single-verse fixes."""
-import collections, difflib, glob, json, os, re, sys
-HERE = os.path.dirname(os.path.abspath(__file__))
+import collections, difflib, json, os, re
+HERE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 VERBS = json.load(open(os.path.join(HERE, 'verbs.json'))); THEREOF = json.load(open(os.path.join(HERE, 'thereof.json')))
 PAST, THIRD = {}, {}
 for b, (p, t, allp) in VERBS.items():
@@ -304,8 +306,8 @@ PATCH = {'2KI': '5:26 | verb + not | Went not my heart with you | Did not my hea
 14:13 | hyphen | father and mother-in-law | father-in-law and mother-in-law
 14:14 | numbers | a hundred and seven and twenty years old | a hundred and twenty-seven years old
 """}
-def split(p):
-    s = open(p, encoding='utf-8', newline='').read(); c = v = '0'; out = []
+def split(s):
+    c = v = '0'; out = []
     for x in re.split(r'(\\c \S+|\\v \S+)', s):
         if x.startswith('\\c '): c, v = x[3:], '0'; out.append((None, None, x))
         elif x.startswith('\\v '): v = x[3:]; out.append((None, None, x))
@@ -317,32 +319,31 @@ def run(orig, text, ref, why):
     def hide(m): keep.append(m.group()); return chr(0xE000+len(keep)-1)
     t = MASK.sub(hide, text); o = MASK.sub(' ', orig); t = rules(t, o, ref, why); t = rules(t, o, ref, why)
     return re.sub('[\ue000-\uf8ff]', lambda m: keep[ord(m.group())-0xE000], t)
-def main(od, md, out, log):
-    os.makedirs(out, exist_ok=True); L = []; n = 0
-    for f in sorted(glob.glob(os.path.join(md, '*'))):
-        name = os.path.basename(f); b = name[:3]; g = glob.glob(os.path.join(od, f'*{b}eng*.usfm'))
-        if not name.endswith('.usfm') or not g or b in ('FRT','INT','OTH','XXA','XXB','XXC','BAK'):
-            open(os.path.join(out, name), 'wb').write(open(f, 'rb').read()); continue
-        O = collections.defaultdict(str); pat = collections.defaultdict(list)
-        for c, v, t in split(g[0]):
-            if c: O[c, v] += t
-        for l in PATCH.get(b, '').strip().split('\n'):
-            if l: r, k, x, y = [z.strip() for z in l.split(' | ')]; pat[r].append((k, x, y))
-        res = []
-        for c, v, t in split(f):
-            if c and v != '0' and t.strip():
-                why = []; u = run(O.get((c, v), ''), t, f'{b}{c}:{v}', why)
-                for k, x, y in pat.get(f'{c}:{v}', []):
-                    if x in u: u = u.replace(x, y); why.append((k, x, y, ''))
-                    elif y not in u: print('patch not found', b, c, v, x)
-                u2 = re.sub(r'\b([Dd]o) you do not\b', r'\1 you not', u); u2 = re.sub(r'\b([Dd]o) you do (?=[a-z])', r'\1 you ', u2)
-                if u2 != u: why.append(('extra word', 'do you do', 'do you', '')); u = u2
-                if u != t: n += 1; L += [(f'{b} {c}:{v}',)+w for w in why]
-                t = u
-            res.append(t)
-        open(os.path.join(out, name), 'w', encoding='utf-8', newline='').write(''.join(res))
-    show = lambda s: re.sub('[\ue000-\uf8ff]', '', s).replace('\n', ' ').replace('\t', ' ')
-    with open(log, 'w', encoding='utf-8') as h:
-        h.write('verse\trule\tbefore\tafter\tcontext\n'); h.writelines('\t'.join(map(show, r))+'\n' for r in L)
-    print(n, 'verses changed;', len(L), 'edits;', dict(collections.Counter(r[1] for r in L).most_common()))
-if __name__ == '__main__': main(*sys.argv[1:5])
+SKIP = ('FRT','INT','OTH','XXA','XXB','XXC','BAK')     # front matter and appendices: no grammar pass
+
+def grammar_book(original, text, b):
+    """Grammar pass over one book. `original` is the original Brenton USFM, or None if there is none.
+    Returns (new text, [(ref, rule, before, after, context)] for each edit)."""
+    if original is None or b in SKIP: return text, []
+    O = collections.defaultdict(str); pat = collections.defaultdict(list); L = []
+    for c, v, t in split(original):
+        if c: O[c, v] += t
+    for l in PATCH.get(b, '').strip().split('\n'):
+        if l: r, k, x, y = [z.strip() for z in l.split(' | ')]; pat[r].append((k, x, y))
+    res = []
+    for c, v, t in split(text):
+        if c and v != '0' and t.strip():
+            why = []; u = run(O.get((c, v), ''), t, f'{b}{c}:{v}', why)
+            for k, x, y in pat.get(f'{c}:{v}', []):
+                if x in u: u = u.replace(x, y); why.append((k, x, y, ''))
+                elif y not in u: print('patch not found', b, c, v, x)
+            u2 = re.sub(r'\b([Dd]o) you do not\b', r'\1 you not', u); u2 = re.sub(r'\b([Dd]o) you do (?=[a-z])', r'\1 you ', u2)
+            if u2 != u: why.append(('extra word', 'do you do', 'do you', '')); u = u2
+            if u != t: L += [(f'{b} {c}:{v}',)+w for w in why]
+            t = u
+        res.append(t)
+    return ''.join(res), L
+
+def show(s):
+    """A log field: private-use placeholders removed, on one line."""
+    return re.sub('[\ue000-\uf8ff]', '', s).replace('\n', ' ').replace('\t', ' ')

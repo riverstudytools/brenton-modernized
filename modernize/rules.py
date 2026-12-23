@@ -1,7 +1,12 @@
+"""Stage 1 of the modernizer: dictionary and regex rules, applied to the text between USFM tags.
+
+Stages 2 and 3 (repair.py, grammar.py) correct what these rules get wrong, by comparing each verse
+with the original Brenton. modernize.py runs all three.
+"""
+import io
 import os
 import re
 import json
-import argparse
 from typing import List, Dict, Any, Tuple
 
 class USFMModernizer:
@@ -40,6 +45,13 @@ class USFMModernizer:
         if os.path.exists(e_verbs_path):
             with open(e_verbs_path, "r", encoding="utf-8") as f:
                 self.e_verbs = set(word.lower() for word in json.load(f))
+
+        # Compile every pattern once (there are over a thousand exact replacements; compiling them
+        # per text segment was most of the run time).
+        self._exact = [(orig, replacement, re.compile(rf'\b{re.escape(orig)}\b', re.IGNORECASE))
+                       for orig, replacement in self.exact_replacements.items()]
+        self._rules = [(rule, re.compile(rule["pattern"], re.IGNORECASE if rule.get("case_insensitive") else 0))
+                       for rule in self.context_rules]
 
     def is_protected(self, token: str) -> bool:
         clean_token = re.sub(r'[^a-zA-Z]', '', token)
@@ -87,8 +99,7 @@ class USFMModernizer:
         modified_text = text
 
         # Step 1: Exact Replacements (Overrides & Irregular Forms)
-        for orig, replacement in self.exact_replacements.items():
-            pattern = re.compile(rf'\b{re.escape(orig)}\b', re.IGNORECASE)
+        for orig, replacement, pattern in self._exact:
             matches = list(pattern.finditer(modified_text))
             for m in reversed(matches):
                 matched_str = m.group(0)
@@ -154,9 +165,7 @@ class USFMModernizer:
                 })
 
         # Step 3: Context Rules (Regex Patterns & Dynamic Phrases)
-        for rule in self.context_rules:
-            flags = re.IGNORECASE if rule.get("case_insensitive") else 0
-            pattern = re.compile(rule["pattern"], flags)
+        for rule, pattern in self._rules:
             matches = list(pattern.finditer(modified_text))
             for m in reversed(matches):
                 matched_str = m.group(0)
@@ -201,16 +210,14 @@ class USFMModernizer:
 
         return modified_text, logs
 
-    def process_usfm_file(self, file_path: str, output_path: str, dry_run: bool = False) -> List[Dict[str, Any]]:
-        filename = os.path.basename(file_path)
-        with open(file_path, "r", encoding="utf-8") as f:
-            lines = f.readlines()
-
+    def modernize_text(self, text: str, filename: str) -> Tuple[str, List[Dict[str, Any]]]:
+        """Modernize a whole USFM book. Tags are left alone; the text between them goes through
+        process_text_segment."""
         new_lines = []
         all_logs = []
         current_verse = "Header/Structure"
 
-        for line in lines:
+        for line in io.StringIO(text).readlines():
             v_match = re.match(r'^\\v\s+(\d+[\w\-]*)', line)
             if v_match:
                 current_verse = f"Verse {v_match.group(1)}"
@@ -229,87 +236,4 @@ class USFMModernizer:
 
             new_lines.append("".join(processed_line_parts))
 
-        if not dry_run:
-            with open(output_path, "w", encoding="utf-8") as f:
-                f.writelines(new_lines)
-
-        return all_logs
-
-def main():
-    parser = argparse.ArgumentParser(description="Modernize Brenton Septuagint USFM files safely.")
-    parser.add_argument("--input", default="input_usfm", help="Directory containing raw USFM files.")
-    parser.add_argument("--output", default="output_usfm", help="Directory for modernized USFM files.")
-    parser.add_argument("--dictionaries", default="dictionaries", help="Directory containing JSON config files.")
-    parser.add_argument("--log", default="logs/audit_log.json", help="Path for JSON audit log output.")
-    parser.add_argument("--dry-run", action="store_true", help="Run analysis and logging without writing output files.")
-    parser.add_argument("--jobs", type=int, default=os.cpu_count() or 1,
-                        help="Files to process in parallel (default: number of CPUs).")
-
-    args = parser.parse_args()
-
-    modernizer = USFMModernizer(dict_dir=args.dictionaries)
-    os.makedirs(args.output, exist_ok=True)
-    os.makedirs(os.path.dirname(args.log), exist_ok=True)
-
-    all_logs = []
-    usfm_files = [f for f in os.listdir(args.input) if f.endswith(".usfm") or f.endswith(".txt")]
-
-    if not usfm_files:
-        print(f"No USFM files found in '{args.input}'. Please place raw files there.")
-        return
-
-    print(f"Processing {len(usfm_files)} file(s)... Mode: {'DRY RUN' if args.dry_run else 'WRITE'}")
-
-    tasks = [(args.dictionaries, os.path.join(args.input, f), os.path.join(args.output, f), args.dry_run)
-             for f in usfm_files]
-    if args.jobs > 1 and len(tasks) > 1:
-        from multiprocessing import Pool
-        with Pool(min(args.jobs, len(tasks))) as pool:
-            results = pool.imap(_process_file, tasks)   # keeps file order, so the log is the same either way
-            for file_name, logs in zip(usfm_files, results):
-                all_logs.extend(logs)
-                print(f"  Processed: {file_name} ({len(logs)} modifications/flags logged)")
-    else:
-        for file_name, task in zip(usfm_files, tasks):
-            logs = modernizer.process_usfm_file(*task[1:])
-            all_logs.extend(logs)
-            print(f"  Processed: {file_name} ({len(logs)} modifications/flags logged)")
-
-    with open(args.log, "w", encoding="utf-8") as f:
-        json.dump(all_logs, f, indent=2)
-
-    # Everything above is already applied to the output files (or, for
-    # BLOCKED items, deliberately left untouched) - this block doesn't
-    # change that. It just writes a smaller side file so HIGH-risk and
-    # BLOCKED items are easy to spot-check without combing the full log.
-    risk_counts: Dict[str, int] = {}
-    for entry in all_logs:
-        risk_counts[entry["risk_level"]] = risk_counts.get(entry["risk_level"], 0) + 1
-
-    flagged = [e for e in all_logs if e["risk_level"] in ("HIGH", "BLOCKED")]
-    flagged_path = os.path.join(os.path.dirname(args.log), "flagged_for_review.json")
-    with open(flagged_path, "w", encoding="utf-8") as f:
-        json.dump(flagged, f, indent=2)
-
-    print(f"\nProcessing complete. Total items logged: {len(all_logs)}")
-    print("Breakdown by risk level:")
-    for level in ("LOW", "MEDIUM", "HIGH", "BLOCKED"):
-        if level in risk_counts:
-            print(f"  {level}: {risk_counts[level]}")
-    print(f"Audit log saved to: {args.log}")
-    if flagged:
-        print(f"{len(flagged)} HIGH-risk/BLOCKED item(s) - see {flagged_path} for a quick-scan "
-              f"shortlist (HIGH-risk items were still applied normally; this is just for review).")
-
-_WORKER = None
-
-def _process_file(task):
-    """Pool worker: one USFMModernizer per process, built on first use."""
-    global _WORKER
-    dict_dir, in_file, out_file, dry_run = task
-    if _WORKER is None:
-        _WORKER = USFMModernizer(dict_dir=dict_dir)
-    return _WORKER.process_usfm_file(in_file, out_file, dry_run=dry_run)
-
-if __name__ == "__main__":
-    main()
+        return "".join(new_lines), all_logs

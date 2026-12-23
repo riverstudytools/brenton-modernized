@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
-"""Repair known modernizer errors in eng-BrentonM_usfm, in place.
+"""Stage 2 of the modernizer: repair what the rules in rules.py get wrong.
 
 Every edit is anchored on the original Brenton text: each verse is word-aligned
 with the original, so a word is only changed where the original shows what it
 should have been. Headings, quotation marks, footnotes and tags are untouched.
-Safe to run repeatedly (a second run changes nothing).
-
-  python3 fix_brenton_modernized.py ORIGINAL_DIR MODERNIZED_DIR [--dry-run] [--log changes.tsv]
+Running it on its own output changes nothing.
 """
-import argparse, collections, difflib, glob, os, re
+import collections, difflib, re
 
 # ---------------------------------------------------------------- verbs
 E_STEMS = set('''abat advis aris believ ceas caus chang chastis cleav clos com communicat conjectur
@@ -280,9 +278,9 @@ def smooth(orig, out, ref, b, c, v):
 TOK = re.compile(r"(\\\+?[a-z]+\d*\*?)|([^\W\d_]+(?:['’][^\W\d_]+)*)|(\d+[a-z]?)|([^\w\s])")
 def toks(s): return [(m.group(), m.start(), m.end()) for m in TOK.finditer(s) if not m.group(1) and not m.group(3)]
 
-def split(p):
-    """[(chapter, verse, text)] whose texts concatenate back to the file."""
-    s = open(p, encoding='utf-8', newline='').read(); c = v = '0'; out = []
+def split(s):
+    """[(chapter, verse, text)] whose texts concatenate back to the USFM text `s`."""
+    c = v = '0'; out = []
     for part in re.split(r'(\\c \S+|\\v \S+)', s):
         if part.startswith('\\c '): c, v = part[3:], '0'; out.append((None, None, part))
         elif part.startswith('\\v '): v = part[3:]; out.append((None, None, part))
@@ -353,31 +351,17 @@ def fix_verse(orig, mod, b, c, v):
     for pat, rep in V.get(ref, ()): out = re.sub(pat, rep, out)
     return smooth(orig, fix_dont(out), ref, b, c, v)
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('original'); ap.add_argument('modernized'); ap.add_argument('--dry-run', action='store_true'); ap.add_argument('--log')
-    z = ap.parse_args(); total = files = 0; log = []
-    for f in sorted(glob.glob(os.path.join(z.modernized, '*.usfm'))):
-        b = os.path.basename(f)[:3]; g = glob.glob(os.path.join(z.original, f'*{b}eng*.usfm')) or glob.glob(os.path.join(z.original, f'*{b}*.usfm'))
-        if not g:   # Greek Daniel (DAG) was modernized from the World English Bible, not from Brenton
-            g = glob.glob(os.path.join(os.path.dirname(os.path.abspath(z.original)), 'engwebu_usfm', f'*{b}*.usfm'))
-        if not g: print('no original for', b, '- skipped'); continue
-        O = collections.defaultdict(str)
-        for c, v, t in split(g[0]):
-            if c: O[(c, v)] += re.sub(r'\\\+?w ([^|\\]*)(\|[^\\]*)?\\\+?w\*', r'\1', t)
-        M = collections.OrderedDict()
-        parts = split(f); new = []; n = 0
-        for c, v, t in parts:
-            if c and (c, v) in O and t.strip():
-                u = fix_verse(O[(c, v)], t, b, c, v)
-                if u != t: n += 1; log.append((f'{b} {c}:{v}', ' '.join(t.split()), ' '.join(u.split())))
-                t = u
-            new.append(t)
-        if n:
-            files += 1; total += n
-            if not z.dry_run: open(f, 'w', encoding='utf-8', newline='').write(''.join(new))
-    print(f'{total} verses changed in {files} files')
-    if z.log:
-        with open(z.log, 'w', encoding='utf-8') as h:
-            h.write('ref\tbefore\tafter\n'); h.writelines('\t'.join(r)+'\n' for r in log)
-if __name__ == '__main__': main()
+def repair_book(original, text, b):
+    """Repair one modernized book. `original` is the Brenton USFM the book was modernized from.
+    Returns (repaired text, [(ref, before, after)] for each changed verse)."""
+    O = collections.defaultdict(str)
+    for c, v, t in split(original):
+        if c: O[(c, v)] += re.sub(r'\\\+?w ([^|\\]*)(\|[^\\]*)?\\\+?w\*', r'\1', t)
+    new = []; log = []
+    for c, v, t in split(text):
+        if c and (c, v) in O and t.strip():
+            u = fix_verse(O[(c, v)], t, b, c, v)
+            if u != t: log.append((f'{b} {c}:{v}', ' '.join(t.split()), ' '.join(u.split())))
+            t = u
+        new.append(t)
+    return ''.join(new), log

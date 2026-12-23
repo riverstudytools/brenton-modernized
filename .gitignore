@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 build/
 modernize/logs/
+# 14 MB, rebuilt by every run; flagged_for_review.json holds the entries worth reading
+logs/audit_log.json
 # LLM batch request file and prompt text: large, and rebuilt by format/prepare_batch.py
 format/work/batch_*.jsonl
 format/work/guides/*.txt

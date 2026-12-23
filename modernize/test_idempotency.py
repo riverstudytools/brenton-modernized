@@ -27,7 +27,7 @@ import re
 import argparse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from modernizer import USFMModernizer
+from rules import USFMModernizer
 
 SAMPLE_LINES = [
     r"\v 1 Thou shalt not fear, for thine eyes have seen the wonders thou hast known.",
