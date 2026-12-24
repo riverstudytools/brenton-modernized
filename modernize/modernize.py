@@ -30,6 +30,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from rules import USFMModernizer      # noqa: E402
+from decor import flatten_book, restore_book
 from repair import repair_book        # noqa: E402
 from grammar import grammar_book, show  # noqa: E402
 
@@ -62,13 +63,20 @@ def process_book(task):
     text, audit = _RULES.modernize_text(text, name)
     repairs, grammar = [], []
     rep_orig, gram_orig = find_original(b, args.original, args.fallback_original)
+    # repair and grammar read whole verses: hide line breaks from both, and quotation marks from
+    # repair, which aligns each verse word by word with the unformatted original (grammar uses
+    # an opening quote as a cue that a command starts)
+    text, breaks = flatten_book(text, quotes=False, notes=True)
     if args.stages >= 2:
         if rep_orig:
+            text, quotes = flatten_book(text, breaks=False)
             text, repairs = repair_book(read(rep_orig), text, b)
+            text = restore_book(text, quotes)
         else:
             print(f'no original for {b} - repair skipped')
     if args.stages >= 3:
         text, grammar = grammar_book(read(gram_orig) if gram_orig else None, text, b)
+    text = restore_book(text, breaks)
     if not args.dry_run:
         with open(os.path.join(args.output, name), 'w', encoding='utf-8', newline='') as f:
             f.write(text)

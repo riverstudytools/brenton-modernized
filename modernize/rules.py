@@ -32,6 +32,8 @@ def archaic_verb(word: str):
 def question_do(m):
     """'what seek you' -> 'what do you seek'; with a past tense, 'where went you' -> 'where did you go'."""
     wh, verb, suffix, pronoun = m.group(1), m.group(2), m.group(3) or '', m.group(4)
+    if not suffix and re.search(r"[^s]s$", verb):
+        return None                                  # "what ails you" is already modern
     base = PAST.get((verb + suffix).lower())
     if base:
         return f"{wh} did {pronoun} {base}"
@@ -44,6 +46,13 @@ RULE_FUNCTIONS = {
     "archaic_verb": lambda m: archaic_verb(m.group(0)),
     "question_do": question_do,
 }
+
+NOTE = "\u2029"      # stands for a footnote while the rules run (\s matches it)
+FOOTNOTE = re.compile(r"\\(f|fe|x) .*?\\\1\*")
+BREAK = "\u2028"     # stands for a line break inside a verse while the rules run (\s matches it)
+CONTINUATION = re.compile(r"^(\\(?:q\d?|p|m|pi\d?|li\d?|nb|pmo|mi|pc)[ \t]+)(?!\\v\b|\\c\b)(?=\S)")
+NOT_JOINED = ("\\s", "\\ms", "\\mt", "\\d", "\\r", "\\h", "\\toc", "\\id", "\\c", "\\b", "\\rem")
+
 
 class USFMModernizer:
     def __init__(self, dict_dir: str = "dictionaries"):
@@ -291,7 +300,58 @@ class USFMModernizer:
         book, chapter, verse = filename[:3], '0', '0'
         prev_tag = None
 
+        # Lines that continue a verse (poetry and mid-verse paragraphs) are joined to the verse's
+        # first line with a placeholder, so rules see the whole sentence; the placeholders become
+        # the original line breaks again afterwards. If a rule swallows a placeholder, that verse
+        # is redone line by line.
+        units = []
         for line in io.StringIO(text).readlines():
+            if units and CONTINUATION.match(line) and units[-1][-1].endswith("\n") \
+                    and not units[-1][-1].lstrip().startswith(NOT_JOINED):
+                units[-1].append(line)
+            else:
+                units.append([line])
+
+        state = (current_verse, book, chapter, verse, prev_tag)
+        for unit in units:
+            if len(unit) > 1:
+                marks = [CONTINUATION.match(ln).group(1) for ln in unit[1:]]
+                joined = unit[0].rstrip("\n") + "".join(
+                    BREAK + ln[len(m):].rstrip("\n") for ln, m in zip(unit[1:], marks)) + "\n"
+                out, logs, st = self._modernize_line(joined, filename, state)
+                if out.count(BREAK) == len(marks):
+                    pieces = out.rstrip("\n").split(BREAK)
+                    new_lines.append("".join([pieces[0] + "\n"] + [m + pc + "\n" for m, pc in zip(marks, pieces[1:])]))
+                    all_logs.extend(logs)
+                    state = st
+                    continue
+            for line in unit:
+                out, logs, state = self._modernize_line(line, filename, state)
+                new_lines.append(out)
+                all_logs.extend(logs)
+
+        return "".join(new_lines), all_logs
+
+    def _modernize_line(self, line, filename, state):
+        """One line, with footnotes set aside so the rules see the words on either side of a
+        footnote together; each footnote is modernized on its own and put back."""
+        notes = [m.group(0) for m in FOOTNOTE.finditer(line)]
+        if notes:
+            out, logs, st = self._modernize_lines([FOOTNOTE.sub(NOTE, line)], filename, state)
+            if out[0].count(NOTE) == len(notes):
+                done = []
+                for n in notes:
+                    nout, nlogs, _ = self._modernize_lines([n], filename, st)
+                    done.append(nout[0]); logs.extend(nlogs)
+                it = iter(done)
+                return re.sub(NOTE, lambda _: next(it), out[0]), logs, st
+        out, logs, st = self._modernize_lines([line], filename, state)
+        return out[0], logs, st
+
+    def _modernize_lines(self, lines, filename, state):
+        current_verse, book, chapter, verse, prev_tag = state
+        new_lines, all_logs = [], []
+        for line in lines:
             v_match = re.match(r'^\\v\s+(\d+[\w\-]*)', line)
             if v_match:
                 current_verse = f"Verse {v_match.group(1)}"
@@ -320,4 +380,4 @@ class USFMModernizer:
 
             new_lines.append("".join(processed_line_parts))
 
-        return "".join(new_lines), all_logs
+        return new_lines, all_logs, (current_verse, book, chapter, verse, prev_tag)

@@ -249,7 +249,8 @@ def smooth(orig, out, ref, b, c, v):
         S = toks(out); B = [x[0] for x in S]; ed = []
         for op, i, j, x, y in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
             for q in range(x, y):
-                if (op != 'equal' and B[q] == 'worked' and 'wrought' in low[i:j]) or (op == 'equal' and B[q] == 'wrought' and not re.match(r'\s+stones', out[S[q][2]:])):
+                if ((op != 'equal' and B[q] == 'worked' and 'wrought' in low[i:j]) or (op == 'equal' and B[q] == 'wrought')) \
+                        and not re.match(r'\s+stones', out[S[q][2]:]):     # "worked stones" stays
                     w = wrought(out, re.compile(B[q]).match(out, S[q][1]), ref)
                     ed.append((S[q][1], S[q][2], w))
         for s, e, w in reversed(ed): out = out[:s]+w+out[e:]
@@ -357,6 +358,8 @@ def repair_book(original, text, b):
     O = collections.defaultdict(str)
     for c, v, t in split(original):
         if c: O[(c, v)] += re.sub(r'\\\+?w ([^|\\]*)(\|[^\\]*)?\\\+?w\*', r'\1', t)
+    for k in O:                                    # the text being repaired has its footnotes set aside
+        O[k] = re.sub(r'\\(f|fe|x) .*?\\\1\*', '', O[k], flags=re.S)
     new = []; log = []
     for c, v, t in split(text):
         if c and (c, v) in O and t.strip():

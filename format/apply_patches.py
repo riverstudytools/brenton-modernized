@@ -217,7 +217,7 @@ def continue_quotes(chapter):
     the next quote mark after the paragraph break closes the open speech, so a speech that
     really ended is left alone. Returns (text, [verse refs changed])."""
     lines = chapter.split("\n")
-    lead_re = re.compile(r"\s*(?:\\[\w+]+\*?\s+(?:\d\S*\s+)?)*")
+    lead_re = re.compile(r"\s*(?:\\[\w+]+\*?(?:\s+|$)(?:\d\S*\s+)?)*")
     stack, cands, changed = [], [], []            # cands: [target line or None, saved stack], ...
     for i, ln in enumerate(lines):
         if ln.startswith("\\c ") or re.match(r"\\(?:s\d?|ms\d?|r|d|b)(?=\s|$)", ln):
