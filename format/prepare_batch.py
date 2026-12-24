@@ -63,6 +63,9 @@ def main():
     ap.add_argument("--provider", required=True, choices=["openai", "anthropic", "gemini"])
     ap.add_argument("--model", required=True)
     ap.add_argument("--mt", type=Path, help="MT-based USFM file or folder (formatting source)")
+    ap.add_argument("--guide-lxx", type=Path,
+                    help="USFM folder of guides already in Septuagint numbering (no --links applied); "
+                         "used before --mt for the books it has")
     ap.add_argument("--links", type=Path, help="versification_links.tsv")
     ap.add_argument("--book-map", type=Path, help='JSON like {"2ES": "EZR"}: LXX book code -> MT book code')
     ap.add_argument("--context", type=int, default=2, help="verses of previous chapter shown as context")
@@ -76,6 +79,7 @@ def main():
     only = set(args.only.read_text().split()) if args.only else None
 
     mt_books = load_mt_books(args.mt) if args.mt else {}
+    lxx_books = load_mt_books(args.guide_lxx) if args.guide_lxx else {}
     links, unknown = load_links(args.links) if args.links else ({}, set())
     bookmap = {usfm_code(k): usfm_code(v) for k, v in json.loads(args.book_map.read_text()).items()} \
         if args.book_map else {}
@@ -100,10 +104,14 @@ def main():
 
         mtcode = bookmap.get(usfm_code(book), usfm_code(book))
         guides = {}
-        if mtcode in mt_books:
+        if usfm_code(book) in lxx_books or mtcode in mt_books:
             vsets = {c.number: {vint(v.num) for v in c.verses} for c in chs}
-            guides, audit = build_guides(mt_books[mtcode], links.get(mtcode, {}), vsets)
-            audit_lines.append(f"== {book} (MT source {mtcode}): guides for {len(guides)}/{len(chs)} chapters")
+            if usfm_code(book) in lxx_books:
+                src, recs, blinks = "guide", lxx_books[usfm_code(book)], {}
+            else:
+                src, recs, blinks = "MT source", mt_books[mtcode], links.get(mtcode, {})
+            guides, audit = build_guides(recs, blinks, vsets)
+            audit_lines.append(f"== {book} ({src} {mtcode}): guides for {len(guides)}/{len(chs)} chapters")
             if audit["mt_unmapped"]:
                 audit_lines.append(f"   MT verses with no LXX counterpart: {audit['mt_unmapped'][:15]}")
             if audit["mt_no_lxx_verse"]:

@@ -7,3 +7,5 @@ logs/audit_log.json
 # LLM batch request file and prompt text: large, and rebuilt by format/prepare_batch.py
 format/work/batch_*.jsonl
 format/work/guides/*.txt
+format/full/batch_*.jsonl
+format/full/guides/*.txt

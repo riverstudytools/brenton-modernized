@@ -85,7 +85,10 @@ def compute_footnote_move(v, op):
 def canon(s):
     s = CANON_MARK.sub("", s)
     s = re.sub("[\u201c\u201d\u2018\u2019]", "", s)
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+", " ", s).strip()
+    # Brenton often has no space after a dash or a footnote ("—and", "\f*and"); a line break
+    # inserted there adds one, which is not a change to the text.
+    return re.sub(r" ?(—) ?|(\\f\*) ", r"\1\2", s)
 
 
 def strip_inserted(new, heading_lines):
@@ -122,10 +125,66 @@ def find_anchor(text, anchor, n):
         return None, 0
     gap = r"\s+(?:" + _FN_BODY + r"\s*)*"          # words may be separated by a footnote
     pat = re.compile(r"(?<!\w)" + gap.join(re.escape(w) for w in words) + r"(?!\w)", re.S)
-    ms = list(pat.finditer(text))
+    prot = [(m.start(), m.end()) for m in PROTECTED.finditer(text)]
+    ms = [m for m in pat.finditer(text) if not any(s <= m.start() < e for s, e in prot)]
+    if not ms:
+        ms = [m for m in find_anchor_loose(text, words)
+              if not any(s <= m.start() < e for s, e in prot)]
     if not ms or n < 1 or n > len(ms):
         return None, len(ms)
     return ms[n - 1], len(ms)
+
+
+CHAR_KINDS = r"(?:add|nd|sc|wj|it|bd|em|bdit|qt|tl|k|w|pn|qs)"
+CHAR_MARK = re.compile(r"\\\+?" + CHAR_KINDS + r"(?:\*| )")
+SKIP_SPAN = re.compile(_FN_BODY + "|" + CHAR_MARK.pattern, re.S)
+
+
+class Span:
+    """A match-like (start, end) pair."""
+    def __init__(self, s, e):
+        self._s, self._e = s, e
+
+    def start(self):
+        return self._s
+
+    def end(self):
+        return self._e
+
+
+def find_anchor_loose(text, words):
+    """Fallback when the anchor's words are split by character markers or footnotes that the
+    model left out ("\\add the captives\\add*", "he \\f ...\\f*shall surely die"). Searches a
+    copy of the text with those removed, then maps the match back. An opener lands before any
+    character marker that opens on its first word; a closer lands after any that closes on its
+    last word."""
+    plain, pos, i = [], [], 0
+    for m in SKIP_SPAN.finditer(text):
+        for j in range(i, m.start()):
+            plain.append(text[j]); pos.append(j)
+        if m.group(0)[1:2] in ("f", "x") and m.start() > 0 and text[m.start() - 1].isalnum() \
+                and m.end() < len(text) and text[m.end()].isalnum():
+            plain.append(" "); pos.append(m.start())       # a footnote between words separates them
+        i = m.end()
+    for j in range(i, len(text)):
+        plain.append(text[j]); pos.append(j)
+    plain = "".join(plain)
+    pat = re.compile(r"(?<!\w)" + r"\s+".join(re.escape(w) for w in words) + r"(?!\w)")
+    out = []
+    for m in pat.finditer(plain):
+        s, e = pos[m.start()], pos[m.end() - 1] + 1
+        while True:                                     # opener before an opening marker
+            b = re.search(r"\\\+?" + CHAR_KINDS + " $", text[:s])
+            if not b:
+                break
+            s = b.start()
+        while True:                                     # closer after a closing marker
+            a = re.match(r"\\\+?" + CHAR_KINDS + r"\*", text[e:])
+            if not a:
+                break
+            e += a.end()
+        out.append(Span(s, e))
+    return out
 
 
 def build_text(text, items):
@@ -138,6 +197,65 @@ def build_text(text, items):
             buf = buf.rstrip()
         buf += s
     return buf + text[last:]
+
+
+def quotes_outside_markers(text):
+    """An opening quote goes before a character marker that starts on the same word
+    (“\\add If\\add*, not \\add “If\\add*); a closing quote goes after one that ends there."""
+    text = re.sub(r"(\\\+?" + CHAR_KINDS + r" )([“‘]+)", r"\2\1", text)
+    return re.sub(r"([”’]+)(\\\+?" + CHAR_KINDS + r"\*)", r"\2\1", text)
+
+
+PROSE_PARA = re.compile(r"\\(?:p|m|nb|pmo|pi\d?)(?=\s|$)")
+QUOTE_CHAR = re.compile("[\u201c\u201d\u2018\u2019]")
+PAIR = {"\u201c": "\u201d", "\u2018": "\u2019"}
+
+
+def continue_quotes(chapter):
+    """Reopen a speech that runs on into a new prose paragraph: the new paragraph starts with
+    the open quote marks again (\u201c, or \u201c\u2018 for a quote within a quote). Done only when
+    the next quote mark after the paragraph break closes the open speech, so a speech that
+    really ended is left alone. Returns (text, [verse refs changed])."""
+    lines = chapter.split("\n")
+    lead_re = re.compile(r"\s*(?:\\[\w+]+\*?\s+(?:\d\S*\s+)?)*")
+    stack, cands, changed = [], [], []            # cands: [target line or None, saved stack], ...
+    for i, ln in enumerate(lines):
+        if ln.startswith("\\c ") or re.match(r"\\(?:s\d?|ms\d?|r|d|b)(?=\s|$)", ln):
+            continue
+        body = PROTECTED.sub(lambda m: " " * len(m.group(0)), ln)
+        has_text = bool(re.sub(r"\\v \S+", "", body[lead_re.match(body).end():]).strip())
+        if PROSE_PARA.match(ln) and stack:
+            run = re.match("[\u201c\u2018]*", body[lead_re.match(body).end():]).group(0)
+            if not run:
+                cands.append([i if has_text else None, list(stack)])
+            else:
+                stack = stack[:len(run)] if list(run) == stack[:len(run)] else []
+        elif cands and cands[-1][0] is None and has_text:
+            cands[-1][0] = i
+        for m in QUOTE_CHAR.finditer(body):
+            q = m.group(0)
+            if q == "\u2019" and 0 < m.start() < len(body) - 1 and body[m.start() - 1].isalpha() \
+                    and body[m.start() + 1].isalpha():
+                continue                               # apostrophe
+            if cands and cands[0][0] is not None:
+                st = cands[0][1]
+                if q == PAIR[st[-1]] or (q in PAIR and q != st[-1]):  # the speech goes on (it closes,
+                    # or a quote opens inside it): reopen it in each paragraph
+                    for j, _ in (c for c in cands if c[0] is not None):
+                        at = lead_re.match(lines[j]).end()
+                        lines[j] = quotes_outside_markers(lines[j][:at] + "".join(st) + lines[j][at:])
+                        vm = re.search(r"\\v (\S+)", lines[j])
+                        changed.append(vm.group(1) if vm else "?")
+                else:                                  # it had ended
+                    stack = []
+                cands = []
+            if q in PAIR:
+                stack.append(q)
+            elif stack and PAIR[stack[-1]] == q:
+                stack.pop()
+            else:
+                stack = []
+    return "\n".join(lines), changed
 
 
 # insertion priority at the same position: closers, headings, paragraph breaks, openers
@@ -209,10 +327,12 @@ def enrich_chapter(ch, ops, guide=None, strict=False, keep_existing=False, fn_mo
                 rep["ambiguous"].append(label)
 
         if kind in QUOTE_OPS:
-            if m is None:
+            if m is None and kind in OPENERS:            # no anchor: the quote opens the verse
+                pos = 0                                   # (a speech continuing into a new paragraph)
+            elif m is None:
                 rep["skipped"].append(f"{label}: quote needs anchor")
                 continue
-            if kind in OPENERS:
+            elif kind in OPENERS:
                 pos = m.start()
             else:
                 pos = closer_pos(v.text, m.end())
@@ -294,7 +414,7 @@ def enrich_chapter(ch, ops, guide=None, strict=False, keep_existing=False, fn_mo
         if mk and raw_marks:
             raw_marks = raw_marks[:-1]                   # the MT-derived marker replaces it
         lines += raw_other + vheads.get(v.num, []) + (["\\b"] if v.num in blanks else []) + raw_marks
-        text = build_text(v.text, ins[v.num])
+        text = quotes_outside_markers(build_text(v.text, ins[v.num]))
         lines.append((f"\\{mk} " if mk else "") + f"\\v {v.num} {text}")
     rep["unplaced_headings"] = sorted(set(heads_def) - used)
     return "\n".join(lines) + "\n", rep
@@ -348,6 +468,7 @@ def main():
             ch = parse_chapter(raw)
             new, rep = enrich_chapter(ch, patches[cid], guide, args.strict_anchors, args.keep_existing_paras,
                                       args.footnotes)
+            new, rep["continued_quotes"] = continue_quotes(new)
             total = rep["applied"] + len(rep["skipped"])
             body_new = strip_inserted(new, rep["heading_lines"])
             if any(d["applied"] for d in rep["fn_moves"]):   # footnotes moved: compare text and notes separately
