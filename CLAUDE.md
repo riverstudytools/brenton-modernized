@@ -7,6 +7,8 @@ imports it as BLXXM and merges it into HFB as the Old Testament). See `README.md
 
 Rules for this repo:
 - Verify a change by rebuilding (`./build.sh`) and diffing `output/` against the committed output.
+- `output/swete_interlinear.tsv` is not made by `build.sh`; rerun the aligner after large text changes
+  (README, Interlinear).
 - Don't push `../river-bible`: it has the owner's own unpushed commits. Commit there only, and say so.
 - The old `../brenton-formatter/` and `../brenton-modernizer/` folders stay until the owner deletes them.
 - Formatting runs go through `format/run_claude_code.py` (Claude Code on the owner's plan, no API key).

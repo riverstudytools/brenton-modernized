@@ -78,13 +78,28 @@ format/                   formatting (see format/README.md)
 modernize/                modernize.py (rules.py, repair.py, grammar.py), dictionaries/, data/, tests,
                           corpus scanner, collision_words.md, align_brenton_swete.py (below)
 output/eng-BrentonM_usfm/ the finished text
+output/swete_interlinear.tsv  the Greek word behind each English word
 logs/                     change logs
 ```
 
-`modernize/align_brenton_swete.py` word-aligns the original Brenton with Swete's Greek (needs `pip install
-eflomal` and River Bible's `import/sources`, which holds `swete_parsed.tsv` and `eng-Brenton_usfm`).
-`thereof.json` was built from that alignment: it records whether each *thereof*/*therein*/*therewith*
-refers to a singular or plural antecedent.
+## Interlinear with Swete's Greek
+
+`output/swete_interlinear.tsv` gives the Greek word behind each word of the finished text, for River Bible's
+word popups. `modernize/align_brenton_swete.py` makes it, by statistical alignment (needs `pip install eflomal`
+and River Bible's `import/sources`; about 3 minutes):
+
+```bash
+python3 modernize/align_brenton_swete.py ../river-bible/import/sources /tmp/aligned.tsv \
+    --text output/eng-BrentonM_usfm --interlinear output/swete_interlinear.tsv
+```
+
+`build.sh` doesn't run it. After small edits to the text the old file still works (River matches the words that
+are left and gives a changed word its neighbour's place); run it again after large ones. It favours completeness
+over certainty: every Greek word of every matched verse is placed, and links marked `?` are weaker guesses. The
+script's header describes the format.
+
+`modernize/data/thereof.json` was built from an earlier run on the original Brenton: it records whether each
+*thereof*/*therein*/*therewith* refers to a singular or plural antecedent.
 
 ## License
 
