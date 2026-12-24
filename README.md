@@ -29,7 +29,9 @@ The three modernize steps:
    get wrong or can't decide alone. Examples: *wrought* as committed, performed or did depending on its
    object; *heed* as be careful, watch or pay attention; and single-verse fixes.
 3. **Grammar** (`grammar.py`, `data/`): sentence grammar only, no vocabulary: *did eat* → *ate*, *them that*
-   → *those who*, *wherein* → *in which*, *if it be* → *if it is*.
+   → *those who*, *wherein* → *in which*, *if it be* → *if it is*,
+   *if he command* → *if he commands* (by rule for pronouns; other subjects and follow-on verbs are listed in
+   `data/subjunctives.tsv`). Clauses with *lest*, *that* and *should* keep their form.
 
 Every change is logged in [`logs/`](logs): `flagged_for_review.json` (the riskiest rule changes),
 `repairs.tsv` (verse, before, after) and `grammar_changes.tsv` (verse, rule, before, after, context).

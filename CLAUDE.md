@@ -14,10 +14,6 @@ Rules for this repo:
 
 ## Loose ends
 
-- 12 of the 186 Apocrypha/Daniel chapters in `format/full/web_ids.txt` have no WEB-guided result yet
-  (they use the unguided `changes.jsonl` one). To finish: rebuild the requests with `prepare_batch.py
-  ... --guide-lxx source/web_usfm --only format/full/web_ids.txt`, run `format/run_claude_code.py
-  --results format/full/changes_web.jsonl`, then `./build.sh --format`.
 - About 75 places fail a strict quote-nesting check (see `format/README.md`, Status); most are speeches
   continued across chapters or into poetry. The owner said to place leftover punctuation by judgment.
 - The modernizer runs the rules on whole verses (line breaks and footnotes set aside, `rules.py`), and

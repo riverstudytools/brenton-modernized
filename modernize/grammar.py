@@ -49,6 +49,34 @@ def seg_after(t, i):
     m = re.search(STOP, t[i:]); return (t[i:i+m.start()], m.group()) if m else (t[i:], '')
 def clause_start(t, i):
     b = t[:i].rstrip(' “‘'); return not b or b[-1] in ',.;:?!—(' or bool(re.search(r'[\ue000-\uf8ff]$', b))
+# --- present subjunctive -> indicative: "if he command" -> "if he commands"
+# "lest he die", "that he keep", "may he live" and "if he were" stay: contemporary English (and the ESV) keeps those.
+# Only subjects that can't be misread are done by rule. Other nouns ("if a tree fall") and the verbs that follow in the
+# same condition ("if a man smites another and he die") are listed verse by verse in data/subjunctives.tsv.
+_G = r"[ \ue000-\uf8ff]+"          # a space, with any masked markers around it
+SUBJ_RX = re.compile(r"\b((?:if|though|although|unless|except|whether|until|till|before) (?:then |therefore )?(?:he|she|it|one|anyone|God|the Lord|(?:a|any|the) (?:man|woman|soul)) "
+                     r"(?:also |even |indeed |still |ever |again |only )?)([a-z]+)\b".replace(' ', _G), re.I)
+# past tenses (or nouns) that look like a present: "until he found", "till one evening"
+NOT_SUBJ = set('fell found saw lay left felt bore wound ground rent bound brake put cut set cast let shed hurt read burst spread rid beset cost shut thrust hit man'.split())
+IRREG = {'be':'is','have':'has','do':'does'}
+def subjunctive(m):
+    v = m[2]
+    if v not in IRREG and (v not in VERBS or v in NOT_SUBJ or VERBS[v][0] == v): return None
+    return m[1]+(IRREG.get(v) or VERBS[v][1])
+SUBJ_LIST = collections.defaultdict(list)
+for l in open(os.path.join(HERE, 'subjunctives.tsv'), encoding='utf-8'):
+    if l.strip() and l[0] != '#': r, x, y = l.rstrip('\n').split('\t'); SUBJ_LIST[r].append((x, y))
+GAP = r'(?:\s|\\f .*?\\f\*|\\x .*?\\x\*|\\\+?[a-z]+\d*\*?|[“”‘’])+'
+def listed(u, x, y):
+    """Change the words of `x` in `u` to those of `y`, leaving the markers between them alone. None if not found."""
+    X, Y = x.split(), y.split(); m = re.search(r'\b'+('('+GAP+')').join(map(re.escape, X))+r'\b', u, re.S)
+    if not m: return None
+    gaps = list(m.groups())+['']; out = ''
+    for op, i, j, a, b in difflib.SequenceMatcher(None, X, Y, autojunk=False).get_opcodes():
+        if op == 'equal': out += ''.join(X[k]+gaps[k] for k in range(i, j))
+        elif op == 'insert': out += ('' if out[-1:].isspace() else ' ')+' '.join(Y[a:b])+(' ' if i < len(X) else '')
+        else: out += ' '.join(Y[a:b])+gaps[j-1]
+    return u[:m.start()]+out+u[m.end():]
 MODAL = re.compile(r'\b(shall|will|should|would|may|might|can|could|must|to|lest|if|that|let|did|do|does)\b', re.I)
 
 def rules(t, orig, ref, why):
@@ -175,6 +203,7 @@ def rules(t, orig, ref, why):
     t = sub('if it be', r'\b([Ii]f|[Ww]hether|[Tt]hough|[Uu]nless|[Ee]xcept|[Uu]ntil|[Tt]ill|[Ww]hen|[Ww]hoever|[Ww]hatever) (it|he|she|there|they|you|we|I) be\b',
             lambda m: f"{m[1]} {m[2]} {'am' if m[2]=='I' else 'are' if m[2] in ('they','you','we') else 'is'}", t)
     t = sub('if it be', r'\b([Ii]f|[Ww]hether|[Uu]nless|[Uu]ntil|[Tt]ill) ((?:the|any|your|his|her|this|that|a|an|my|our) (\w+)) be\b', lambda m: f"{m[1]} {m[2]} {'are' if re.search('[^s]s$', m[3]) else 'is'}", t)
+    t = sub('if he command', SUBJ_RX, subjunctive, t)
     # --- neither -> nor
     def neither(m):
         a, _ = seg_after(t, m.end()); b = seg_before(t, m.start())
@@ -202,7 +231,7 @@ def rules(t, orig, ref, why):
     t = sub('numbers', r'\b(' + '|'.join(UNITS) + r') and (' + '|'.join(TENS) + r')\b', lambda m: f'{m[2]}-{m[1]}', t)
     t = sub('numbers', r'\b(' + '|'.join(UNITS) + r') and (' + '|'.join(ORD) + r')\b', lambda m: f'{ORD[m[2]]}-{UNITS[m[1]]}', t)
     # --- spelling
-    for rx, r in ((r'for evermore','forevermore'),(r'for ever(?!last)','forever'),(r'to[ -]day','today'),(r'to[ -]morrow','tomorrow'),(r'to[ -]night','tonight'),(r'any thing','anything'),(r'every thing(?!s)','everything'),
+    for rx, r in ((r'for evermore','forevermore'),(r'for ever(?!last)','forever'),(r'(?<!day )to[ -]day','today'),(r'to[ -]morrow','tomorrow'),(r'to[ -]night','tonight'),(r'any thing','anything'),(r'every thing(?!s)','everything'),
                   (r'any where','anywhere'),(r'every where','everywhere'),(r'some one','someone'),(r'whil(?:es|st)','while'),(r'amongst','among'),(r'such an one','such a one'),(r'first-born','firstborn'),(r'mean while','meanwhile')):
         t = sub('spelling', rf'\b{rx}\b', lambda m, r=r: cap(m.group(), r), t, re.I)
     t = sub('spelling', r'\bwhole-burnt-(offerings?)\b', lambda m: f'whole burnt {m[1]}', t, re.I)
@@ -337,6 +366,10 @@ def grammar_book(original, text, b):
             for k, x, y in pat.get(f'{c}:{v}', []):
                 if x in u: u = u.replace(x, y); why.append((k, x, y, ''))
                 elif y not in u: print('patch not found', b, c, v, x)
+            for x, y in SUBJ_LIST.get(f'{b}{c}:{v}', []):
+                n = listed(u, x, y)
+                if n: u = n; why.append(('if he command', x, y, 'data/subjunctives.tsv'))
+                else: print('subjunctive not found', b, c, v, x)
             u2 = re.sub(r'\b([Dd]o) you do not\b', r'\1 you not', u); u2 = re.sub(r'\b([Dd]o) you do (?=[a-z])', r'\1 you ', u2)
             if u2 != u: why.append(('extra word', 'do you do', 'do you', '')); u = u2
             if u != t: L += [(f'{b} {c}:{v}',)+w for w in why]

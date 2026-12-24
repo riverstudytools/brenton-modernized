@@ -44,7 +44,7 @@ def norm_mark(marker):
 
 
 def clean_inline(s):
-    s = WORD.sub(r"\1", s)
+    s = WORD.sub(r"\1", FOOT.sub("", s))      # headings can carry footnotes too
     s = CHAR.sub("", s)
     return re.sub(r"[ \t]{2,}", " ", s).strip()
 

@@ -37,6 +37,7 @@ verse	rule	before	after	context
 1CH 12:20	verb + not	helped them not	did not help them	e against Saul to war: and he helped them not, because the captains of
 1CH 12:34	those who	they who	those who	 And of Zebulun they who went out to battle, with
 1CH 12:37	those who	they who	those who	 And of Aser, they who went out to give aid in 
+1CH 13:2	if he command	If it  seem	If it  seems	hole congregation of Israel, “If it  seem good to you, and it sho
 1CH 13:13	verb + not	brought not	did not bring	 So David brought not the ark home to himself 
 1CH 15:2	said + name	Then said David	Then David said	 Then said David, “It is not  lawful for
 1CH 15:2	spelling	for ever	forever	 Lord, and to minister to him for ever.”  
@@ -50,11 +51,9 @@ verse	rule	before	after	context
 1CH 16:22	verb + not	Touch not	Do not touch	 saying, ‘Touch not my anointed ones, and de
 1CH 16:22	verb + not	deal not	do not deal	uch not my anointed ones, and deal not wrongfully with my proph
 1CH 16:23	command: drop "you"	Sing you	Sing	 Sing you to the Lord, all the ear
-1CH 16:23	spelling	to day	today	oclaim his salvation from day to day.  
 1CH 16:33	is come	is come	has come	joice before the Lord, for he is come to judge the earth.   
 1CH 16:34	spelling	for ever	forever	is good, for his mercy  is for ever.  
 1CH 16:35	command: drop "you"	say you	say	 And say you, ‘Save us, O God of our 
-1CH 16:37	spelling	to day	today	service of each day: from day to day. 
 1CH 16:40	spelling	whole-burnt-offerings	whole burnt offerings	 to offer up whole-burnt-offerings to the Lord on the altar
 1CH 16:40	spelling	whole-burnt-offerings	whole burnt offerings	s to the Lord on the altar of whole-burnt-offerings continually morning and 
 1CH 16:41	spelling	for ever	forever	ord, for his mercy  endures for ever.  
@@ -102,7 +101,8 @@ verse	rule	before	after	context
 1CH 26:10	spelling	first-born	firstborn	minion; though he was not the first-born, yet his father made him
 1CH 27:23	verb + not	took not	did not take	 But David took not their number from twenty
 1CH 28:4	spelling	for ever	forever	father to be king over Israel for ever; and he chose Judah as t
-1CH 28:7	spelling	for ever	forever	 I will establish his kingdom for ever, if he continue to keep 
+1CH 28:7	if he command	if he continue	if he continues	tablish his kingdom for ever, if he continue to keep my commandments,
+1CH 28:7	spelling	for ever	forever	 I will establish his kingdom for ever, if he continues to keep
 1CH 28:8	spelling	for ever	forever	our sons to inherit after you for ever. 
 1CH 28:9	spelling	for ever	forever	sake him, he will forsake you for ever. 
 1CH 28:17	spelling	drink-offering	drink offering	 flesh-hooks, and vessels for drink-offering, and golden bowls: and t
@@ -116,9 +116,11 @@ verse	rule	before	after	context
 1ES 1:30	said + name	Then said the king	Then the king said	 Then said the king to his servants, “Carry 
 1ES 1:46	numbers	one and twenty	twenty-one	ea and Jerusalem, when he was one and twenty years old; and he reigne
 1ES 1:47	verb + not	cared not	did not care	in the sight of the Lord, and cared not for the words that were 
+1ES 2:5	if he command	there be	there are	data/subjunctives.tsv
 1ES 2:9	those who	they who	those who	 and they who dwelt round about them, 
 1ES 2:16	those who	them who	those who	 places, wrote to him against them who dwelt in Judea and Jerus
 1ES 2:18	is come	are come	have come	 the king, that the Jews that are come up from you to us, being
+1ES 2:19	if he command	thereof be	thereof are	data/subjunctives.tsv
 1ES 2:21	if it be	if it be	if it is	the king, to the intent that, if it be your pleasure, it may be
 1ES 2:24	do + verb	we do declare	we declare	 Wherefore now we do declare to you, O lord the king,
 1ES 2:24	if it be	if this city be	if this city is	to you, O lord the king, that if this city be built again, and the wal
@@ -126,7 +128,16 @@ verse	rule	before	after	context
 1ES 3:9	is come	is risen	has risen	 and said that, when the king is risen,  some will give him t
 1ES 3:13	is come	was risen	had risen	 Now when the king was risen up, they took their writ
 1ES 3:23	verb + not	remember not	do not remember	 they are from the wine, they remember not what they have done. 
+1ES 4:4	if he command	If he bid	If he bids	 If he bid them make war the one ag
+1ES 4:4	if he command	if he send	if he sends	gainst the other, they do it: if he send them out against the ene
 1ES 4:5	verb + not	transgress not	do not transgress	 They slay and are slain, and transgress not the king's commandment: 
+1ES 4:7	if he command	if he command	if he commands	 And yet he is but one man: if he command to kill, they kill; if h
+1ES 4:7	if he command	if he command	if he commands	e command to kill, they kill; if he command to spare, they spare; 
+1ES 4:8	if he command	if he command	if he commands	 if he command to smite, they smite; if
+1ES 4:8	if he command	if he command	if he commands	command to smite, they smite; if he command to make desolate, they m
+1ES 4:8	if he command	if he command	if he commands	desolate, they make desolate; if he command to build, they build; 
+1ES 4:9	if he command	if he command	if he commands	 if he command to cut down, they cut do
+1ES 4:9	if he command	if he command	if he commands	d to cut down, they cut down; if he command to plant, they plant. 
 1ES 4:11	neither -> nor	, neither	, nor	epart, and do his own business, neither disobey they him in any 
 1ES 4:11	spelling	any thing	anything	ness, nor disobey they him in any thing. 
 1ES 4:38	spelling	for evermore	forevermore	strong; it lives and conquers for evermore. 
@@ -144,8 +155,11 @@ verse	rule	before	after	context
 1ES 5:67	did + verb	did build	built	hey who were of the captivity did build the temple to the Lord G
 1ES 5:67	those who	they who	those who	 And they perceived that they who were of the captivity bu
 1ES 6:12	those who	them who	those who	ou by writing, we demanded of them who were the chief doers, an
+1ES 6:21	if he command	if it seem	if it seems	 Now therefore, if it seem good to the king, let se
 1ES 6:22	if it be	if it be	if it is	 and if it be found that the building 
+1ES 6:22	if he command	king be	king is	data/subjunctives.tsv
 1ES 6:23	wherein	wherein	in which	Media, there was found a roll wherein these things were record
+1ES 6:28	if he command	Lord be	Lord is	data/subjunctives.tsv
 1ES 6:32	spelling	any thing	anything	sgress, yes, or make light of any thing  herein written, out o
 1ES 7:5	numbers	three and twentieth	twenty-third	oly house was finished in the three and twentieth day of the month Adar, i
 1ES 7:13	did + verb	did eat	ate	hat came out of the captivity did eat, even all they who had s
@@ -184,6 +198,7 @@ verse	rule	before	after	context
 1KI 1:20	those who	them who	those who	rael  are upon you, to tell them who shall sit upon the thron
 1KI 1:31	spelling	for ever	forever	 “Let my lord king David live for ever.”   
 1KI 1:34	command: drop "do you"	do you sound	sound	m to be king over Israel, and do you sound the trumpet, and you sha
+1KI 1:52	if he command	evil be	evil is	data/subjunctives.tsv
 1KI 2:2	command: drop "you"	be you	be	 but be you strong, and show yoursel
 1KI 2:20	verb + not	turn not	do not turn	sk of you one little request; turn not away my face from you.” 
 1KI 2:23	if it be	if it be	if it is	do so to me, and more also,  if it be not that Adonijah has s
@@ -208,6 +223,7 @@ verse	rule	before	after	context
 1KI 7:31	numbers	eight and forty	forty-eight	f the Lord: and  there were eight and forty pillars of the house of 
 1KI 8:20	is come	am risen	have risen	the word that he spoke, and I am risen up in the place of my fa
 1KI 8:37	if it be	if there be	if there is	hould be blasting, locust, or if there be mildew, and if their ene
+1KI 8:37	if he command	enemy oppress	enemy oppresses	data/subjunctives.tsv
 1KI 8:44	if it be	If it be	If it is	 “ If it be that your people shall 
 1KI 8:46	those who	they who	those who	 up before their enemies, and they who take  them captive sha
 1KI 8:46	if it be	If it be	If it is	 “ If it be that they shall sin aga
@@ -283,6 +299,7 @@ verse	rule	before	after	context
 1KI 19:11	spelling	to-morrow	tomorrow	 he said, “You shall go forth to-morrow, and shall stand before 
 1KI 19:17	who for people	him that escapes	him who escapes	d it shall come to pass, that him that escapes from the sword of Azael,
 1KI 19:17	who for people	him that escapes	him who escapes	 of Azael, Ju shall slay; and him that escapes from the sword of Ju, El
+1KI 20:2	if he command	if it please	if it pleases	r vineyard better than it; or if it please you, I will give you mon
 1KI 20:21	who for people	him that is	him who is	roy every male of Achaab, and him that is shut up and him that is 
 1KI 20:21	who for people	him that is	him who is	, and him that is shut up and him that is left in Israel.  
 1KI 20:22	wherein	wherewith	with which	, because of the provocations wherewith you have provoked  me,
@@ -349,7 +366,9 @@ verse	rule	before	after	context
 1MA 5:27	spelling	to morrow	tomorrow	y of Gilead, and that against to morrow they had appointed to br
 1MA 5:35	thereof	the spoils thereof	its spoils	e males therein, and received the spoils thereof, and burnt it with fire.
 1MA 5:35	thereof	therein	in it	ok it, and slew all the males therein, and received its spoils
+1MA 5:40	if he command	if he pass	if he passes	his host come near the brook, if he pass over first to us, we sha
 1MA 5:41	if it be	if he be	if he is	 but if he be afraid, and camp beyond 
+1MA 5:41	if he command	and camp	and camps	data/subjunctives.tsv
 1MA 5:51	those who	them who	those who	 passed through the city over them who were slain. 
 1MA 5:62	verb + not	came not	did not come	 Moreover these men came not of the seed of those, by
 1MA 5:65	thereof	the towns thereof	its towns	, where he struck Hebron, and the towns thereof, and pulled down the for
@@ -374,6 +393,7 @@ verse	rule	before	after	context
 1MA 7:14	is come	is come	has come	a priest of the seed of Aaron is come with this army, and he w
 1MA 7:14	who for people	One that is	One who is	 for they said, “One that is a priest of the seed of 
 1MA 7:24	those who	them who	those who	 about, and took vengeance of them who had revolted from him, s
+1MA 7:35	if he command	host be	host are	data/subjunctives.tsv
 1MA 7:37	did + verb	did choose	chose	 “You, O Lord, did choose this house to be called 
 1MA 7:38	verb + not	suffer them not	do not suffer them	member their blasphemies, and suffer them not to continue any longer.”
 1MA 7:41	those who	they who	those who	 “O Lord, when they who were sent from the king 
@@ -385,9 +405,11 @@ verse	rule	before	after	context
 1MA 8:15	wherein	wherein	in which	or themselves a senate house, wherein three hundred and twenty
 1MA 8:18	did + verb	did oppress	oppressed	t the kingdom of the Grecians did oppress Israel with servitude. 
 1MA 8:23	spelling	for ever	forever	 the Jews, by sea and by land for ever: the sword also and enem
+1MA 8:24	if he command	there come	there comes	data/subjunctives.tsv
 1MA 8:26	those who	them who	those who	 shall they give any thing to them who make war upon them, or a
 1MA 8:26	spelling	any thing	anything	 nor shall they give any thing to those who make war up
 1MA 8:26	spelling	any thing	anything	heir covenants without taking any thing therefore. 
+1MA 8:27	if he command	war come	war comes	data/subjunctives.tsv
 1MA 8:28	those who	them who	those who	or shall victuals be given to them who take part against them, 
 1MA 8:30	spelling	any thing	anything	think meet to add or diminish any thing, they may do it at their
 1MA 9:8	those who	them who	those who	 Nevertheless to them who remained he said, “Let u
@@ -406,6 +428,7 @@ verse	rule	before	after	context
 1MA 9:62	thereof	the decays thereof	its decays	wilderness, and they repaired the decays thereof, and made it strong. 
 1MA 9:63	those who	them who	those who	ll his host, and sent word to them who were of Judea. 
 1MA 10:1	wherein	whereof	of which	le had received him, by means whereof he reigned there. 
+1MA 10:4	if he command	before he join	before he joins	us first make peace with him, before he join with Alexander against u
 1MA 10:7	those who	them who	those who	nce of all the people, and of them who were in the tower: 
 1MA 10:27	command: drop "you"	continue you	continue	 Wherefore now continue you still to be faithful to 
 1MA 10:30	spelling	for evermore	forevermore	 Galilee, from this day forth for evermore. 
@@ -427,6 +450,7 @@ verse	rule	before	after	context
 1MA 11:20	those who	them who	those who	me Jonathan gathered together them who were in Judea, to take t
 1MA 11:31	did + verb	did write	wrote	a copy of the letter which we did write to our cousin Lasthenes 
 1MA 11:36	spelling	for ever	forever	 revoked from this time forth for ever. 
+1MA 11:42	if he command	opportunity serve	opportunity serves	data/subjunctives.tsv
 1MA 11:43	is come	are gone	have gone	to help me; for all my forces are gone from me.” 
 1MA 11:45	those who	they who	those who	 However they who were of the city gathere
 1MA 11:61	thereof	the suburbs thereof	its suburbs	 laid siege to it, and burned the suburbs thereof with fire, and spoiled t
@@ -469,6 +493,7 @@ verse	rule	before	after	context
 1MA 15:8	spelling	for evermore	forevermore	iven you from this time forth for evermore. 
 1MA 15:8	spelling	any thing	anything	 And if any thing is, or shall be, owing t
 1MA 15:15	wherein	wherein	in which	s to the kings and countries; wherein were written these thing
+1MA 15:21	if he command	there be	there are	data/subjunctives.tsv
 1MA 15:29	thereof	The borders thereof	Their borders	 The borders thereof you have wasted, and don
 1MA 15:30	wherein	whereof	of which	d the tributes of the places, whereof you have gotten dominion
 1MA 15:33	said + name	Then answered Simon	Then Simon answered	 Then answered Simon, and said to him, “We ha
@@ -487,6 +512,7 @@ verse	rule	before	after	context
 1SA 2:10	let not	Let not	Do not let	versary; the Lord  is holy. Let not the wise man boast in hi
 1SA 2:10	let not	let not	do not let	an boast in his strength, and let not the rich man boast in hi
 1SA 2:10	who for people	him that boasts	him who boasts	 boast in his wealth; but let him that boasts boast in this, to unders
+1SA 2:25	if he command	if a man sin	if a man sins	pray for him to the Lord; but if a man sin against the Lord, who sh
 1SA 2:29	spelling	incense-offering	incense offering	d why have you looked upon my incense-offering and my meat-offering wit
 1SA 2:29	spelling	meat-offering	meat offering	on my incense-offering and my meat-offering with a shameless eye, an
 1SA 2:30	those who	them who	those who	om me; for I will only honour them who honour me, and he who se
@@ -555,6 +581,7 @@ verse	rule	before	after	context
 1SA 14:3	is come	was gone	had gone	le did not know that Jonathan was gone.  
 1SA 14:4	wherein	whereby	by which	d in the midst of the passage whereby Jonathan sought to pass 
 1SA 14:13	did + verb	did smite	struck	k them, and his armour-bearer did smite  them after him. 
+1SA 14:36	if he command	day break	day breaks	data/subjunctives.tsv
 1SA 14:37	verb + not	answered him not	did not answer him	 the hands of Israel?” And he answered him not in that day.  
 1SA 14:43	did + verb	did indeed taste	indeed tasted	nathan told him, and said, “I did indeed taste a little honey, with the
 1SA 14:45	verb + not	died not	did not die	 Jonathan in that day, and he died not. 
@@ -579,6 +606,7 @@ verse	rule	before	after	context
 1SA 20:2	spelling	any thing	anything	behold, my father will not do any thing great or small without d
 1SA 20:3	let not	Let not	Do not let	 in your sight, and he said, ‘Let not Jonathan know this, lest
 1SA 20:5	spelling	to-morrow	tomorrow	id said to Jonathan, “Behold, to-morrow  is the new moon, and 
+1SA 20:6	if he command	father do	father does	data/subjunctives.tsv
 1SA 20:15	spelling	for ever	forever	draw your mercy from my house for ever: and if you do not, when
 1SA 20:18	spelling	To-morrow	Tomorrow	 And Jonathan said, “To-morrow  is the new moon, and 
 1SA 20:23	spelling	for ever	forever	s witness between me and you for ever.”  
@@ -610,6 +638,12 @@ verse	rule	before	after	context
 1SA 25:25	let not	Let not	Do not let	 Let not my lord, I pray you, tak
 1SA 25:25	verb + not	saw not	did not see	with him: but I your handmaid saw not the servants of my lord 
 1SA 26:4	is come	was come	had come	es, and ascertained that Saul was come prepared out of Keilah. 
+1SA 26:10	if he command	if the Lord smite	if the Lord smites	 said, “ As the Lord lives, if the Lord smite him not, or his day come
+1SA 26:10	verb + not	smites him not	does not smite him	 the Lord lives, if the Lord smites him not, or his day come and he 
+1SA 26:10	if he command	day come	day comes	data/subjunctives.tsv
+1SA 26:10	if he command	he die	he dies	data/subjunctives.tsv
+1SA 26:10	if he command	he go	he goes	data/subjunctives.tsv
+1SA 26:10	if he command	and be added	and is added	data/subjunctives.tsv
 1SA 26:12	who for people	one that saw	one who saw	y went home: and there was no one that saw, and no one that knew, a
 1SA 26:20	let not	let not	do not let	 And now let not my blood fall to the gro
 1SA 27:12	spelling	for ever	forever	l, and he shall be my servant for ever.” 
@@ -637,6 +671,10 @@ verse	rule	before	after	context
 2CH 6:14	who for people	servants that walk	servants who walk	 covenant and mercy with your servants that walk before you with  their
 2CH 6:16	did + verb	did walk	walked	way to walk in my law, as you did walk before me.’ 
 2CH 6:20	wherein	whereon	on which	by night, towards this place, whereon you said your name shoul
+2CH 6:22	if he command	If a man sin	If a man sins	 “If a man sin against his neighbour, a
+2CH 6:22	if he command	he bring	he brings	data/subjunctives.tsv
+2CH 6:22	if he command	he come	he comes	data/subjunctives.tsv
+2CH 6:22	if he command	and swear	and swears	data/subjunctives.tsv
 2CH 6:36	those who	they who	those who	 up before their enemies, and they who take them captive shall 
 2CH 6:38	did + verb	did choose	chose	thers, and the city which you did choose, and the house which I b
 2CH 6:38	those who	them who	those who	all their soul in the land of them who carried them captives, w
@@ -700,7 +738,6 @@ verse	rule	before	after	context
 2CH 20:32	verb + not	turned not	did not turn	e ways of his father Asa, and turned not aside from doing that wh
 2CH 21:3	spelling	first-born	firstborn	m to Joram, for he  was the first-born.  
 2CH 21:7	spelling	for ever	forever	e a light to him and his sons for ever.   
-2CH 21:19	spelling	to day	today	 And it continued from day to day: and when the time of th
 2CH 22:6	wherein	wherewith	with which	el to be healed of the wounds wherewith the Syrians struck him i
 2CH 23:6	let not	let not	do not let	 And let not  anyone enter into the
 2CH 23:14	verb + not	Let her not	Do not let her	sword.” For the priest said, “Let her not be slain in the house of
@@ -796,6 +833,7 @@ verse	rule	before	after	context
 2KI 4:2	wherein	wherewith	with which	hing in the house, except oil wherewith I anoint myself.”  
 2KI 4:3	verb + not	borrow not	do not borrow	bours,  even empty vessels; borrow not a few. 
 2KI 4:24	verb + not	spare not	do not spare	 servant, “Be quick, proceed: spare not on my account to ride, u
+2KI 4:29	if he command	if a man salute	if a man salutes	you shall not salute him, and if a man salute you you shall not answer
 2KI 5:17	spelling	whole-burnt-offering	whole burnt offering	h your servant will not offer whole-burnt-offering or sacrifice to other go
 2KI 5:22	is come	are there come	have there come	sent me, saying, ‘Behold, now are there come to me two young men of t
 2KI 5:26	verb + not	Went not my heart with you	Did not my heart go with you	
@@ -803,6 +841,7 @@ verse	rule	before	after	context
 2KI 6:1	wherein	wherein	in which	isaie, “Behold now, the place wherein we dwell before you is t
 2KI 6:9	verb + not	pass not	do not pass	, saying, “Take care that you pass not by that place, for the S
 2KI 6:16	those who	they who	those who	 are with us  are more than they who are with them.”  
+2KI 6:27	if he command	Unless the Lord help	Unless the Lord helps	 And he said to her, “Unless the Lord help you, from where shall I 
 2KI 6:28	spelling	to-morrow	tomorrow	today, and we will eat my son to-morrow.’ 
 2KI 7:1	command: drop "you"	Hear you	Hear	 And Elisaie said, “Hear you the word of the Lord; Th
 2KI 7:1	spelling	to-morrow	tomorrow	s the Lord, ‘As at this time, to-morrow a measure of fine flour 
@@ -933,6 +972,8 @@ verse	rule	before	after	context
 2MA 1:33	who for people	priests that were	priests who were	 that in the place, where the priests that were led away had hid the fir
 2MA 2:1	those who	them who	those who	 Jeremy the prophet commanded them who were carried away to tak
 2MA 2:5	wherein	wherein	in which	here, he found a hollow cave, wherein he laid the tabernacle, 
+2MA 2:7	if he command	God gather	God gathers	data/subjunctives.tsv
+2MA 2:7	if he command	and receive	and receives	data/subjunctives.tsv
 2MA 2:25	those who	they who	those who	 we have been careful, that they who will read may have delig
 2MA 2:25	those who	they who	those who	ad may have delight, and that they who are desirous to commit t
 2MA 3:2	did + verb	did honour	honoured	hat even the kings themselves did honour the place, and magnify t
@@ -944,6 +985,7 @@ verse	rule	before	after	context
 2MA 3:17	those who	them who	those who	body, that it was manifest to them who looked upon him, what so
 2MA 3:27	those who	they who	those who	nded with great darkness: but they who were with him took him u
 2MA 3:35	who for people	him that had	him who had	 Lord, and made great vows to him that had saved his life, and salu
+2MA 3:38	if he command	if he escape	if he escapes	ll receive him well scourged, if he escape with his life: for in th
 2MA 3:39	those who	them who	those who	it; and he beats and destroys them who come to hurt it.”  
 2MA 4:4	did + verb	did rage	raged	nor of Celosyria and Phenice, did rage, and increase Simon's ma
 2MA 4:4	did + verb, and verb	increase	increased	, and increase Simon's malice, 
@@ -964,6 +1006,7 @@ verse	rule	before	after	context
 2MA 6:2	did + verb	did desire	desired	efender of strangers, as they did desire that dwelt in the place.
 2MA 6:14	if it be	till they be	till they are	patiently forbears to punish, till they be come to the fulness of t
 2MA 6:14	is come	are come	have come	forbears to punish, till they are come to the fulness of their 
+2MA 6:16	if he command	though he punish	though he punishes	hdraws his mercy from us: and though he punish with adversity, yet does
 2MA 6:21	did + verb	did eat	ate	him to use, and make as if he did eat of the flesh taken from 
 2MA 6:21	those who	they who	those who	 But they who had the charge of that w
 2MA 6:23	is come	was come	had come	of his gray head, to which he was come, and his most honest edu
@@ -983,6 +1026,7 @@ verse	rule	before	after	context
 2MA 7:29	verb + not	Fear not	Do not fear	 Fear not this tormentor, but, bei
 2MA 7:30	command: drop "you"	wait you	do you wait	ds, the young man said, “Whom wait you for? I will not obey the
 2MA 7:30	spelling	Whiles	While	 Whiles she was yet speaking the
+2MA 7:33	if he command	Lord be	Lord is	data/subjunctives.tsv
 2MA 7:34	be not	be not	do not be	and of all other most wicked, be not lifted up without a caus
 2MA 8:1	those who	they who	those who	 Then Judas Maccabeus, and they who were with him, went secr
 2MA 8:7	spelling	every where	everywhere	t of his manliness was spread every where.  
@@ -1085,6 +1129,8 @@ verse	rule	before	after	context
 2SA 7:29	spelling	for ever	forever	servant, that it may continue for ever before you; for you, O L
 2SA 7:29	spelling	for ever	forever	ur blessing so as to continue for ever.” 
 2SA 9:11	did + verb	did eat	ate	servant do.” And Memphibosthe did eat at the table of David, a
+2SA 10:11	if he command	Syria be	Syria is	data/subjunctives.tsv
+2SA 10:11	if he command	Ammon be	Ammon are	data/subjunctives.tsv
 2SA 10:12	command: drop "you"	Be you	Be	 Be you courageous, and let us b
 2SA 10:14	is come	were fled	had fled	of Ammon saw that the Syrians were fled, and they fled from befo
 2SA 11:9	verb + not	went not	did not go	the servants of his lord, and went not down to his house.  
@@ -1104,6 +1150,7 @@ verse	rule	before	after	context
 2SA 13:32	let not	Let not	Do not let	of David, answered and said, “Let not my lord the king say tha
 2SA 13:33	let not	let not	do not let	 And now let not my lord the king take th
 2SA 14:2	who for people	one that is	one who is	ll be as a woman mourning for one that is dead thus for many days.
+2SA 14:17	if he command	king be	king is	data/subjunctives.tsv
 2SA 14:18	verb + not	Hide not	Do not hide	ered, and said to the woman, “Hide not from me, I pray you, the
 2SA 14:24	verb + not	saw not	did not see	om returned to his house, and saw not the king's face.  
 2SA 14:28	verb + not	saw not	did not see	usalem two full years, and he saw not the king's face. 
@@ -1192,9 +1239,12 @@ verse	rule	before	after	context
 3MA 6:11	let not	Let not	Do not let	 Let not the vain-minded congratu
 3MA 6:15	command: drop "do you"	do you fulfil	fulfil	the land of their enemies, so do you fulfil this saying, O Lord.”  
 3MA 6:39	did + verb	did deliver	delivered	rth his mercy gloriously, and did deliver them all together unharm
+4MA 1:5	if he command	if it rule	if it rules	ome may say, “that reasoning, if it rule the affections, is not a
+4MA 1:13	if he command	reasoning be	reasoning is	data/subjunctives.tsv
 4MA 2:7	if it be	unless it be	unless it is	on, and a drunkard reclaimed, unless it be clear that reasoning is 
 4MA 2:8	if it be	if he be	if he is	s his course by the law, even if he be a lover of money, immedi
 4MA 2:13	verb + not	think it not	do not think it	 And think it not a strange assertion that
+4MA 2:24	if he command	reasoning be	reasoning is	data/subjunctives.tsv
 4MA 4:3	is come	am come	have come	will to the king's affairs, I am come to inform you that infin
 4MA 5:13	if it be	if there be	if there is	 For, bear in mind, that if there be any power which watches 
 4MA 5:19	verb + not	Think not	Do not think	 Think not eating the unclean, then
@@ -1226,6 +1276,7 @@ AMO 1:9	verb + not	remembered not	did not remember	s of Solomon into Idumea, and
 AMO 2:7	wherein	wherewith	with which	 wherewith to tread on the dust of 
 AMO 2:12	verb + not	Prophesy not	Do not prophesy	manded the prophets, saying, ‘Prophesy not.’  
 AMO 3:1	command: drop "you"	Hear you	Hear	 Hear you this word, O house of Is
+AMO 3:4	if he command	if he have	if he has	voice at all out of his lair, if he have taken nothing?  
 AMO 3:10	verb + not	knew not	did not know	 “And she knew not what things would come a
 AMO 3:14	wherein	wherein	in which	 For in the day wherein I shall take vengeance o
 AMO 4:1	command: drop "you"	Hear you	Hear	 Hear you this word, you heifers o
@@ -1307,15 +1358,15 @@ DAN 1:20	wherein	wherein	in which	atter of wisdom and knowledge wherein the king
 DAN 2:4	command: drop "do you"	do you tell	tell	ing, “O king, live for ever: do you tell the dream to your servan
 DAN 2:4	spelling	for ever	forever	age,  saying, “O king, live for ever: tell the dream to your 
 DAN 2:6	thereof	the interpretation thereof	its interpretation	ke known to me the dream, and the interpretation thereof, you shall receive of me
-DAN 2:6	thereof	the interpretation thereof	its interpretation	: only tell me the dream, and the interpretation thereof.” 
-DAN 2:9	thereof	the interpretation thereof	its interpretation	t you will also declare to me the interpretation thereof.” 
+DAN 2:6	thereof	the interpretation thereof	its interpretation	: only tell me the dream, and the interpretation thereof.”  
+DAN 2:9	thereof	the interpretation thereof	its interpretation	t you will also declare to me the interpretation thereof.”  
 DAN 2:14	is come	was gone	had gone	ptain of the royal guard, who was gone forth to kill the wise m
-DAN 2:21	those who	them who	those who	 to the wise, and prudence to them who have understanding: 
+DAN 2:21	those who	them who	those who	 to the wise, and prudence to them who have understanding:  
 DAN 2:24	verb + not	Destroy not	Do not destroy	of Babylon, and said to him; “Destroy not the wise men of Babylon,
-DAN 2:26	thereof	the interpretation thereof	its interpretation	me the dream which I saw, and the interpretation thereof?” 
+DAN 2:26	thereof	the interpretation thereof	its interpretation	me the dream which I saw, and the interpretation thereof?”  
 DAN 2:36	thereof	the interpretation thereof	its interpretation	s the dream; and we will tell the interpretation thereof before the king. 
 DAN 2:44	spelling	for ever	forever	 kingdoms, and it shall stand for ever. 
-DAN 2:45	thereof	the interpretation thereof	its interpretation	r: and the dream is true, and the interpretation thereof sure.” 
+DAN 2:45	thereof	the interpretation thereof	its interpretation	r: and the dream is true, and the interpretation thereof sure.”  
 DAN 3:9	spelling	for ever	forever	 “O king, live for ever. 
 DAN 3:12	verb + not	serve not	do not serve	yed your decree, O king: they serve not your gods, and worship n
 DAN 3:12	verb + not	worship not	do not worship	they serve not your gods, and worship not the golden image which y
@@ -1340,8 +1391,8 @@ DAN 3:52	spelling	for ever	forever	praised and exalted above all for ever.
 DAN 3:53	spelling	for ever	forever	aised and glorified above all for ever. 
 DAN 3:54	spelling	for ever	forever	praised and exalted above all for ever. 
 DAN 3:55	spelling	for ever	forever	aised and glorified above all for ever. 
-DAN 3:56	spelling	for ever	forever	l to be praised and glorified for ever. 
-DAN 3:57	command: drop "you"	bless you	bless	 O all you works of the Lord, bless you the Lord: praise and exa
+DAN 3:56	spelling	for ever	forever	l to be praised and glorified for ever.  
+DAN 3:57	command: drop "you"	bless you	bless	“O all you works of the Lord, bless you the Lord: praise and exa
 DAN 3:57	spelling	for ever	forever	raise and exalt him above all for ever. 
 DAN 3:58	command: drop "you"	bless you	bless	 O you heavens, bless you the Lord: praise and exa
 DAN 3:58	spelling	for ever	forever	raise and exalt him above all for ever. 
@@ -1401,7 +1452,7 @@ DAN 3:87	spelling	for ever	forever	raise and exalt him above all for ever.
 DAN 3:88	command: drop "you"	bless you	bless	Ananias, Azarias, and Misael, bless you the Lord; praise and exa
 DAN 3:88	spelling	for ever	forever	raise and exalt him above all for ever: for he has delivered us
 DAN 3:89	spelling	for ever	forever	ous: for his mercy  endures for ever. 
-DAN 3:90	spelling	for ever	forever	nks: for his mercy  endures for ever.” 
+DAN 3:90	spelling	for ever	forever	nks: for his mercy  endures for ever.”   
 DAN 4:7	thereof	the interpretation thereof	its interpretation	they did not make known to me the interpretation thereof; 
 DAN 4:19	those who	them who	those who	My lord, let the dream be to them who hate you, and the interp
 DAN 4:22	is come	are grown	have grown	 is yourself, O king; for you are grown great and powerful, and 
@@ -1416,9 +1467,9 @@ DAN 5:23	verb + not	know not	do not know	 not, and which hear not, and know not:
 DAN 6:7	spelling	for ever	forever	id to him, “King Darius, live for ever. 
 DAN 6:22	spelling	for ever	forever	id to the king, “O king, live for ever. 
 DAN 6:25	verb + not	reached not	did not reach	en, and their wives: and they reached not the bottom of the den be
-DAN 6:27	spelling	for ever	forever	estroyed, and his dominion is for ever. 
+DAN 6:27	spelling	for ever	forever	estroyed, and his dominion is for ever.  
 DAN 7:16	those who	them who	those who	 And I drew near to one of them who stood by, and I sought t
-DAN 7:18	spelling	for ever	forever	e the kingdom, and possess it for ever and ever.” 
+DAN 7:18	spelling	for ever	forever	e the kingdom, and possess it for ever and ever.”  
 DAN 8:5	verb + not	touched not	did not touch	 face of the whole earth, and touched not the earth: and the goat 
 DAN 8:12	spelling	sin-offering	sin offering	 And a sin-offering was given for the sacrif
 DAN 8:26	command: drop "do you"	do you seal	seal	at was mentioned is true: and do you seal the vision; for  it is
@@ -1449,7 +1500,7 @@ DAN 12:3	spelling	for ever	forever	e many righteous as the stars for ever and ev
 DAN 12:7	who for people	him that lives	him who lives	 hand to heaven, and swore by him that lives for ever, that  it shou
 DAN 12:7	spelling	for ever	forever	n, and swore by him who lives for ever, that  it should be fo
 DAN 12:8	verb + not	understood not	did not understand	 And I heard, but I understood not: and I said, “O Lord, wh
-DAN 12:13	command: drop "you"	go you	go	 But go you, and rest; for  there a
+DAN 12:13	command: drop "you"	go you	go	 “But go you, and rest; for  there a
 DEU 1:7	command: drop "you"	Turn you	Turn	 Turn you and depart and enter int
 DEU 1:7	who for people	all that dwell	all who dwell	of the Amorites, and  go to all that dwell near about Araba, to the
 DEU 1:21	neither -> nor	, neither	, nor	 fathers said to you; fear not, neither be afraid.”  
@@ -1463,10 +1514,12 @@ DEU 2:13	command: drop "you"	arise you	arise	 “Now then, arise you,”  said I
 DEU 2:31	command: drop "do you"	do you begin	begin	he Amorite, and his land, and do you begin to inherit his land.”  
 DEU 3:2	verb + not	Fear him not	Do not fear him	 And the Lord said to me, “Fear him not, for I have delivered hi
 DEU 3:4	verb + not	took not	did not take	there was not a city which we took not from them; sixty cities,
+DEU 3:20	if he command	God give	God gives	data/subjunctives.tsv
 DEU 4:9	verb + not	forget not	do not forget	d keep your heart diligently: forget not any of the things, which
 DEU 4:9	verb + not	let them not	do not let them	hich your eyes have seen, and let them not depart from your heart a
 DEU 4:25	spelling	any thing	anything	d, and made a carved image of any thing, and shall have done wic
 DEU 4:32	spelling	any thing	anything	heaven, if there has happened any thing like to this great event
+DEU 4:33	if he command	nation have	nation has	data/subjunctives.tsv
 DEU 4:40	command: drop "you"	keep you	keep	 And keep you his commandments, and hi
 DEU 4:40	spelling	for ever	forever	h the Lord your God gives you for ever.   
 DEU 5:5	verb + not	went not	did not go	raid before the fire, and you went not up to the mountain,) say
@@ -1516,7 +1569,10 @@ DEU 12:17	spelling	thank-offerings	thank offerings	ou shall have vowed, and your
 DEU 12:21	if it be	if the place be	if the place is	 And if the place be far from you, which the 
 DEU 12:27	spelling	whole-burnt-offerings	whole burnt offerings	 And you shall sacrifice your whole-burnt-offerings, you shall offer the fle
 DEU 12:28	spelling	for ever	forever	l with you and with your sons for ever, if you shall do that wh
+DEU 13:2	if he command	there arise	there arises	data/subjunctives.tsv
 DEU 13:3	verb + not	know not	do not know	 serve other gods,” which you know not; 
+DEU 13:3	if he command	wonder come	wonder comes	data/subjunctives.tsv
+DEU 13:7	if he command	soul, entreat	soul, entreats	data/subjunctives.tsv
 DEU 13:14	verb + not	knew not	did not know	worship other gods,’ whom you knew not,” 
 DEU 13:17	spelling	for ever	forever	; and it shall be uninhabited for ever, it shall not be built a
 DEU 14:7	those who	them who	those who	nd these you shall not eat of them who chew the cud, and of tho
@@ -1524,45 +1580,60 @@ DEU 14:8	verb + not	chews not	does not chew	kes claws of the hoof, yet he chews 
 DEU 14:23	spelling	first-born	firstborn	ur wine, and of your oil, the first-born of your herd and of your
 DEU 14:24	if it be	if the journey be	if the journey is	 And if the journey be too far for you, and you
 DEU 15:11	who for people	him that is	him who is	 to your poor brother, and to him that is distressed upon your lan
+DEU 15:12	if he command	woman, be sold	woman, is sold	data/subjunctives.tsv
 DEU 15:17	spelling	for ever	forever	 and he shall be your servant for ever; and in like manner shal
 DEU 15:19	spelling	first-born	firstborn	 Every first-born that shall be born among
 DEU 15:19	spelling	first-born	firstborn	 you shall not work with your first-born calf, and you shall not 
 DEU 15:19	spelling	first-born	firstborn	, and you shall not shear the first-born of your sheep. 
 DEU 15:21	if it be	if there be	if there is	 And if there be in it a blemish, if it b
 DEU 15:21	if it be	if it be	if it is	 if there be in it a blemish, if it be lame or blind, an evil b
+DEU 17:4	if he command	it be told	it is told	data/subjunctives.tsv
 DEU 18:1	spelling	burnt-offerings	burnt offerings	 inheritance with Israel; the burnt-offerings of the Lord  are their
 DEU 18:3	if it be	whether it be	whether it is	m those who offer sacrifices, whether it be a calf or a sheep; and y
+DEU 18:6	if he command	Levite come	Levite comes	data/subjunctives.tsv
 DEU 18:12	who for people	one that does	one who does	 For every one that does these things is an abomi
 DEU 18:12	who for people	every one who does	everyone who does	 For every one who does these things is an abomi
 DEU 18:16	did + verb	did desire	desired	rding to all things which you did desire of the Lord your God in 
 DEU 19:4	verb + not	hated him not	did not hate him	ghbour ignorantly, whereas he hated him not in times past. 
 DEU 19:6	verb + not	hated him not	did not hate him	sentence of death, because he hated him not in time past. 
 DEU 19:6	if it be	if the way be	if the way is	art is hot, and overtake him, if the way be too long, and slay him, 
+DEU 19:16	if he command	witness rise	witness rises	data/subjunctives.tsv
 DEU 20:3	let not	let not	do not let	 battle against your enemies: let not your heart faint, fear n
 DEU 20:3	neither -> nor	, neither	, nor	let your heart faint, fear not, neither be confounded, neither t
 DEU 20:3	neither -> nor	, neither	, nor	ear not, neither be confounded, neither turn aside from their fa
 DEU 20:16	spelling	any thing	anything	 Of these you shall not take any thing alive; 
 DEU 20:20	if it be	until it be	until it is	 which makes war against you, until it be delivered up. 
+DEU 21:1	if he command	if one be	if one is	 And if one be found slain with the swo
+DEU 21:15	if he command	if a man have	if a man has	 And if a man have two wives, the one loved
 DEU 21:15	spelling	first-born	firstborn	he son of the hated should be first-born; 
 DEU 21:16	spelling	first-born	firstborn	able to give the right of the first-born to the son of the loved 
 DEU 21:16	spelling	first-born	firstborn	on of the hated, which is the first-born.  
 DEU 21:17	spelling	first-born	firstborn	 But he shall acknowledge the first-born of the hated one to give
 DEU 21:22	if it be	if there be	if there is	 And if there be sin in anyone,  and th
+DEU 21:22	if he command	death be	death is	data/subjunctives.tsv
+DEU 21:22	if he command	he be put	he is put	data/subjunctives.tsv
 DEU 21:23	who for people	one that is	one who is	ry it in that day; for  every one that is hanged on a tree is curs
 DEU 21:23	who for people	every one who is	everyone who is	ans bury it in that day; for  every one who is hanged on a tree is curs
+DEU 22:2	if he command	brother do	brother does	data/subjunctives.tsv
 DEU 22:3	spelling	every thing	everything	ent, and thus shall you do to every thing that your brother has lo
 DEU 22:5	who for people	one that does	one who does	on a woman's dress; for every one that does these things is an abomi
 DEU 22:5	who for people	every one who does	everyone who does	n put on a woman's dress; for every one who does these things is an abomi
+DEU 22:6	if he command	mother be	mother is	data/subjunctives.tsv
 DEU 22:14	verb + not	found not	did not find	man, and when I came to her I found not her tokens of virginity”
 DEU 22:20	if it be	if this report be	if this report is	 But if this report be true, and the tokens of 
+DEU 22:20	if he command	virginity be	virginity are	data/subjunctives.tsv
 DEU 22:22	if it be	if a man be	if a man is	 And if a man be found lying with a woman
 DEU 22:23	if it be	if there be	if there is	 And if there be a young damsel espoused 
 DEU 22:24	verb + not	cried not	did not cry	 die; the damsel, because she cried not in the city; and the man
+DEU 22:25	if he command	if a man find	if a man finds	 But if a man find in the field a damsel th
 DEU 23:4	spelling	for ever	forever	he assembly of the Lord, even for ever: 
 DEU 23:7	spelling	for ever	forever	fitably to them all your days for ever.  
 DEU 23:20	spelling	any thing	anything	or usury of meat, or usury of any thing which you may lend out. 
 DEU 24:5	spelling	any thing	anything	 not go out to war, nor shall any thing be laid upon him; he sha
+DEU 24:10	if he command	neighbour owe	neighbour owes	data/subjunctives.tsv
 DEU 24:12	if it be	if the man be	if the man is	 And if the man be poor, you shall not slee
+DEU 25:8	if he command	if he stand	if he stands	ll him, and speak to him; and if he stand and say, “I will not tak
+DEU 25:8	if he command	and say	and says	data/subjunctives.tsv
 DEU 25:10	who for people	him that has	him who has	alled in Israel, The house of him that has had his shoe loosed.  
 DEU 25:11	who for people	him that smites	him who smites	er husband out of the hand of him that smites him, and she should stre
 DEU 25:16	who for people	one that does	one who does	 For every one that does this  is an abominatio
@@ -1591,6 +1662,7 @@ DEU 29:26	verb + not	knew not	did not know	served other gods, which they knew no
 DEU 29:29	spelling	for ever	forever	ng to us and to our children for ever, to do all the words of 
 DEU 30:1	wherein	wherein	in which	o mind among all the nations, wherein the Lord shall have scat
 DEU 30:4	if it be	If your dispersion be	If your dispersion is	 If your dispersion be from one end of heaven t
+DEU 30:17	if he command	heart change	heart changes	data/subjunctives.tsv
 DEU 30:19	command: drop "you"	choose you	choose	, the blessing and the curse: choose you life, that you and your 
 DEU 31:6	neither -> nor	, neither	, nor	ourageous and strong, fear not, neither be cowardly, neither be 
 DEU 31:6	neither -> nor	, neither	, nor	 fear not, neither be cowardly, neither be afraid before them; f
@@ -1643,7 +1715,11 @@ ECC 5:5	verb + not	say not	do not say	o lead your flesh to sin; and say not in t
 ECC 5:6	command: drop "you"	fear you	fear	 vanities and many words: but fear you God.   
 ECC 5:7	who for people	him that is	him who is	 is a high one to watch over him that is high, and high ones over
 ECC 5:9	thereof	the abundance thereof	their abundance	r: and who has loved gain, in the abundance thereof? this is also vanity. 
+ECC 5:11	if he command	whether he eat	whether he eats	 sleep of a servant is sweet, whether he eat little or much: but to o
 ECC 5:18	thereof	thereof	of it	nd has given him power to eat thereof, and to receive his port
+ECC 6:3	if he command	If a man beget	If a man begets	 If a man beget a hundred  children, a
+ECC 6:3	if he command	and live	and lives	data/subjunctives.tsv
+ECC 6:3	if he command	he have	he has	data/subjunctives.tsv
 ECC 7:8	thereof	the beginning thereof	its beginning	nd of a matter is better than the beginning thereof: the patient is better t
 ECC 7:9	be not	Be not	Do not be	 Be not hasty in your spirit to 
 ECC 7:10	verb + not	Say not	Do not say	 Say not, “What has happened, tha
@@ -1669,20 +1745,34 @@ ECC 9:8	let not	let not	do not let	garments be always white; and let not oil be 
 ECC 9:9	wherein	wherein	in which	your life, and in your labour wherein you labour under the sun
 ECC 9:12	verb + not	knows not	does not know	 For surely man also knows not his time: as fishes that
 ECC 9:17	those who	them who	those who	in quiet more than the cry of them who rule in folly.  
+ECC 10:4	if he command	ruler rise	ruler rises	data/subjunctives.tsv
 ECC 10:5	wherein	wherein	in which	ch I have seen under the sun, wherein an error has proceeded f
+ECC 10:11	if he command	serpent bite	serpent bites	data/subjunctives.tsv
 ECC 10:14	verb + not	knows not	does not know	oreover multiplies words: man knows not what has been, nor what 
 ECC 10:20	verb + not	curse not	do not curse	 Even in your conscience, curse not the king; and curse not 
 ECC 10:20	verb + not	curse not	do not curse	ence, curse not the king; and curse not the rich in your bedcham
 ECC 11:2	verb + not	know not	do not know	n, and also to eight; for you know not what evil there shall be
 ECC 11:3	if it be	If the clouds be	If the clouds are	 If the clouds be filled with rain, they p
+ECC 11:3	if he command	if it fall	if it falls	 if a tree fall southward, or if it fall northward, in the place 
+ECC 11:3	if he command	tree fall	tree falls	data/subjunctives.tsv
 ECC 11:4	verb + not	sows not	does not sow	 He who observes the wind sows not; and he who looks at the
 ECC 11:6	let not	let not	do not let	your seed, and in the evening let not your hand be slack: for 
 ECC 11:6	verb + not	know not	do not know	t your hand be slack: for you know not what sort shall prosper,
 ECC 12:3	wherein	wherein	in which	 in the day wherein the keepers of the house
+ECC 12:6	if he command	cord be	cord is	data/subjunctives.tsv
+ECC 12:6	if he command	gold be	gold is	data/subjunctives.tsv
+ECC 12:6	if he command	pitcher be	pitcher is	data/subjunctives.tsv
+ECC 12:6	if he command	wheel run	wheel runs	data/subjunctives.tsv
+ECC 12:7	if he command	also return	also returns	data/subjunctives.tsv
+ECC 12:7	if he command	spirit return	spirit returns	data/subjunctives.tsv
+ECC 12:14	if he command	whether  it be	whether  it is	ing that has been overlooked, whether  it be good, or whether  it b
+ECC 12:14	if he command	whether  it be	whether  it is	ed, whether  it be good, or whether  it be evil. 
 ESG 1:19	let not	let not	do not let	 let him not alter  it: and let not the queen come in to him
+ESG 1:19	if he command	If then it seem	If then it seems	 If then it seem good to the king, let hi
 ESG 2:10	verb + not	discovered not	did not discover	 But Esther discovered not her family nor her kindr
 ESG 2:14	verb + not	goes not	does not go	 keeper of the women: and she goes not in to the king again, un
 ESG 2:20	verb + not	changed not	did not change	 she was with him: and Esther changed not her manner of life.  
+ESG 3:9	if he command	If it seem	If it seems	 If it seem good to the king, let hi
 ESG 4:4	verb + not	consented not	did not consent	ke away his sackcloth; but he consented not. 
 ESG 4:8	command: drop "do you"	Do you call	Call	 spoken against us for death. Do you call upon the Lord, and speak
 ESG 4:16	command: drop "you"	fast you	fast	he Jews that are in Susa, and fast you for me, and eat not and 
@@ -1695,13 +1785,16 @@ ESG 4:17s	those who	them who	those who	ter destruction of him and of them who co
 ESG 4:17w	verb + not	wear it not	do not wear it	 as a menstruous cloth, and I wear it not in the days of my tranqu
 ESG 4:17x	neither -> nor	, neither	, nor	noured the banquet of the king, neither have I drunk wine of lib
 ESG 4:17z	those who	them who	those who	d deliver us from the hand of them who devise mischief; and del
+ESG 5:4	if he command	if then it seem	if then it seems	said, “Today is my great day: if then it seem good to the king, let bo
 ESG 5:8	spelling	to-morrow	tomorrow	 the king and Aman come again to-morrow to the feast which I sha
 ESG 5:8	spelling	to-morrow	tomorrow	I shall prepare for them, and to-morrow I will do the same.”  
 ESG 5:12	spelling	to-morrow	tomorrow	king but me, and I am invited to-morrow. 
 ESG 5:14	command: drop "do you"	do you go	go	be hanged on the gallows: but do you go in to the feast with the
 ESG 6:4	is come	was come	had come	 is in the court?” Now Aman was come in to speak to the king,
 ESG 6:10	let not	let not	do not let	 who waits in the palace, and let not a word of what you have 
+ESG 6:13	if he command	Mordecai be	Mordecai is	data/subjunctives.tsv
 ESG 7:4	verb + not	consented not	did not consent	 bondmen and bondwomen: and I consented not to it, for the slanderer
+ESG 8:5	if he command	If it seem	If it seems	 And Esther said, “If it seem good to you, and I have 
 ESG 8:8	command: drop "you"	Write you	Write	 Write you also in my name, as it s
 ESG 8:9	numbers	three and twentieth	twenty-third	month, which is Nisan, on the three and twentieth day of the same year; an
 ESG 8:11	wherein	wherein	in which	 wherein he charged them to use t
@@ -1720,6 +1813,7 @@ EXO 1:14	wherein	wherein	in which	, according to all the works, wherein they cau
 EXO 1:16	if it be	if it be	if it is	ey are about to be delivered, if it be a male, kill it; but if 
 EXO 2:10	is come	was grown	had grown	 And when the boy was grown, she brought him to the 
 EXO 2:13	command: drop "you"	smite you	do you smite	 he says to the injurer, “Why smite you your neighbour?”  
+EXO 2:14	if he command	If  it be	If  it is	Moses was alarmed, and said, “If  it be thus, this matter has b
 EXO 3:5	verb + not	Draw not	Do not draw	 And he said, “Draw not near here: loose your sa
 EXO 3:5	wherein	whereon	on which	 off your feet, for the place whereon you stand is holy ground
 EXO 3:9	is come	is come	has come	cry of the children of Israel is come to me, and I have seen t
@@ -1802,21 +1896,75 @@ EXO 20:20	verb + not	sin not	do not sin	ar may be among you, that you sin not.�
 EXO 20:20	is come	is come	has come	 “Be of good courage, for God is come to you to try you, that 
 EXO 20:24	spelling	burnt-offerings	burnt offerings	ou shall sacrifice your whole burnt-offerings, and your peace-offering
 EXO 20:24	spelling	peace-offerings	peace offerings	ole burnt-offerings, and your peace-offerings, and your sheep and your
+EXO 21:4	if he command	master give	master gives	data/subjunctives.tsv
+EXO 21:4	if he command	she have born	she has born	data/subjunctives.tsv
 EXO 21:6	spelling	for ever	forever	n awl, and he shall serve him for ever.  
+EXO 21:7	if he command	if anyone sell	if anyone sells	 “And if anyone sell his daughter as a domest
 EXO 21:8	if it be	If she be	If she is	 If she be not pleasing to her mast
+EXO 21:10	if he command	if he take	if he takes	 And if he take another to himself, he s
+EXO 21:12	if he command	if any man smite	if any man smites	 “And if any man smite another and he die, let 
+EXO 21:12	if he command	he die	he dies	data/subjunctives.tsv
 EXO 21:13	who for people	him that did	him who did	 But as for him that did it not willingly, but Go
+EXO 21:14	if he command	if anyone lie	if anyone lies	 “And if anyone lie in wait for his neighbou
+EXO 21:14	if he command	he go for	he goes for	data/subjunctives.tsv
+EXO 21:17	if he command	he be found	he is found	data/subjunctives.tsv
+EXO 21:18	if he command	he die not	he does not die	data/subjunctives.tsv
+EXO 21:18	if he command	but be laid	but is laid	data/subjunctives.tsv
+EXO 21:19	if he command	if the man arise	if the man arises	 if the man arise and walk abroad on his s
+EXO 21:19	if he command	and walk	and walks	data/subjunctives.tsv
+EXO 21:20	if he command	if a man smite	if a man smites	 “And if a man smite his man-servant or his m
+EXO 21:20	if he command	party die	party dies	data/subjunctives.tsv
 EXO 21:21	let not	let not	do not let	ontinue to live a day or two, let not  the master be punishe
+EXO 21:21	if he command	servant continue	servant continues	data/subjunctives.tsv
+EXO 21:22	if he command	child be born	child is born	data/subjunctives.tsv
 EXO 21:23	if it be	if it be	if it is	 But if it be perfectly formed, he sha
+EXO 21:26	if he command	if one smite	if one smites	 “And if one smite the eye of his man-serva
+EXO 21:26	if he command	and put it out	and puts it out	data/subjunctives.tsv
+EXO 21:28	if he command	bull gore	bull gores	data/subjunctives.tsv
+EXO 21:29	if he command	he have not	he has not	data/subjunctives.tsv
+EXO 21:31	if he command	bull gore	bull gores	data/subjunctives.tsv
+EXO 21:32	if he command	bull gore	bull gores	data/subjunctives.tsv
+EXO 21:33	if he command	if anyone open	if anyone opens	 “And if anyone open a pit or dig a cavity in
+EXO 21:33	if he command	or dig	or digs	data/subjunctives.tsv
+EXO 21:33	if he command	and cover it not	and does not cover it	data/subjunctives.tsv
+EXO 21:33	if he command	an ass fall	an ass falls	data/subjunctives.tsv
+EXO 21:35	if he command	bull gore	bull gores	data/subjunctives.tsv
+EXO 21:35	if he command	it die	it dies	data/subjunctives.tsv
 EXO 21:36	if it be	if the bull be	if the bull is	 But if the bull be known to have been given
+EXO 21:36	if he command	he have not	he has not	data/subjunctives.tsv
+EXO 21:37	if he command	if one steal	if one steals	 And if one steal an ox or a sheep, and ki
+EXO 21:37	if he command	and kill it	and kills it	data/subjunctives.tsv
+EXO 21:37	if he command	or sell it	or sells it	data/subjunctives.tsv
 EXO 22:1	if it be	if the thief be	if the thief is	 “And if the thief be found in the breach  ma
+EXO 22:1	if he command	and be smitten	and is smitten	data/subjunctives.tsv
+EXO 22:1	if he command	and die	and dies	data/subjunctives.tsv
 EXO 22:2	if it be	if the sun be	if the sun is	 But if the sun be risen upon him, he is gu
 EXO 22:2	is come	is risen	has risen	 But if the sun is risen upon him, he is guilty, 
+EXO 22:2	if he command	thief have	thief has	data/subjunctives.tsv
+EXO 22:3	if he command	stolen be left	stolen is left	data/subjunctives.tsv
+EXO 22:3	if he command	and be in	and is in	data/subjunctives.tsv
+EXO 22:5	if he command	fire have	fire has	data/subjunctives.tsv
 EXO 22:6	if it be	if the thief be	if the thief is	tolen out of the man's house, if the thief be found, he shall repay do
+EXO 22:6	if he command	if anyone give	if anyone gives	 “And if anyone give to his neighbour money o
+EXO 22:6	if he command	they be stolen	they are stolen	data/subjunctives.tsv
 EXO 22:7	if it be	if the thief be	if the thief is	 But if the thief be not found, the master of
+EXO 22:9	if he command	if anyone give	if anyone gives	 “And if anyone give to his neighbour to keep
+EXO 22:9	if he command	it be wounded	it is wounded	data/subjunctives.tsv
+EXO 22:9	if he command	or die	or dies	data/subjunctives.tsv
+EXO 22:9	if he command	or be taken	or is taken	data/subjunctives.tsv
+EXO 22:9	if he command	one know	one knows	data/subjunctives.tsv
 EXO 22:11	if it be	if it be	if it is	 “And if it be stolen from him, he shal
 EXO 22:12	if it be	if it be	if it is	 “And if it be seized of beasts, he sha
+EXO 22:13	if he command	if anyone borrow	if anyone borrows	 “And if anyone borrow  ought of his neighbou
+EXO 22:13	if he command	it be wounded	it is wounded	data/subjunctives.tsv
+EXO 22:13	if he command	or die	or dies	data/subjunctives.tsv
+EXO 22:13	if he command	or be carried	or is carried	data/subjunctives.tsv
+EXO 22:13	if he command	it be not	it is not	data/subjunctives.tsv
 EXO 22:14	if it be	if it be	if it is	ll not make compensation: but if it be a hired thing, there sha
 EXO 22:14	if it be	if the owner be	if the owner is	 But if the owner be with it, he shall not ma
+EXO 22:15	if he command	if anyone deceive	if anyone deceives	 “And if anyone deceive a virgin that is not bet
+EXO 22:15	if he command	and lie with	and lies with	data/subjunctives.tsv
+EXO 22:16	if he command	positively refuse	positively refuses	data/subjunctives.tsv
 EXO 22:18	who for people	Every one that lies	Everyone who lies	 “Every one that lies with a beast you shall s
 EXO 22:26	wherein	wherein	in which	ly covering of his nakedness; wherein shall he sleep? If then 
 EXO 22:28	spelling	first-born	firstborn	hreshing floor and press. The first-born of your sons you shall g
@@ -1827,6 +1975,7 @@ EXO 24:5	spelling	burnt-offerings	burnt offerings	srael, and they offered whole 
 EXO 24:5	spelling	peace-offering	peace offering	 sacrificed young calves as a peace-offering to God.  
 EXO 24:11	did + verb	did eat	ate	ared in the place of God, and did eat and drink.   
 EXO 24:11	did + verb, and verb	drink	drank	 and drink
+EXO 24:14	if he command	if any man have	if any man has	d, Aaron and Or are with you: if any man have a cause to be tried, let
 EXO 25:29	spelling	drink-offerings	drink offerings	s, with which you shall offer drink-offerings: of pure gold shall you 
 EXO 26:2	numbers	eight and twenty	twenty-eight	ength of one curtain shall be eight and twenty cubits, and one curtain 
 EXO 27:20	command: drop "do you"	do you charge	charge	 “And do you charge the children of Israel, 
@@ -1836,6 +1985,7 @@ EXO 29:9	spelling	for ever	forever	 have a priestly office to me for ever; and y
 EXO 29:18	spelling	burnt-offering	burnt offering	ole ram on the altar, a whole burnt-offering to the Lord for a sweet-
 EXO 29:25	spelling	burnt-offering	burnt offering	them up on the altar of whole burnt-offering for a sweet-smelling sav
 EXO 29:28	spelling	peace-offerings	peace offerings	 children of Israel, from the peace-offerings of the children of Israe
+EXO 29:34	if he command	anything be left	anything is left	data/subjunctives.tsv
 EXO 29:36	do + verb	you do perform	you perform	u shall purify the altar when you do perform consecration upon it, an
 EXO 29:36	spelling	sin-offering	sin offering	all sacrifice the calf of the sin-offering on the day of purificati
 EXO 29:37	who for people	one that touches	one who touches	tar shall be most holy, every one that touches the altar shall be hallo
@@ -1903,6 +2053,8 @@ EZK 2:8	who for people	him that speaks	him who speaks	 “And you, son of man, h
 EZK 3:9	be not	be not	do not be	inually stronger than a rock: be not afraid of them, neither 
 EZK 3:9	neither -> nor	, neither	, nor	rock: do not be afraid of them, neither be dismayed at their fac
 EZK 3:15	those who	them who	those who	ptivity, and went round  to them who dwelt by the river of Ch
+EZK 3:19	if he command	he turn not	he does not turn	data/subjunctives.tsv
+EZK 3:21	if he command	he sin not	he does not sin	data/subjunctives.tsv
 EZK 4:3	command: drop "you"	take you	take	 And take you to yourself an iron pan,
 EZK 4:9	command: drop "you"	Take you	Take	 “Take you also to you wheat, and b
 EZK 4:14	neither -> nor	; neither	; nor	beasts from my birth until now; neither has any corrupt flesh en
@@ -1945,6 +2097,8 @@ EZK 13:15	those who	they who	those who	to you, ‘The wall is not, nor they who 
 EZK 13:20	wherein	whereby	by which	d, I am against your pillows, whereby you there confound souls
 EZK 13:22	verb + not	perverted him not	did not pervert him	t of the righteous, whereas I perverted him not, and  that in order to
 EZK 14:7	wherein	wherein	in which	m,  according to the things wherein he is entangled. 
+EZK 14:15	if he command	it be	it is	data/subjunctives.tsv
+EZK 14:15	if he command	there be	there is	data/subjunctives.tsv
 EZK 16:4	wherein	wherein	in which	as for your birth in the day wherein you were born, you did n
 EZK 16:5	wherein	wherein	in which	ty of your person, in the day wherein you were born.  
 EZK 16:7	did + verb	did increase	increased	ng grass of the field. So you did increase and grow, and did enter 
@@ -1987,6 +2141,16 @@ EZK 16:47	neither -> nor	, neither	, nor	 have not walked in their ways, neither
 EZK 16:49	verb + not	helped not	did not help	r and her daughters, and they helped not the hand of the poor and
 EZK 17:6	thereof	the branches thereof	its branches	weak and little vine, so that the branches thereof appeared  upon it, and
 EZK 17:22	thereof	thereof	of them	 of the cedar from the top  thereof, I will crop off their 
+EZK 18:10	if he command	if he beget	if he begets	 “And if he beget a mischievous son, shedd
+EZK 18:14	if he command	if he beget	if he begets	 “And if he beget a son, and  the son se
+EZK 18:14	if he command	son see	son sees	data/subjunctives.tsv
+EZK 18:14	if he command	and fear	and fears	data/subjunctives.tsv
+EZK 18:14	if he command	and not do	and does not do	data/subjunctives.tsv
+EZK 18:18	if he command	grievously afflict	grievously afflicts	data/subjunctives.tsv
+EZK 18:18	if he command	or plunder	or plunders	data/subjunctives.tsv
+EZK 18:21	if he command	transgressor turn	transgressor turns	data/subjunctives.tsv
+EZK 18:21	if he command	and keep	and keeps	data/subjunctives.tsv
+EZK 18:21	if he command	and do	and does	data/subjunctives.tsv
 EZK 18:24	wherein	wherein	in which	l remembered: in his trespass wherein he has trespassed, and i
 EZK 18:24	wherein	wherein	in which	s trespassed, and in his sins wherein he has sinned, in them s
 EZK 18:31	wherein	wherein	in which	urselves all your ungodliness wherein you have sinned against 
@@ -2013,6 +2177,7 @@ EZK 20:43	wherein	wherewith	with which	r your ways, and your devices wherewith y
 EZK 21:17	is come	is come	has come	son of man: for this  sword is come upon my people, this  s
 EZK 21:17	is come	is come	has come	 upon my people, this  sword is come upon all the princes of
 EZK 21:17	is come	is come	has come	s:  judgment with the sword is come upon my people: therefor
+EZK 21:18	if he command	tribe be	tribe is	data/subjunctives.tsv
 EZK 21:21	command: drop "do you"	do you go	go	 And do you go on, sharpen yourself on 
 EZK 21:25	thereof	the midst thereof	its midst	 Judea, and upon Jerusalem in the midst thereof.  
 EZK 21:30	is come	is come	has come	l, whose day,  even an end, is come in a season of iniquity,
@@ -2084,6 +2249,11 @@ EZK 32:28	those who	them who	those who	st of the uncircumcised, with them who ha
 EZK 32:29	those who	them who	those who	are laid with the slain, with them who go down to the pit.   
 EZK 32:30	those who	them who	those who	eceived their punishment with them who go down to the pit.   
 EZK 32:32	those who	them who	those who	dst of the uncircumcised with them who are slain with the sword
+EZK 33:6	if he command	watchman see	watchman sees	data/subjunctives.tsv
+EZK 33:6	if he command	and do not	and does not	data/subjunctives.tsv
+EZK 33:6	if he command	sword come	sword comes	data/subjunctives.tsv
+EZK 33:6	if he command	and take	and takes	data/subjunctives.tsv
+EZK 33:9	if he command	he turn not	he does not turn	data/subjunctives.tsv
 EZK 33:11	command: drop "you"	turn you	turn	d turn from his way and live: turn you heartily from your way; 
 EZK 33:11	verb + not	desire not	do not desire	ays the Lord;  As I live, I desire not the death of the ungodly
 EZK 33:12	wherein	wherein	in which	l not deliver him, in the day wherein he errs: and the iniquit
@@ -2204,6 +2374,7 @@ EZK 46:13	spelling	whole-burnt-offering	whole burnt offering	d he shall prepare 
 EZK 46:14	spelling	freewill-offering	freewill offering	 And he shall prepare a freewill-offering for it in the morning, t
 EZK 46:14	spelling	freewill-offering	freewill offering	with the fine flour,  as a freewill-offering to the Lord, a perpetual
 EZK 46:15	spelling	freewill-offering	freewill offering	all prepare the lamb, and the freewill-offering, and the oil in the morn
+EZK 46:17	if he command	if he give	if he gives	 But if he give a gift to one of his ser
 EZK 46:20	spelling	trespass-offerings	trespass offerings	re the priests shall boil the trespass-offerings and the sin-offerings, a
 EZK 46:20	spelling	sin-offerings	sin offerings	he trespass-offerings and the sin-offerings, and there shall they ba
 EZK 46:20	spelling	meat-offering	meat offering	and there shall they bake the meat-offering always; so as not to car
@@ -2238,6 +2409,7 @@ EZR 4:1	those who	they who	those who	 And they who afflicted Judah and Benj
 EZR 4:13	if it be	if that city be	if that city is	be it known to the king, that if that city be built up, and its walls 
 EZR 4:16	if it be	if that city be	if that city is	re declare to the king, that, if that city be built, and its walls be 
 EZR 5:17	if it be	if it be	if it is	 Babylon, that you may know  if it be that a decree was made 
+EZR 5:17	if he command	if it  seem	if it  seems	 And now, if it  seem good to the king, let s
 EZR 6:9	who for people	priests that are	priests who are	 according to the word of the priests that are in Jerusalem, day by day
 EZR 6:9	spelling	whole-burnt-offerings	whole burnt offerings	bulls and rams, and lambs for whole-burnt-offerings to the God of heaven, wh
 EZR 6:17	spelling	sin-offering	sin offering	welve kids of the goats for a sin-offering for all Israel, accordin
@@ -2269,6 +2441,8 @@ EZR 11:7	did + verb	did command	commanded	 and the judgments, which you did comm
 EZR 11:8	did + verb	did charge	charged	y you, the word wherewith you did charge your servant Moses, sayi
 EZR 11:8	wherein	wherewith	with which	emember, I pray you, the word wherewith you charged your servant
 EZR 12:3	spelling	for ever	forever	 the king, “Let the king live for ever: why should not my count
+EZR 12:5	if he command	If  it seem	If  it seems	 And I said to the king, “If  it seem good to the king, and i
+EZR 12:7	if he command	If  it seem	If  it seems	 And I said to the king, “If  it seem good to the king, let h
 EZR 12:10	is come	was come	had come	s grievous to them that a man was come to seek good for the chi
 EZR 12:16	verb + not	knew not	did not know	 And the sentinels knew not why I went, nor what I w
 EZR 13:5	verb + not	applied not	did not apply	 their place; but the Adorim applied not their neck to their serv
@@ -2313,6 +2487,7 @@ EZR 19:28	did + verb	did deliver	delivered	eard  them from heaven, and did deliv
 EZR 19:29	did + verb	did testify	testified	 And you did testify against them, to bring t
 EZR 19:29	verb + not	hearkened not	did not hearken	em back to your law: but they hearkened not, but sinned against your
 EZR 19:29	verb + not	heard not	did not hear	 and hardened their neck, and heard not. 
+EZR 19:29	if he command	if a man do	if a man does	nts and your judgments, which if a man do, he shall live in them; 
 EZR 19:30	did + verb	did bear	bore	 Yet you did bear long with them many year
 EZR 19:30	did + verb	did testify	testified	ong with them many years, and did testify to them by your Spirit b
 EZR 19:30	verb + not	hearkened not	did not hearken	nd of your prophets: but they hearkened not; so you gave them into t
@@ -2401,6 +2576,7 @@ GEN 27:19	spelling	first-born	firstborn	 to his father, “I, Esau your first-bo
 GEN 27:23	verb + not	knew him not	did not know him	 And he knew him not, for his hands were as t
 GEN 27:29	command: drop "you"	be you	be	 princes bow down to you, and be you lord of your brother, an
 GEN 27:32	spelling	first-born	firstborn	you?” And he said, “I am your first-born son Esau.”  
+GEN 27:45	if he command	he forget	he forgets	data/subjunctives.tsv
 GEN 28:15	wherein	wherein	in which	ou continually in all the way wherein you shall go; and I will
 GEN 28:16	verb + not	knew it not	did not know it	 Lord is in this place, and I knew it not.” 
 GEN 29:5	command: drop "you"	Know you	Do you know	 And he said to them, “Know you Laban, the son of Nahor?
@@ -2424,6 +2600,8 @@ GEN 31:38	verb + not	devoured not	did not devour	have not failed in bearing; I d
 GEN 31:43	who for people	children which they	children whom they	 I do to them today, or their children which they bore? 
 GEN 31:52	neither -> nor	, neither	, nor	I should not cross over to you, neither should you cross over to
 GEN 32:11	is come	am become	have become	d over this Jordan, and now I am become two camps. 
+GEN 32:18	if he command	brother meet	brother meets	data/subjunctives.tsv
+GEN 32:18	if he command	he ask	he asks	data/subjunctives.tsv
 GEN 32:26	verb + not	prevailed not	did not prevail	 And he saw that he prevailed not against him; and he touc
 GEN 34:27	wherein	wherein	in which	wounded, and ravaged the city wherein they had defiled Dina th
 GEN 35:23	spelling	first-born	firstborn	 The sons of Leah, the first-born of Jacob; Reuben, Simeon
@@ -2436,6 +2614,7 @@ GEN 37:32	if it be	if it be	if it is	id, “This have we found; know if it be yo
 GEN 38:6	spelling	first-born	firstborn	 Judas took a wife for Er his first-born, whose name was Tamar. 
 GEN 38:7	spelling	first-born	firstborn	 And Er, the first-born of Judas, was wicked bef
 GEN 38:11	command: drop "you"	Sit you	Sit	 Tamar, his daughter-in-law, “Sit you a widow in the house of 
+GEN 38:11	if he command	son be	son is	data/subjunctives.tsv
 GEN 38:12	those who	them who	those who	das, being comforted, went to them who sheared his sheep, himse
 GEN 38:14	is come	was grown	had grown	mnah, for she saw that Shelah was grown; but he gave her not to 
 GEN 38:15	verb + not	knew her not	did not know her	 she covered her face, and he knew her not. 
@@ -2452,6 +2631,7 @@ GEN 42:8	verb + not	knew not	did not know	h knew his brothers, but they knew not
 GEN 42:9	is come	are you come	have you come	observe the marks of the land are you come.”  
 GEN 42:10	is come	are come	have come	d, “No, Sir, we your servants are come to buy food; 
 GEN 42:12	is come	are come	have come	he said to them, “No, but you are come to observe the marks of 
+GEN 42:15	if he command	brother come	brother comes	data/subjunctives.tsv
 GEN 42:16	command: drop "you"	go you	go	u, and take your brother; and go you to prison, till your wor
 GEN 42:16	if it be	till your words be	till your words are	ur brother; and go to prison, till your words be clear, whether you speak
 GEN 42:19	command: drop "you"	go you	go	rs be detained in prison; but go you, and carry back the corn
@@ -2459,7 +2639,9 @@ GEN 42:19	if it be	If you be	If you are	 If you be peaceable, let one of yo
 GEN 42:22	verb + not	Hurt not	Do not hurt	 I not speak to you, saying, ‘Hurt not the boy,’ and you heard 
 GEN 42:22	verb + not	heard me not	did not hear me	, ‘Hurt not the boy,’ and you heard me not? and, behold, his blood 
 GEN 42:23	verb + not	knew not	did not know	 But they knew not that Joseph understood t
+GEN 43:3	if he command	brother be	brother is	data/subjunctives.tsv
 GEN 43:5	verb + not	send not	do not send	 but if you send not our brother with us, we 
+GEN 43:5	if he command	brother be	brother is	data/subjunctives.tsv
 GEN 43:9	spelling	for ever	forever	 I shall be guilty toward you for ever. 
 GEN 43:11	if it be	If it be	If it is	 their father, said to them, “If it be so, do this; take of the
 GEN 43:12	is come	was returned	had returned	our hands, and the money that was returned in your sacks, carry bac
@@ -2470,7 +2652,10 @@ GEN 43:33	spelling	first-born	firstborn	 And they sat before him, the first-born
 GEN 44:16	wherein	wherein	in which	ord, or what shall we say, or wherein should we be justified? 
 GEN 44:17	command: drop "do you"	do you go	go	, he shall be my servant; but do you go up with safety to your f
 GEN 44:18	be not	be not	do not be	 speak a word before you, and be not angry with your servant,
+GEN 44:23	if he command	brother come	brother comes	data/subjunctives.tsv
+GEN 44:26	if he command	brother go	brother goes	data/subjunctives.tsv
 GEN 44:28	is come	is departed	has departed	 and one is departed from me; and you said th
+GEN 44:29	if he command	affliction happen	affliction happens	data/subjunctives.tsv
 GEN 44:32	spelling	for ever	forever	l be guilty towards my father for ever.’  
 GEN 45:5	be not	be not	do not be	 Now then be not grieved, and let it not 
 GEN 45:16	is come	are come	have come	h, saying, “Joseph's brothers are come”; and Pharaoh was glad, 
@@ -2479,6 +2664,8 @@ GEN 45:24	be not	Be not	Do not be	y went; and he said to them, “Be not angry b
 GEN 46:3	verb + not	fear not	do not fear	I am the God of your fathers; fear not to go down into Egypt, f
 GEN 46:8	spelling	first-born	firstborn	Jacob—Jacob and his sons. The first-born of Jacob, Reuben.  
 GEN 46:31	is come	are come	have come	o were in the land of Canaan, are come to me. 
+GEN 46:33	if he command	Pharaoh call	Pharaoh calls	data/subjunctives.tsv
+GEN 46:33	if he command	and say	and says	data/subjunctives.tsv
 GEN 47:1	is come	are come	have come	n, and all their possessions, are come out of the land of Canaa
 GEN 47:4	is come	are come	have come	And they said to Pharaoh, “We are come to stay temporarily in t
 GEN 47:5	is come	are come	have come	ur father, and your brothers, are come to you. 
@@ -2493,6 +2680,7 @@ GEN 49:6	let not	Let not	Do not let	 Let not my soul come into their
 GEN 49:6	let not	let not	do not let	 come into their counsel, and let not my inward parts contend 
 GEN 49:9	is come	are gone	have gone	the tender plant, my son, you are gone up, having couched you l
 HAB 1:4	verb + not	proceeds not	does not proceed	w is frustrated, and judgment proceeds not effectually, for the ung
+HAB 1:5	if he command	though a man declare	though a man declares	 you will in no wise believe, though a man declare  it to you.  
 HAB 2:7	those who	they who	those who	e up those that bite him, and they who plot against you shall a
 HAB 2:8	who for people	all that dwell	all who dwell	 of the land and city, and of all that dwell in it.   
 HAB 2:15	who for people	him that gives	him who gives	 Woe to him that gives his neighbour to drink t
@@ -2508,6 +2696,7 @@ HAG 1:2	is come	is not come	has not come	, “This people say, ‘The time is no
 HAG 1:15	numbers	four and twentieth	twenty-fourth	 on the four and twentieth  day of the sixth mont
 HAG 2:9	who for people	every one that builds	everyone who builds	e of soul for a possession to every one that builds, to raise up this temple
 HAG 2:10	numbers	four and twentieth	twenty-fourth	 On the four and twentieth  day of the ninth mont
+HAG 2:13	if he command	body, touch	body, touches	data/subjunctives.tsv
 HAG 2:14	who for people	him that reproved	him who reproved	eir toils; and you have hated him that reproved in the gates].  
 HAG 2:18	numbers	four and twentieth	twenty-fourth	this day and upward, from the four and twentieth  day of the ninth mont
 HAG 2:20	numbers	four and twentieth	twenty-fourth	to Aggæus the prophet, on the four and twentieth  day of the month, say
@@ -2597,6 +2786,7 @@ ISA 10:7	verb + not	meant not	did not mean	 But he meant not thus, nor did he de
 ISA 10:14	who for people	none that shall	none who shall	 have been left; and there is none that shall escape me, or contradict
 ISA 10:19	those who	they who	those who	 And they who are left of them shall b
 ISA 10:20	those who	them who	those who	Jacob shall no more trust in, them who injured them; but they s
+ISA 10:22	if he command	Israel be	Israel are	data/subjunctives.tsv
 ISA 10:24	be not	Be not	Do not be	thus says the Lord of hosts, “Be not afraid, my people who dw
 ISA 10:32	command: drop "you"	Exhort you	Exhort	 Exhort you  them today to remain 
 ISA 10:32	command: drop "you"	exhort you	exhort	 today to remain in the way: exhort you  beckoning with the ha
@@ -2676,6 +2866,7 @@ ISA 26:13	verb + not	know not	do not know	 possession of us: O Lord, we know not
 ISA 26:18	who for people	all that dwell	all who dwell	earth: we shall not fall, but all that dwell upon the land shall fall
 ISA 26:19	those who	they who	those who	 The dead shall rise, and they who are in the tombs shall b
 ISA 26:19	those who	they who	those who	he tombs shall be raised, and they who are in the earth shall r
+ISA 26:20	if he command	Lord have	Lord has	data/subjunctives.tsv
 ISA 27:5	those who	they who	those who	 I am burnt up; they who dwell in her shall cry, 
 ISA 27:6	those who	they who	those who	 they who are coming are the child
 ISA 27:12	command: drop "do you"	do you gather	gather	er as far as Rhinocorura; but do you gather one by one the children 
@@ -2684,6 +2875,7 @@ ISA 28:6	those who	them who	those who	ment, and for the strength of them who hin
 ISA 28:10	command: drop "you"	Expect you	Expect	 Expect you affliction on affliction
 ISA 28:12	who for people	him that is	him who is	 “This is the rest to him that is hungry, and this is the 
 ISA 28:14	command: drop "you"	hear you	hear	 Therefore hear you the word of the Lord, yo
+ISA 28:18	if he command	except it also take	except it also takes	 except it also take away your covenant of de
 ISA 28:22	let not	neither let	and do not let	Therefore do not you rejoice, neither let your bands be made stron
 ISA 28:25	thereof	the surface thereof	its surface	 he not, when he has levelled the surface thereof, then sow the small blac
 ISA 28:28	spelling	for ever	forever	 I will not be angry with you for ever, nor shall the voice of 
@@ -2768,6 +2960,7 @@ ISA 41:12	those who	they who	those who	l be as if they were not, and they who wa
 ISA 41:23	command: drop "you"	declare you	declare	 tell us, declare you to us the things that ar
 ISA 41:26	who for people	one that speaks	one who speaks	at they are true? there is no one that speaks beforehand, nor anyone w
 ISA 41:29	those who	they who	those who	 makers,  as you think, and they who cause you to err in vain
+ISA 42:4	if he command	until he have	until he has	and shall not be discouraged, until he have set judgment on the eart
 ISA 42:5	those who	them who	those who	e people on it, and spirit to them who tread on it:   
 ISA 42:7	those who	them who	those who	blind, to bring the bound and them who sit in darkness out of b
 ISA 42:10	those who	they who	those who	ail upon it; the islands, and they who dwell in them.  
@@ -2853,6 +3046,10 @@ ISA 54:4	neither -> nor	, neither	, nor	use you have been put to shame, neither 
 ISA 54:9	neither -> nor	, neither	, nor	will no more be angry with you, neither when you are threatened,
 ISA 54:17	those who	them who	those who	y. There is an inheritance to them who serve the Lord, and you 
 ISA 55:6	command: drop "you"	Seek you	Seek	 Seek you the Lord, and when you f
+ISA 55:10	if he command	until it have	until it has	 heaven, and shall not return until it have saturated the earth, and
+ISA 55:10	if he command	it bring	it brings	data/subjunctives.tsv
+ISA 55:10	if he command	and bud	and buds	data/subjunctives.tsv
+ISA 55:10	if he command	and give	and gives	data/subjunctives.tsv
 ISA 56:1	command: drop "you"	Keep you	Keep	 Thus says the Lord, “Keep you judgment, and do justice
 ISA 56:3	let not	Let not	Do not let	 Let not the stranger who attache
 ISA 56:3	let not	let not	do not let	rate me from his people”: and let not the eunuch say, “I am a 
@@ -2890,6 +3087,8 @@ ISA 61:2	who for people	all that mourn	all who mourn	 day of repayment; to comfo
 ISA 61:3	those who	them who	those who	that there should be given to them who mourn in Zion glory inst
 ISA 61:9	who for people	one that sees	one who sees	n the midst of peoples: every one that sees them shall take notice o
 ISA 61:9	who for people	every one who sees	everyone who sees	ring in the midst of peoples: every one who sees them shall take notice o
+ISA 62:1	if he command	righteousness go	righteousness goes	data/subjunctives.tsv
+ISA 62:1	if he command	salvation burn	salvation burns	data/subjunctives.tsv
 ISA 62:9	those who	they who	those who	 But they who have gathered them shall
 ISA 62:9	those who	they who	those who	ey shall praise the Lord; and they who have gathered  the grap
 ISA 62:9	thereof	thereof	of them	red  the grapes shall drink thereof in my holy courts.”   
@@ -2941,6 +3140,7 @@ JDG 3:22	verb + not	drew not	did not draw	sed in upon the blade, for he drew not
 JDG 3:25	is come	was fallen	had fallen	them; and, behold, their lord was fallen down dead upon the earth
 JDG 4:8	verb + not	know not	do not know	 not go, I will not go; for I know not the day on which the Lor
 JDG 4:12	is come	was gone	had gone	that Barac the son of Abineem was gone up to mount Tabor. 
+JDG 4:20	if he command	if any man come	if any man comes	nt, and it shall come to pass if any man come to you, and ask of you, 
 JDG 4:22	is come	was fallen	had fallen	n to her; and, behold, Sisera was fallen dead, and the pin  was
 JDG 5:2	command: drop "you"	Praise you	Praise	the people were made willing: Praise you the Lord.  
 JDG 5:10	those who	them who	those who	eat, and walk by the roads of them who sit in judgment by the w
@@ -2974,6 +3174,7 @@ JDG 10:18	who for people	all that dwell	all who dwell	n? he shall even be head o
 JDG 11:7	is come	are you come	have you come	d banish me from you? and why are you come to me now when you want 
 JDG 11:15	verb + not	took not	did not take	, “Thus says Jephthae, Israel took not the land of Moab, nor th
 JDG 11:17	verb + not	complied not	did not comply	r land’: and the king of Edom complied not: and  Israel also sent
+JDG 11:17	if he command	if it please	if it pleases	f Edom, saying, ‘I will pass, if it please you, by your land’: and 
 JDG 11:18	verb + not	came not	did not come	the country beyond Arnon, and came not within the borders of Mo
 JDG 11:31	spelling	whole-burnt-offering	whole burnt offering	's: I will offer him up for a whole-burnt-offering.”  
 JDG 12:3	is come	are you come	have you come	ed them into my hand: and why are you come up against me this day t
@@ -2998,6 +3199,7 @@ JDG 15:10	is come	are you come	have you come	d the men of Judah said, “Why are
 JDG 15:10	is come	are come	have come	and the Philistines said, “We are come up to bind Sampson, and 
 JDG 15:12	is come	are come	have come	 And they said to him, “We are come down to bind you to deli
 JDG 16:2	is come	is come	has come	the Gazites, saying, “Sampson is come here”: and they surround
+JDG 16:2	if he command	dawn appear	dawn appears	data/subjunctives.tsv
 JDG 16:5	wherein	wherein	in which	to her, “Beguile him, and see wherein his great strength  is
 JDG 16:5	wherein	wherewith	with which	his great strength  is, and wherewith we shall prevail against
 JDG 16:6	wherein	wherein	in which	ampson, “Tell me, I pray you, wherein  is your great strengt
@@ -3010,6 +3212,7 @@ JDG 16:20	is come	was departed	had departed	he did not know that the Lord was de
 JDG 18:9	verb + not	delay not	do not delay	very good, yet you are still: delay not to go, and to enter in t
 JDG 18:24	is come	are gone	have gone	ch I made, and my priest, and are gone; and what have I remaini
 JDG 18:25	let not	Let not	Do not let	children of Dan said to him, “Let not your voice be heard with
+JDG 19:8	if he command	day decline	day declines	data/subjunctives.tsv
 JDG 19:9	spelling	to-morrow	tomorrow	ice; and you shall rise early to-morrow for your journey, and yo
 JDG 19:24	command: drop "you"	humble you	humble	e: I will bring them out, and humble you them, and do to them tha
 JDG 19:28	verb + not	answered not	did not answer	Rise, and let us go”; and she answered not, for she was dead: and h
@@ -3046,6 +3249,7 @@ JDT 1:9	thereof	the cities thereof	its cities	 all that were in Samaria and the 
 JDT 1:14	thereof	the streets thereof	its streets	 took the towers, and spoiled the streets thereof, and turned the beauty t
 JDT 1:14	thereof	the beauty thereof	its beauty	e streets thereof, and turned the beauty thereof into shame. 
 JDT 2:1	numbers	two and twentieth	twenty-second	d in the eighteenth year, the two and twentieth  day of the first mont
+JDT 2:8	if he command	till it overflow	till it overflows	ll be filled with their dead, till it overflow: 
 JDT 2:11	let not	let not	do not let	ut concerning them who rebel, let not your eye spare them; but
 JDT 2:11	those who	them who	those who	 But concerning them who rebel, do not let your e
 JDT 2:13	command: drop "you"	take you	take	 And take you heed that you transgress
@@ -3077,12 +3281,16 @@ JDT 6:9	let not	let not	do not let	that they shall not be taken, let not your co
 JDT 7:1	is come	were come	had come	 army, and all his people who were come to take his part, that t
 JDT 7:10	wherein	wherein	in which	n the height of the mountains wherein they dwell, because it i
 JDT 7:11	verb + not	fight not	do not fight	 Now therefore, my lord, fight not against them in battle a
+JDT 7:14	if he command	sword come	sword comes	data/subjunctives.tsv
 JDT 7:15	verb + not	met not	did not meet	d; because they rebelled, and met not your person peaceably.” 
 JDT 7:20	numbers	four and thirty	thirty-four	tmen, chariots, and horsemen, four and thirty days, so that all their 
 JDT 7:30	said + name	Then said Ozias	Then Ozias said	 Then said Ozias to them, “Brothers, be o
+JDT 7:31	if he command	there come	there comes	data/subjunctives.tsv
 JDT 8:3	those who	them who	those who	 For as he stood overseeing them who bound sheaves in the fie
+JDT 8:11	if he command	Lord turn	Lord turns	data/subjunctives.tsv
 JDT 8:13	spelling	any thing	anything	hty, but you shall never know any thing. 
 JDT 8:14	verb + not	provoke not	do not provoke	his purpose? No, my brothers, provoke not the Lord our God to ange
+JDT 8:17	if he command	if it please	if it pleases	, and he will hear our voice, if it please him. 
 JDT 8:21	if it be	if we be	if we are	 For if we be taken so, all Judea shal
 JDT 8:21	thereof	the profanation thereof	their profanation	 spoiled; and he will require the profanation thereof at our mouth. 
 JDT 8:27	does + verb	does scourge	scourges	vengeance on us: but the Lord does scourge them who come near to hi
@@ -3122,6 +3330,7 @@ JDT 11:18	those who	them who	those who	y, and there shall be none of them who sh
 JDT 11:19	thereof	the midst thereof	its midst	and I will set your throne in the midst thereof; and you shall drive the
 JDT 11:22	those who	them who	those who	r hands, and destruction upon them who lightly regard my lord. 
 JDT 12:2	thereof	thereof	of them	 Judith said, “I will not eat thereof, lest there be an offenc
+JDT 12:4	if he command	before the Lord work	before the Lord works	end those things that I have, before the Lord work by my hand the things th
 JDT 12:4	said + name	Then said Judith	Then Judith said	 Then said Judith to him, “As your soul li
 JDT 12:9	did + verb	did eat	ate	mained in the tent, until she did eat her meat at evening.  
 JDT 12:13	let not	Let not	Do not let	nd came to her, and he said, “Let not this fair damsel fear to
@@ -3175,6 +3384,9 @@ JER 2:8	those who	they who	those who	say, ‘Where is the Lord?’ and they who 
 JER 2:24	who for people	none that seek	none who seek	hem, who will turn her back? none that seek her shall be weary; at 
 JER 2:30	verb + not	feared not	did not fear	as a destroying lion; yet you feared not.”  
 JER 2:31	command: drop "you"	Hear you	Hear	 Hear you the word of the Lord: th
+JER 3:1	if he command	man put	man puts	data/subjunctives.tsv
+JER 3:1	if he command	she depart	she departs	data/subjunctives.tsv
+JER 3:1	if he command	and become	and becomes	data/subjunctives.tsv
 JER 3:3	did + verb	did retain	retained	 And you did retain many shepherds for a stu
 JER 3:3	did + verb	did become	became	: you had a whore's face, you did become shameless toward all.  
 JER 3:5	spelling	for ever	forever	 Will  God's anger continue for ever, or be preserved to the 
@@ -3268,6 +3480,7 @@ JER 12:12	is come	are come	have come	 The ravagers are come to every passage in 
 JER 13:1	verb + not	let it not	do not let it	 put it about your loins, and let it not be put in water.”  
 JER 13:15	command: drop "you"	Hear you	Hear	 Hear you, and give ear, and be no
 JER 13:15	be not	be not	do not be	 Hear, and give ear, and be not proud: for the Lord has 
+JER 13:16	if he command	before he cause	before he causes	e glory to the Lord your God, before he cause darkness, and before you
 JER 13:18	command: drop "you"	Say you	Say	 Say you to the king and the prin
 JER 13:20	those who	them who	those who	eyes, O Jerusalem, and behold them who come from the north; whe
 JER 13:21	did + verb	did teach	taught	they shall visit you, for you did teach them lessons for rule ag
@@ -3357,6 +3570,8 @@ JER 23:17	those who	them who	those who	 They say to them who reject the word of 
 JER 23:17	who for people	one that walks	one who walks	their own lusts, and to every one that walks in the error of his hear
 JER 23:17	who for people	every one who walks	everyone who walks	after their own lusts, and to every one who walks in the error of his hear
 JER 23:17	who for people	all that walk	all who walk	hall be peace to you’; and to all that walk after their own lusts, a
+JER 23:20	if he command	until he have	until he has	s wrath shall return no more, until he have accomplished it, and unt
+JER 23:20	if he command	until he have	until he has	 he have accomplished it, and until he have established it, accordin
 JER 23:21	verb + not	sent not	did not send	 I sent not the prophets, yet they r
 JER 23:21	neither -> nor	: neither	: nor	end the prophets, yet they ran: neither spoke I to them, yet the
 JER 23:32	verb + not	sent them not	did not send them	s, and by their errors; yet I sent them not, and commanded them not;
@@ -3532,6 +3747,7 @@ JER 44:7	is come	is come	has come	ld, the army of Pharaoh which is come forth to
 JER 44:9	verb + not	Suppose not	Do not suppose	 “For thus says the Lord; Suppose not in your hearts, saying, 
 JER 44:20	verb + not	let me not	do not let me	e of Jonathan the scribe? and let me not on any account die there
 JER 46:18	did + verb	did trust	trusted	l find your life, because you did trust in me, says the Lord.’” 
+JER 47:4	if he command	If it seem	If it seems	es that were upon your hands. If it seem good to you to go with m
 JER 47:5	command: drop "do you"	do you even	you even	eems good in your eyes to go, do you even go.” And the captain of 
 JER 47:9	be not	Be not	Do not be	em and to their men, saying, “Be not afraid before the childr
 JER 47:10	command: drop "do you"	do you gather	gather	o shall come against you: and do you gather grapes, and fruits, and 
@@ -3540,6 +3756,8 @@ JER 48:8	verb + not	Slay us not	Do not slay us	e, and they said to Ishmael, “S
 JER 48:8	verb + not	slew them not	did not slay them	nd oil.” So he passed by, and slew them not in the midst of their br
 JER 49:2	command: drop "you"	pray you	pray	on come before your face, and pray you to the Lord your God for
 JER 49:3	wherein	wherein	in which	our God declare to us the way wherein we should walk, and the 
+JER 49:6	if he command	whether  it be	whether  it is	 And whether  it be good, or whether  it b
+JER 49:6	if he command	whether  it be	whether  it is	And whether  it be good, or whether  it be evil, we will listen to
 JER 49:11	be not	Be not	Do not be	 “‘Be not afraid of the king of Ba
 JER 49:11	be not	be not	do not be	ylon, of whom you are afraid; be not afraid of him, says the 
 JER 49:19	command: drop "you"	know you	know	ot enter into Egypt’: and now know you for a certainty, 
@@ -3564,7 +3782,6 @@ JER 51:34	command: drop "you"	say you	say	 say you to him, ‘Thus says the L
 JER 52:17	thereof	the brass thereof	their brass	se of the Lord, and they took the brass thereof, and carried it away to 
 JER 52:18	wherein	wherewith	with which	, and all the brazen vessels, wherewith they ministered; 
 JER 52:31	numbers	four and twentieth	twenty-fourth	 in the twelfth month, on the four and twentieth  day of the month,  t
-JER 52:34	spelling	to day	today	 the king of Babylon from day to day, until the day when he d
 JOB 1:5	spelling	sin-offering	sin offering	ir number, and one calf for a sin-offering for their souls: for Job
 JOB 1:7	is come	are you come	have you come	aid to the devil, “From where are you come?” And the devil answered
 JOB 1:7	is come	am come	have come	swered the Lord, and said, “I am come from compassing the eart
@@ -3597,6 +3814,7 @@ JOB 5:27	command: drop "do you"	do you reflect	reflect	e are what we have heard:
 JOB 6:24	command: drop "you"	Teach you	Teach	 Teach you me, and I will be silent
 JOB 7:2	who for people	servant that fears	servant who fears	 Or as a servant that fears his master, and one who 
 JOB 7:8	who for people	him that sees	him who sees	 The eye of him that sees me shall not see me  ag
+JOB 7:9	if he command	if a man go	if a man goes	leared away from the sky: for if a man go down to the grave, he sh
 JOB 7:16	spelling	for ever	forever	 For I shall not live for ever, that I should patiently
 JOB 7:19	let not	nor let	and do not let	long do you not let me alone, nor let me go, until I shall swa
 JOB 9:5	verb + not	know it not	do not know it	out the mountains, and  men know it not: who overturns them in a
@@ -3649,6 +3867,7 @@ JOB 19:23	spelling	for ever	forever	 they were recorded in a book for ever,
 JOB 19:29	command: drop "do you"	Do you also beware	You also beware	 Do you also beware of deceit: for wrath wil
 JOB 20:2	neither -> nor	: neither	: nor	ose that you would answer thus: neither do you understand more t
 JOB 20:7	those who	they who	those who	 he shall utterly perish: and they who knew him shall say, ‘Whe
+JOB 20:12	if he command	evil be	evil is	data/subjunctives.tsv
 JOB 20:17	verb + not	Let him not	Do not let him	 Let him not see the milk of the past
 JOB 20:26	verb + not	burns not	does not burn	ess wait for him: a fire that burns not out shall consume him; a
 JOB 21:2	command: drop "you"	Hear you	Hear	 “Hear you, hear you my words, that
@@ -3692,6 +3911,7 @@ JOB 34:12	command: drop "you"	think you	do you think	 And think you that the Lor
 JOB 34:17	who for people	one that hates	one who hates	 Behold then the one that hates iniquities, and that des
 JOB 34:17	spelling	for ever	forever	t destroys the wicked, who is for ever just.  
 JOB 34:19	neither -> nor	, neither	, nor	 the face of an honourable man, neither knows how to give honour
+JOB 34:29	if he command	whether  it be	whether  it is	 face, and who shall see him? whether  it be done against a nation, 
 JOB 34:31	who for people	one that says	one who says	 For  there is one that says to the Mighty One, ‘I ha
 JOB 34:32	command: drop "do you"	do you show	show	I will see apart from myself: do you show me if I have done unrigh
 JOB 34:33	command: drop "you"	speak you	speak	and not I; and what you know, speak you.  
@@ -3726,6 +3946,7 @@ JOL 2:14	spelling	meat-offering	meat offering	a blessing behind him, even a meat
 JOL 2:14	spelling	drink-offering	drink offering	m, even a meat-offering and a drink-offering to the Lord your God?  
 JOL 2:26	spelling	for ever	forever	y people shall not be ashamed for ever.  
 JOL 2:27	spelling	for ever	forever	ople shall no more be ashamed for ever. 
+JOL 3:4	if he command	Lord come	Lord comes	data/subjunctives.tsv
 JOL 3:5	those who	they who	those who	 be as the Lord has said, and they who have glad tidings preach
 JOL 4:13	is come	is come	has come	 the sickles, for the vintage is come: go in, tread  the grap
 JOL 4:20	spelling	for ever	forever	 But Judea shall be inhabited for ever, and Jerusalem to all ge
@@ -3759,6 +3980,7 @@ JOS 5:15	wherein	whereon	on which	 off your feet, for the place whereon you now 
 JOS 6:3	command: drop "do you"	do you set	set	 And do you set the men of war round abo
 JOS 6:10	let not	nor let	and do not let	people, saying, “Cry not out, nor let anyone hear your voice, 
 JOS 6:10	verb + not	Cry not	Do not cry	ommanded the people, saying, “Cry not out, and do not let anyo
+JOS 6:10	if he command	himself declare	himself declares	data/subjunctives.tsv
 JOS 6:26	spelling	first-born	firstborn	y the foundation of it in his first-born, and he shall set up the
 JOS 6:26	spelling	first-born	firstborn	 the foundation in Abiram his first-born, and set up the gates of
 JOS 7:3	let not	Let not	Do not let	 to Joshua, and said to him, “Let not all the people go up, bu
@@ -3800,7 +4022,9 @@ JOS 14:9	spelling	for ever	forever	heritance and your children's for ever, becau
 JOS 17:1	spelling	first-born	firstborn	 Manasseh, (for he  was the first-born of Joseph,)  assigned 
 JOS 17:1	spelling	first-born	firstborn	h,)  assigned to Machir the first-born of Manasseh the father o
 JOS 17:15	if it be	If you be	If you are	 And Joshua said to them, “If you be a great people, go up to
+JOS 17:15	if he command	Ephraim be	Ephraim is	data/subjunctives.tsv
 JOS 18:6	command: drop "do you"	do you divide	divide	 And do you divide the land into seven part
+JOS 20:3	if he command	until he have	until he has	eath by the avenger of blood, until he have stood before the congreg
 JOS 20:9	who for people	every one who smites	everyone who smites	nger abiding among them, that every one who smites a soul unintentionally s
 JOS 21:40	those who	them who	those who	 according to the families of them who were left out of the tri
 JOS 21:42d	wherein	wherewith	with which	hua took the knives of stone, wherewith he circumcised the child
@@ -3808,6 +4032,7 @@ JOS 21:45	verb + not	failed not	did not fail	 There failed not one of the good t
 JOS 22:18	spelling	to-morrow	tomorrow	 this day from the Lord, that to-morrow there shall be wrath upo
 JOS 22:19	command: drop "you"	receive you	receive	nacle of the Lord dwells, and receive you an inheritance among us;
 JOS 22:19	neither -> nor	, neither	, nor	 not become apostates from God, neither do you apostatize from t
+JOS 22:19	if he command	possession be	possession is	data/subjunctives.tsv
 JOS 22:23	spelling	whole-burnt-offerings	whole burnt offerings	 offer upon it a sacrifice of whole-burnt-offerings, so as to offer upon it 
 JOS 22:23	spelling	peace-offering	peace offering	 offer upon it a sacrifice of peace-offering,—the Lord shall require 
 JOS 22:26	spelling	burnt-offerings	burnt offerings	 to build this altar, not for burnt-offerings, nor for meat-offerings;
@@ -3847,6 +4072,8 @@ LAM 3:25	those who	them who	those who	  Teth. The Lord is good to them who wait 
 LAM 3:30	who for people	him that smites	him who smites	 He will give  his cheek to him that smites him: he will be filled f
 LAM 3:31	spelling	for ever	forever	 For the Lord will not reject for ever.  
 LAM 3:47	is come	are come	have come	 Fear and wrath are come upon us, suspense and de
+LAM 3:50	if he command	until the Lord look	until the Lord looks	 until the Lord look down, and behold from he
+LAM 3:50	if he command	and behold	and beholds	data/subjunctives.tsv
 LAM 3:56	verb + not	close not	do not close	 You heard my voice: close not your ears to my supplica
 LAM 3:57	wherein	wherein	in which	w near to my help: in the day wherein I called upon you you sa
 LAM 3:62	those who	them who	those who	 the lips of them who rose up against me, and 
@@ -3872,9 +4099,14 @@ LEV 1:4	spelling	burnt-offering	burnt offering	y his hand on the head of the bur
 LEV 1:6	spelling	burnt-offering	burnt offering	 And having flayed the whole burnt-offering, they shall divide it by
 LEV 1:9	spelling	burnt-offering	burnt offering	put all on the altar: it is a burnt-offering, a sacrifice, a smell of
 LEV 1:10	spelling	whole-burnt-offerings	whole burnt offerings	the lambs, or of the kids for whole-burnt-offerings, he shall bring it a mal
+LEV 1:10	if he command	gift be	gift is	data/subjunctives.tsv
 LEV 1:13	spelling	burnt-offering	burnt offering	ut them on the altar: it is a burnt-offering, a sacrifice, a smell of
-LEV 1:14	spelling	burnt-offering	burnt offering	“‘And if he bring his gift, a burnt-offering to the Lord, of birds, t
+LEV 1:14	if he command	if he bring	if he brings	 “‘And if he bring his gift, a burnt-offeri
+LEV 1:14	spelling	burnt-offering	burnt offering	‘And if he brings his gift, a burnt-offering to the Lord, of birds, t
 LEV 1:17	spelling	burnt-offering	burnt offering	which is on the fire: it is a burnt-offering, a sacrifice, a sweet-sm
+LEV 2:1	if he command	if a soul bring	if a soul brings	 “And if a soul bring a gift, a sacrifice to t
+LEV 2:4	if he command	if he bring	if he brings	 “And if he bring as a gift a sacrifice ba
+LEV 2:5	if he command	gift be	gift is	data/subjunctives.tsv
 LEV 2:7	if it be	if your gift be	if your gift is	 “And if your gift be a sacrifice from the hea
 LEV 2:10	spelling	burnt-offerings	burnt offerings	 his sons, most holy from the burnt-offerings of the Lord.  
 LEV 2:13	verb + not	omit not	do not omit	 shall be seasoned with salt; omit not the salt of the covenant
@@ -3882,27 +4114,34 @@ LEV 2:16	spelling	burnt-offering	burnt offering	all its frankincense: it is a bu
 LEV 3:1	if it be	whether it be	whether it is	 should bring it of the oxen, whether it be male or whether it be fe
 LEV 3:1	if it be	whether it be	whether it is	e oxen, whether it be male or whether it be female, he shall bring i
 LEV 3:1	spelling	peace-offering	peace offering	 if his gift to the Lord be a peace-offering, if he should bring it o
+LEV 3:1	if he command	Lord be a	Lord is a	data/subjunctives.tsv
 LEV 3:2	spelling	burnt-offerings	burnt offerings	our the blood on the altar of burnt-offerings round about.  
 LEV 3:3	spelling	peace-offering	peace offering	 “And they shall bring of the peace-offering a burnt-sacrifice to the
 LEV 3:5	spelling	burnt-offering	burnt offering	ffer them on the altar on the burnt-offering, on the wood which is on
 LEV 3:5	spelling	burnt-offering	burnt offering	re upon the altar:  it is a burnt-offering, a smell of sweet savour
 LEV 3:6	if it be	if his gift be	if his gift is	 “And if his gift be of the sheep, a peace-of
 LEV 3:6	spelling	peace-offering	peace offering	f his gift is of the sheep, a peace-offering to the Lord, male or fem
+LEV 3:7	if he command	If he bring	If he brings	 “If he bring a lamb for his gift, he 
 LEV 3:9	spelling	peace-offering	peace offering	 “And he shall bring of the peace-offering a burnt-sacrifice to the
 LEV 3:11	spelling	burnt-offering	burnt offering	 sacrifice of sweet savour, a burnt-offering to the Lord.  
 LEV 3:12	if it be	if his offering be	if his offering is	 “And if his offering be of the goats, then shall
 LEV 3:14	spelling	burnt-offering	burnt offering	 “And he shall offer of it a burnt-offering to the Lord,  even the
 LEV 3:16	spelling	burnt-offering	burnt offering	it upon the altar:  it is a burnt-offering, a smell of sweet savour
+LEV 4:3	if he command	priest sin	priest sins	data/subjunctives.tsv
 LEV 4:7	spelling	whole-burnt-offerings	whole burnt offerings	t by the foot of the altar of whole-burnt-offerings, which is by the doors o
 LEV 4:8	spelling	sin-offering	sin offering	ll the fat of the calf of the sin-offering shall he take off from i
 LEV 4:10	spelling	peace-offering	peace offering	 the calf of the sacrifice of peace-offering, so shall the priest off
 LEV 4:10	spelling	burnt-offering	burnt offering	iest offer it on the altar of burnt-offering. 
+LEV 4:13	if he command	Israel trespass	Israel trespasses	data/subjunctives.tsv
 LEV 4:14	wherein	wherein	in which	 and the sin wherein they have sinned should 
 LEV 4:14	spelling	sin-offering	sin offering	mished calf of the herd for a sin-offering, and they shall bring it
 LEV 4:18	spelling	whole-burnt-offerings	whole burnt offerings	at the bottom of the altar of whole-burnt-offerings, which is by the door of
 LEV 4:20	spelling	sin-offering	sin offering	 as he did to the calf of the sin-offering, so shall it be done; an
 LEV 4:21	spelling	sin-offering	sin offering	nt the former calf: it is the sin-offering of the congregation.  
+LEV 4:22	if he command	ruler sin	ruler sins	data/subjunctives.tsv
+LEV 4:22	if he command	and break	and breaks	data/subjunctives.tsv
 LEV 4:23	wherein	wherein	in which	 and his trespass wherein he has sinned, be known 
+LEV 4:23	if he command	be known	is known	data/subjunctives.tsv
 LEV 4:24	spelling	whole-burnt-offerings	whole burnt offerings	 they kill the  victims for whole-burnt-offerings before the Lord; it is a
 LEV 4:24	spelling	sin-offering	sin offering	ings before the Lord; it is a sin-offering. 
 LEV 4:25	spelling	whole-burnt-offering	whole burnt offering	 on the horns of the altar of whole-burnt-offering; and he shall pour out a
@@ -3923,6 +4162,9 @@ LEV 4:34	spelling	whole-burnt-offering	whole burnt offering	by the bottom of the
 LEV 4:34	spelling	sin-offering	sin offering	hall take of the blood of the sin-offering with his finger, and sha
 LEV 4:35	spelling	whole-burnt-offering	whole burnt offering	all put it on the altar for a whole-burnt-offering to the Lord; and the pri
 LEV 4:35	spelling	peace-offering	peace offering	 the lamb of the sacrifice of peace-offering is taken away, and the p
+LEV 5:1	if he command	if a soul sin	if a soul sins	 “And if a soul sin, and hear the voice of s
+LEV 5:1	if he command	if he do	if he does	r has seen or been conscious, if he do not report it, he shall 
+LEV 5:1	if he command	and hear	and hears	data/subjunctives.tsv
 LEV 5:4	spelling	some one	someone	, and  so he should sin in some one of these things:— 
 LEV 5:5	wherein	wherein	in which	declare his sin in the things wherein he has sinned by that si
 LEV 5:6	spelling	sin-offering	sin offering	 or a kid of the goats, for a sin-offering; and the priest shall ma
@@ -3966,9 +4208,12 @@ LEV 7:13	spelling	peace-offering	peace offering	all offer his gifts, with the pe
 LEV 7:14	spelling	peace-offering	peace offering	 pours forth the blood of the peace-offering. 
 LEV 7:15	spelling	peace-offering	peace offering	flesh of the sacrifice of the peace-offering of praise shall be his, 
 LEV 7:16	if it be	if it be	if it is	 “And if it be a vow, or he offer his g
+LEV 7:16	if he command	he offer	he offers	data/subjunctives.tsv
+LEV 7:18	if he command	if he do	if he does	 And if he do at all eat of the flesh 
 LEV 7:19	who for people	one that is	one who is	 be consumed with fire; every one that is clean shall eat the fles
 LEV 7:19	who for people	every one who is	everyone who is	 shall be consumed with fire; every one who is clean shall eat the fles
 LEV 7:20	spelling	peace-offering	peace offering	flesh of the sacrifice of the peace-offering which is the Lord's, and
+LEV 7:20	if he command	uncleanness be	uncleanness is	data/subjunctives.tsv
 LEV 7:21	spelling	peace-offering	peace offering	flesh of the sacrifice of the peace-offering, which is the Lord's, th
 LEV 7:25	who for people	one that eats	one who eats	 “‘Every one that eats fat off the beasts, from
 LEV 7:25	who for people	Every one who eats	Everyone who eats	 “‘Every one who eats fat off the beasts, from
@@ -4038,21 +4283,55 @@ LEV 11:27	who for people	every one who touches	everyone who touches	 all four, i
 LEV 11:31	who for people	every one who touches	everyone who touches	tiles which are on the earth; every one who touches their carcases shall be 
 LEV 11:35	spelling	every thing	everything	 “‘And every thing on which there shall fal
 LEV 11:36	if it be	if the water be	if the water is	 Only  if the water be of fountains of water, 
+LEV 11:38	if he command	water be	water is	data/subjunctives.tsv
+LEV 11:38	if he command	bodies fall	bodies falls	data/subjunctives.tsv
+LEV 11:39	if he command	cattle die	cattle dies	data/subjunctives.tsv
 LEV 11:42	who for people	one that goes	one who goes	reeps on its belly, and every one that goes on four  feet continua
 LEV 11:42	who for people	every one who goes	everyone who goes	that creeps on its belly, and every one who goes on four  feet continua
+LEV 12:4	if he command	purification be	purification are	data/subjunctives.tsv
 LEV 12:6	spelling	whole-burnt-offering	whole burnt offering	ear old without blemish for a whole-burnt-offering, and a young pigeon or t
 LEV 12:6	spelling	sin-offering	sin offering	g pigeon or turtle-dove for a sin-offering to the door of the taber
 LEV 12:8	spelling	whole-burnt-offering	whole burnt offering	 two young pigeons, one for a whole-burnt-offering, and one for a sin-offer
 LEV 12:8	spelling	sin-offering	sin offering	burnt offering, and one for a sin-offering; and the priest shall ma
+LEV 13:3	if he command	spot be changed	spot is changed	data/subjunctives.tsv
+LEV 13:3	if he command	spot be below	spot is below	data/subjunctives.tsv
 LEV 13:4	who for people	him that has	him who has	n the priest shall separate  him that has the spot seven days; 
 LEV 13:4	if it be	if the spot be	if the spot is	 “But if the spot be clear and white in the s
+LEV 13:4	if he command	it be not	it is not	data/subjunctives.tsv
+LEV 13:4	if he command	hair have not	hair has not	data/subjunctives.tsv
+LEV 13:6	if he command	spot be dark	spot is dark	data/subjunctives.tsv
+LEV 13:6	if he command	spot have not	spot has not	data/subjunctives.tsv
+LEV 13:8	if he command	mark have	mark has	data/subjunctives.tsv
+LEV 13:9	if he command	if a man have	if a man has	 “And if a man have a plague of leprosy, the
+LEV 13:10	if he command	there be	there is	data/subjunctives.tsv
+LEV 13:16	if he command	flesh be	flesh is	data/subjunctives.tsv
 LEV 13:20	if it be	if the appearance be	if the appearance is	iest shall look, and, behold, if the appearance be beneath the skin, and it
+LEV 13:21	if he command	priest look	priest looks	data/subjunctives.tsv
+LEV 13:21	if he command	it be not	it is not	data/subjunctives.tsv
+LEV 13:21	if he command	it be dark-coloured	it is dark-coloured	data/subjunctives.tsv
+LEV 13:22	if he command	manifestly spread	manifestly spreads	data/subjunctives.tsv
 LEV 13:24	if it be	if the flesh be	if the flesh is	 “And if the flesh be in his skin  in a state
 LEV 13:27	if it be	if the spot be	if the spot is	n him on the seventh day; and if the spot be much spread in the skin,
+LEV 13:28	if he command	spot remain	spot remains	data/subjunctives.tsv
+LEV 13:28	if he command	and be not	and is not	data/subjunctives.tsv
+LEV 13:29	if he command	woman have	woman has	data/subjunctives.tsv
+LEV 13:30	if he command	it be beneath	it is beneath	data/subjunctives.tsv
+LEV 13:30	if he command	there be	there is	data/subjunctives.tsv
 LEV 13:31	who for people	him that has	him who has	 the priest shall set apart  him that has the plague of the scurf
+LEV 13:31	if he command	it be not	it is not	data/subjunctives.tsv
+LEV 13:32	if he command	scurf be	scurf is	data/subjunctives.tsv
+LEV 13:32	if he command	there be	there is	data/subjunctives.tsv
 LEV 13:35	if it be	if the scurf be	if the scurf is	 “But if the scurf be indeed spread in the ski
+LEV 13:36	if he command	scurf be	scurf is	data/subjunctives.tsv
+LEV 13:37	if he command	scurf remain	scurf remains	data/subjunctives.tsv
+LEV 13:43	if he command	plague be	plague is	data/subjunctives.tsv
+LEV 13:47	if he command	garment have	garment has	data/subjunctives.tsv
+LEV 13:49	if he command	plague be	plague is	data/subjunctives.tsv
 LEV 13:51	if it be	if the plague be	if the plague is	lague on the seventh day; and if the plague be spread in the garment, e
+LEV 13:53	if he command	plague be	plague is	data/subjunctives.tsv
+LEV 13:56	if he command	spot be	spot is	data/subjunctives.tsv
 LEV 13:57	wherein	wherein	in which	 leprosy bursting forth: that wherein is the plague shall be b
+LEV 13:58	if he command	plague depart	plague departs	data/subjunctives.tsv
 LEV 14:4	who for people	him that is	him who is	ions, and they shall take for him that is cleansed two clean live 
 LEV 14:7	who for people	him that was	him who was	all sprinkle seven times upon him that was cleansed of his leprosy,
 LEV 14:12	spelling	trespass-offering	trespass offering	one lamb, and offer him for a trespass-offering, and the cup of oil, and
@@ -4079,10 +4358,12 @@ LEV 14:31	who for people	him that is	him who is	atonement before the Lord for hi
 LEV 14:31	spelling	whole-burnt-offering	whole burnt offering	sin-offering, the other for a whole-burnt-offering with the meat-offering, 
 LEV 14:31	spelling	sin-offering	sin offering	 the one for a sin-offering, the other for a whole b
 LEV 14:31	spelling	meat-offering	meat offering	whole burnt offering with the meat-offering, and the priest shall ma
+LEV 14:48	if he command	plague be	plague is	data/subjunctives.tsv
 LEV 15:7	who for people	him that has	him who has	nd he who touches the skin of him that has the issue, shall wash hi
 LEV 15:8	who for people	one that is	one who is	as the issue should spit upon one that is clean,  that person sh
 LEV 15:10	who for people	one that touches	one who touches	 And every one that touches whatever shall have been
 LEV 15:10	who for people	every one who touches	everyone who touches	 And every one who touches whatever shall have been
+LEV 15:11	if he command	if he have	if he has	ho has the issue shall touch, if he have not rinsed his hands in 
 LEV 15:15	spelling	whole-burnt-offering	whole burnt offering	offering, and the other for a whole-burnt-offering; and the priest shall ma
 LEV 15:15	spelling	sin-offering	sin offering	st shall offer them one for a sin-offering, and the other for a who
 LEV 15:19	who for people	one that touches	one who touches	days in her separation; every one that touches her shall be unclean unt
@@ -4092,11 +4373,14 @@ LEV 15:20	spelling	every thing	everything	 And every thing on which she shall li
 LEV 15:22	who for people	one that touches	one who touches	 “‘And every one that touches any vessel on which she 
 LEV 15:22	who for people	every one who touches	everyone who touches	 “‘And every one who touches any vessel on which she 
 LEV 15:23	if it be	whether it be	whether it is	 And whether it be while she is on her bed,
+LEV 15:24	if he command	uncleanness be	uncleanness is	data/subjunctives.tsv
+LEV 15:25	if he command	if a woman have	if a woman has	 “‘And if a woman have an issue of blood many d
 LEV 15:26	wherein	whereon	on which	er separation, and every seat whereon she shall sit shall be u
 LEV 15:27	who for people	one that touches	one who touches	 Every one that touches it shall be unclean; and
 LEV 15:27	who for people	Every one who touches	Everyone who touches	 Every one who touches it shall be unclean; and
 LEV 15:30	spelling	whole-burnt-offering	whole burnt offering	offering, and the other for a whole-burnt-offering, and the priest shall ma
 LEV 15:30	spelling	sin-offering	sin offering	 priest shall offer one for a sin-offering, and the other for a who
+LEV 15:32	if he command	if one discharge	if one discharges	the man who has an issue, and if one discharge seed of copulation, so t
 LEV 16:3	spelling	whole-burnt-offering	whole burnt offering	ng, and  having a ram for a whole-burnt-offering. 
 LEV 16:3	spelling	sin-offering	sin offering	with a calf of the herd for a sin-offering, and  having a ram for
 LEV 16:5	spelling	whole-burnt-offering	whole burnt offering	-offering, and one lamb for a whole-burnt-offering.  
@@ -4116,9 +4400,13 @@ LEV 17:5	spelling	peace-offering	peace offering	hey shall sacrifice them as a pe
 LEV 17:8	spelling	whole-burnt-offering	whole burnt offering	ding among you, shall offer a whole-burnt-offering or a sacrifice, 
 LEV 17:14	who for people	one that eats	one who eats	all flesh is its blood: every one that eats it shall be destroyed.’ 
 LEV 17:14	who for people	every one who eats	everyone who eats	fe of all flesh is its blood: every one who eats it shall be destroyed.’ 
+LEV 17:16	if he command	if he do	if he does	 But if he do not wash his garments, a
+LEV 17:16	if he command	and do not bathe	and does not bathe	data/subjunctives.tsv
+LEV 18:5	if he command	if a man do	if a man does	judgments, and do them; which if a man do, he shall live in them: 
 LEV 18:25	those who	them who	those who	nd the land is aggrieved with them who dwell upon it.  
 LEV 19:5	spelling	peace-offering	peace offering	 “And if you will sacrifice a peace-offering to the Lord, you shall o
 LEV 19:13	neither -> nor	, neither	, nor	hall not injure your neighbour, neither do you rob  him, nor s
+LEV 19:20	if he command	if anyone lie	if anyone lies	 “And if anyone lie carnally with a woman, a
 LEV 19:21	spelling	trespass-offering	trespass offering	nacle of witness, a ram for a trespass-offering. 
 LEV 19:22	spelling	trespass-offering	trespass offering	t for him with the ram of the trespass-offering, before the Lord, for th
 LEV 19:26	verb + not	Eat not	Do not eat	 “Eat not on the mountains, nor sh
@@ -4129,6 +4417,8 @@ LEV 21:14	who for people	one that is	one who is	 But a widow, or one that is put
 LEV 21:20	who for people	one that has	one who has	alignant ulcer, or tetter, or one that has lost a testicle.  
 LEV 22:4	if it be	until he be	until he is	l not eat of the holy things, until he be cleansed; and he who tou
 LEV 22:5	wherein	whereby	by which	 or  who shall touch a man, whereby he shall defile him acco
+LEV 22:6	if he command	unless he bathe	unless he bathes	l not eat of the holy things, unless he bathe his body in water, 
+LEV 22:7	if he command	sun go	sun goes	data/subjunctives.tsv
 LEV 22:11	those who	they who	those who	e shall eat of his bread; and they who are born in his house, t
 LEV 22:18	spelling	whole-burnt-offerings	whole burnt offerings	hey may bring to the Lord for whole-burnt-offerings— 
 LEV 22:21	spelling	peace-offering	peace offering	nd whatever man shall offer a peace-offering to the Lord, discharging
@@ -4164,17 +4454,35 @@ LEV 25:10	who for people	all that inhabit	all who inhabit	im a release upon the 
 LEV 25:14	let not	let not	do not let	should buy of your neighbour, let not a man oppress his neighb
 LEV 25:17	let not	Let not	Do not let	 “Let not a man oppress his neighb
 LEV 25:18	command: drop "do you"	do you observe	observe	es, and all my judgments; and do you observe them, and you shall keep
+LEV 25:22	if he command	fruit come	fruit comes	data/subjunctives.tsv
+LEV 25:25	if he command	you be poor	you is poor	data/subjunctives.tsv
+LEV 25:25	if he command	him come	him comes	data/subjunctives.tsv
+LEV 25:26	if he command	if one have	if one has	 And if one have no near kinsman, and he 
+LEV 25:26	if he command	he prosper	he prospers	data/subjunctives.tsv
+LEV 25:26	if he command	he find	he finds	data/subjunctives.tsv
+LEV 25:28	if he command	hand have	hand has	data/subjunctives.tsv
 LEV 25:30	if it be	if it be	if it is	 And if it be not ransomed until there
 LEV 25:30	if it be	until there be	until there is	 And if it be not ransomed until there be completed of its time a 
+LEV 25:35	if he command	you become	you becomes	data/subjunctives.tsv
+LEV 25:35	if he command	he fail	he fails	data/subjunctives.tsv
+LEV 25:39	if he command	you be lowered	you is lowered	data/subjunctives.tsv
+LEV 25:39	if he command	and be sold	and is sold	data/subjunctives.tsv
 LEV 25:42	spelling	such an one	such a one	ght out of the land of Egypt; such an one shall not be sold as a 
 LEV 25:46	spelling	for ever	forever	 to you permanent possessions for ever: but of your brothers th
+LEV 25:47	if he command	you wax	you waxes	data/subjunctives.tsv
+LEV 25:47	if he command	distress be	distress is	data/subjunctives.tsv
+LEV 25:51	if he command	any have	any has	data/subjunctives.tsv
+LEV 25:52	if he command	time be	time is	data/subjunctives.tsv
+LEV 25:54	if he command	if he do	if he does	 “And if he do not pay his ransom accor
 LEV 26:17	those who	they who	those who	fall before your enemies, and they who hate you shall pursue yo
 LEV 26:35	verb + not	kept not	did not keep	 shall keep sabbaths which it kept not among your sabbaths, whe
 LEV 27:5	if it be	if it be	if it is	 And if it be from five years old to t
 LEV 27:7	if it be	if it be	if it is	ixty years  old and upward, if it be a male, his valuation sh
 LEV 27:8	if it be	if the man be	if the man is	 And if the man be too poor for the valuati
 LEV 27:9	if it be	if it be	if it is	 “‘And if it be from the cattle that are
+LEV 27:10	if he command	if he do	if he does	bad, or a bad for a good; and if he do at all change it, a beas
 LEV 27:11	if it be	if it be	if it is	 “‘And if it be any unclean beast, of wh
+LEV 27:20	if he command	if he do	if he does	 “‘And if he do not redeem the field, bu
 LEV 27:26	spelling	first-born	firstborn	 “‘And every first-born which shall be produced 
 LEV 27:27	verb + not	redeem it not	does not redeem it	nd it shall be his; and if he redeem it not, it shall be sold accord
 LJE 1:1	those who	them who	those who	epistle, which Jeremy sent to them who were to be led captives 
@@ -4197,6 +4505,7 @@ LJE 1:27	if it be	if they be	if they are	 move of themselves: neither, if they b
 LJE 1:27	neither -> nor	: neither	: nor	t, can they move of themselves: neither, if they are bowed down,
 LJE 1:29	verb + not	fear them not	do not fear them	y know that they are no gods: fear them not. 
 LJE 1:34	if it be	Whether it be	Whether it is	 Whether it be evil that one does to th
+LJE 1:35	if he command	though a man make	though a man makes	either give riches nor money: though a man make a vow to them, and keep 
 LJE 1:36	neither -> nor	, neither	, nor	hey can save no man from death, neither deliver the weak from th
 LJE 1:39	those who	they who	those who	 be hewn out of the mountain: they who worship them shall be co
 LJE 1:47	those who	them who	those who	y left lies and reproaches to them who come after. 
@@ -4248,6 +4557,7 @@ MIC 7:4	is come	are come	have come	 woe, your times of vengeance are come; now s
 MIC 7:5	verb + not	Trust not	Do not trust	 Trust not in friends, and confide 
 MIC 7:5	verb + not	confide not	do not confide	 Trust not in friends, and confide not in guides: beware of you
 MIC 7:8	verb + not	Rejoice not	Do not rejoice	 Rejoice not against me, my enemy; fo
+MIC 7:9	if he command	until he make	until he makes	se I have sinned against him, until he make good my cause: he also s
 MIC 7:13	those who	them who	those who	tterly desolate together with them who inhabit it, because of t
 NAM 1:5	who for people	all that dwell	all who dwell	sence,  even the world, and all that dwell in it.  
 NAM 1:7	those who	them who	those who	 The Lord is good to them who wait on him in the day o
@@ -4265,6 +4575,8 @@ NEH 1:7	did + verb	did command	commanded	 and the judgments, which you did comma
 NEH 1:8	did + verb	did charge	charged	y you, the word wherewith you did charge your servant Moses, sayi
 NEH 1:8	wherein	wherewith	with which	emember, I pray you, the word wherewith you charged your servant
 NEH 2:3	spelling	for ever	forever	 the king, “Let the king live for ever: why should not my count
+NEH 2:5	if he command	If  it seem	If  it seems	 And I said to the king, “If  it seem good to the king, and i
+NEH 2:7	if he command	If  it seem	If  it seems	 And I said to the king, “If  it seem good to the king, let h
 NEH 2:10	is come	was come	had come	s grievous to them that a man was come to seek good for the chi
 NEH 2:16	verb + not	knew not	did not know	 And the sentinels knew not why I went, nor what I w
 NEH 3:5	verb + not	applied not	did not apply	 their place; but the Adorim applied not their neck to their serv
@@ -4308,6 +4620,7 @@ NEH 9:28	did + verb	did deliver	delivered	eard  them from heaven, and did delive
 NEH 9:29	did + verb	did testify	testified	 And you did testify against them, to bring t
 NEH 9:29	verb + not	hearkened not	did not hearken	em back to your law: but they hearkened not, but sinned against your
 NEH 9:29	verb + not	heard not	did not hear	 and hardened their neck, and heard not.  
+NEH 9:29	if he command	if a man do	if a man does	nts and your judgments, which if a man do, he shall live in them; 
 NEH 9:30	did + verb	did bear	bore	 Yet you did bear long with them many year
 NEH 9:30	did + verb	did testify	testified	ong with them many years, and did testify to them by your Spirit b
 NEH 9:30	verb + not	hearkened not	did not hearken	nd of your prophets: but they hearkened not; so you gave them into t
@@ -4412,9 +4725,15 @@ NUM 4:47	numbers	five and twenty	twenty-five	 from five and twenty years old and
 NUM 4:48	those who	they who	those who	 And they who were numbered were eight
 NUM 5:2	who for people	every one who has	everyone who has	 of the camp every leper, and every one who has an issue of the reins, a
 NUM 5:2	who for people	every one who is	everyone who is	as an issue of the reins, and every one who is unclean from a dead body
+NUM 5:8	if he command	if a man have	if a man has	 “‘But if a man have no near kinsman, so as t
 NUM 5:8	spelling	trespass-offering	trespass offering	 for his trespass to him, the trespass-offering paid to the Lord shall b
 NUM 5:10	spelling	any thing	anything	and whatever man shall give  any thing to the priest, the gift
+NUM 5:13	if he command	there be no	there is no	data/subjunctives.tsv
+NUM 5:14	if he command	she be defiled	she is defiled	data/subjunctives.tsv
 NUM 5:27	if it be	if she be	if she is	 “‘And it shall come to pass, if she be defiled, and have altoge
+NUM 5:27	if he command	and have altogether	and has altogether	data/subjunctives.tsv
+NUM 5:28	if he command	if the woman have	if the woman has	 But if the woman have not been polluted, and b
+NUM 5:28	if he command	and be clean	and is clean	data/subjunctives.tsv
 NUM 5:29	wherein	wherein	in which	‘This is the law of jealousy, wherein a married woman should h
 NUM 6:5	if it be	until the days be	until the days are	shall not come upon his head, until the days be fulfilled which he vowed
 NUM 6:11	wherein	wherein	in which	onement for him in the things wherein he sinned respecting the
@@ -4502,12 +4821,14 @@ NUM 10:10	spelling	whole-burnt-offerings	whole burnt offerings	und with the trum
 NUM 10:10	spelling	peace-offerings	peace offerings	and at the sacrifices of your peace-offerings; and there shall be a me
 NUM 10:31	verb + not	Leave us not	Do not leave us	 And he said, “Leave us not, because you have been w
 NUM 10:34	who for people	all that hate	all who hate	our enemies be scattered: let all that hate you flee.”  
+NUM 11:20	if he command	flesh come	flesh comes	data/subjunctives.tsv
 NUM 11:26	those who	them who	those who	d these were of the number of them who were enrolled, but they 
 NUM 12:11	wherein	wherein	in which	upon us, for we were ignorant wherein we sinned. 
 NUM 12:12	verb + not	Let her not	Do not let her	 Let her not be as it were like death
 NUM 12:15	verb + not	moved not	did not move	mp seven days; and the people moved not forward till Miriam was 
 NUM 13:19	wherein	wherein	in which	 bad; and what the cities are wherein these dwell, whether the
 NUM 14:6	those who	them who	those who	ephunneh, of  the number of them who spied out the land, rent
+NUM 14:8	if he command	If the Lord choose	If the Lord chooses	 If the Lord choose us, he will bring us int
 NUM 14:9	verb + not	fear them not	do not fear them	 but the Lord  is among us: fear them not.”  
 NUM 14:9	is come	is departed	has departed	r the season  of prosperity is departed from them, but the Lord 
 NUM 14:23	who for people	children which are	children who are	e to their fathers; but their children which are with me here, as many as
@@ -4541,6 +4862,7 @@ NUM 15:24	spelling	drink-offering	drink offering	and its meat-offering and its d
 NUM 15:24	spelling	sin-offering	sin offering	nd one kid of the goats for a sin-offering.  
 NUM 15:25	spelling	burnt-offering	burnt offering	ey have brought their gift, a burnt-offering to the Lord for their tr
 NUM 15:27	spelling	sin-offering	sin offering	 she-goat of a year old for a sin-offering. 
+NUM 15:27	if he command	soul sin	soul sins	data/subjunctives.tsv
 NUM 15:30	spelling	any thing	anything	 or of the strangers shall do any thing with a presumptuous hand
 NUM 16:7	spelling	to-morrow	tomorrow	cense on them before the Lord to-morrow; and it shall come to pa
 NUM 16:15	command: drop "do you"	Do you take	Take	gnant, and said to the Lord, “Do you take no heed to their sacrifi
@@ -4573,6 +4895,7 @@ NUM 19:13	who for people	one that touches	one who touches	 Every one that touche
 NUM 19:13	who for people	Every one who touches	Everyone who touches	 Every one who touches the carcase of the perso
 NUM 19:14	who for people	one that goes	one who goes	f a man die in a house, every one that goes into the house, and all 
 NUM 19:14	who for people	every one who goes	everyone who goes	law; if a man die in a house, every one who goes into the house, and all 
+NUM 19:14	if he command	if a man die	if a man dies	 “And this  is the law; if a man die in a house, everyone who
 NUM 19:16	who for people	every one who shall	everyone who shall	 “And every one who shall touch a man slain by vio
 NUM 20:8	command: drop "you"	speak you	speak	u and Aaron your brother, and speak you to the rock before them,
 NUM 21:34	verb + not	Fear him not	Do not fear him	 And the Lord said to Moses, “Fear him not; for I have delivered hi
@@ -4587,6 +4910,7 @@ NUM 22:38	is come	am now come	have now come	aam said to Balak, “Behold, I am n
 NUM 23:6	spelling	whole-burnt-offerings	whole burnt offerings	nd moreover he stood over his whole-burnt-offerings, and all the princes of 
 NUM 23:8	verb + not	curses not	does not curse	How can I curse whom the Lord curses not? or how can I devote who
 NUM 23:8	verb + not	devotes not	does not devote	 or how can I devote whom God devotes not?  
+NUM 23:24	if he command	till he have	till he has	a lion; he shall not lie down till he have eaten the prey, and he s
 NUM 24:9	those who	they who	those who	 lion; who shall stir him up? they who bless you are blessed, a
 NUM 24:9	those who	they who	those who	ho bless you are blessed, and they who curse you are cursed.” 
 NUM 24:17	verb + not	draws not	does not draw	 not now; I bless him, but he draws not near: a star shall rise 
@@ -4601,7 +4925,12 @@ NUM 26:9	those who	they who	those who	f the congregation; these are they who ros
 NUM 26:11	verb + not	died not	did not die	 But the sons of Korah died not.   
 NUM 26:14	numbers	two and twenty	twenty-two	according to their numbering, two and twenty thousand and two hundred
 NUM 27:3	let not	Let not	Do not let	 own sin, and he had no sons. Let not the name of our father b
+NUM 27:8	if he command	If a man die	If a man dies	 ‘If a man die, and have no son, you sh
+NUM 27:8	if he command	and have	and has	data/subjunctives.tsv
+NUM 27:9	if he command	if he have	if he has	 And if he have no daughter, you shall g
+NUM 27:10	if he command	if he have	if he has	 And if he have no brothers, you shall g
 NUM 27:11	if it be	if there be	if there is	 And if there be no brothers of his fathe
+NUM 27:11	if he command	there is no	there are no	data/subjunctives.tsv
 NUM 27:14	verb + not	sanctified me not	did not sanctify me	 refused to sanctify me; you sanctified me not at the water before them
 NUM 28:2	spelling	burnt-offerings	burnt offerings	sts my gifts, my presents, my burnt-offerings for a sweet-smelling sav
 NUM 28:3	spelling	burnt-offerings	burnt offerings	ll say to them, These are the burnt-offerings, all that you shall brin
@@ -4705,8 +5034,10 @@ NUM 29:39	spelling	meat-offerings	meat offerings	ole burnt offerings, and your m
 NUM 29:39	spelling	drink-offerings	drink offerings	 your meat-offerings and your drink-offerings, and your peace-offering
 NUM 29:39	spelling	peace-offerings	peace offerings	our drink-offerings, and your peace-offerings.” 
 NUM 30:4	wherein	wherewith	with which	her vows and her obligations, wherewith she has bound her soul, 
+NUM 30:6	if he command	strictly forbid	strictly forbids	data/subjunctives.tsv
+NUM 30:7	if he command	vows be	vows are	data/subjunctives.tsv
+NUM 30:11	if he command	vow be	vow is	data/subjunctives.tsv
 NUM 30:15	if it be	if he be	if he is	 But if he be wholly silent at her fro
-NUM 30:15	spelling	to day	today	wholly silent at her from day to day, then shall he bind upon
 NUM 31:18	command: drop "you"	save you	save	not known the lying with man, save you them alive.  
 NUM 31:19	who for people	every one who has	everyone who has	the  great camp seven days; every one who has slain and who touches a 
 NUM 31:23	spelling	every thing	everything	 every thing that shall pass through 
@@ -4719,8 +5050,11 @@ NUM 33:4	spelling	first-born	firstborn	l that the Lord struck, every first-born 
 NUM 33:52	who for people	all that dwell	all who dwell	 And you shall destroy all that dwell in the land before your 
 NUM 35:11	who for people	every one who has	everyone who has	ge for the slayer to flee to, every one who has killed another unintenti
 NUM 35:17	wherein	whereby	by which	tone  thrown from his hand, whereby a man may die, and he  
+NUM 35:17	if he command	thus die	thus dies	data/subjunctives.tsv
 NUM 35:18	wherein	whereby	by which	rument of wood from his hand, whereby he may die, and he  thu
+NUM 35:18	if he command	thus die	thus dies	data/subjunctives.tsv
 NUM 35:20	spelling	any thing	anything	t him through enmity, or cast any thing upon him from an ambusca
+NUM 35:21	if he command	if he have	if he has	 or if he have smitten him with his han
 NUM 35:22	spelling	any thing	anything	, not through enmity, or cast any thing upon him, not from an am
 NUM 35:23	wherein	whereby	by which	  smite him with any stone, whereby a man may die, unawares,
 NUM 35:34	wherein	whereon	on which	you shall not defile the land whereon you dwell, on which I dw
@@ -4808,6 +5142,7 @@ PRO 11:20	those who	they who	those who	mination to the Lord: but all they who ar
 PRO 11:26	who for people	him that gives	him who gives	ut blessing be on the head of him that gives  it.   
 PRO 11:27	who for people	him that seeks	him who seeks	ks good favour: but  as for him that seeks after evil,  evil shal
 PRO 11:29	verb + not	deals not	does not deal	 He who deals not graciously with his own 
+PRO 11:31	if he command	scarcely be saved	scarcely is saved	data/subjunctives.tsv
 PRO 12:11	those who	they who	those who	 be satisfied with bread; but they who pursue vanities are void
 PRO 12:20	those who	they who	those who	f him that imagines evil; but they who love peace shall rejoice
 PRO 13:8	verb + not	endures not	does not endure	som of his life: but the poor endures not threatening.   
@@ -4837,6 +5172,7 @@ PRO 18:21	thereof	the fruits thereof	its fruits	d those who rule it shall eat th
 PRO 19:7	those who	them who	those who	derstanding will draw near to them who know it, and a sensible 
 PRO 19:7	who for people	Every one who hates	Everyone who hates	 Every one who hates  his poor brother shal
 PRO 19:18	be not	be not	do not be	r so he shall be hopeful; and be not exalted in your soul to 
+PRO 19:19	if he command	if he commit	if he commits	all be severely punished, and if he commit injury, he shall also lo
 PRO 19:21	spelling	for ever	forever	he counsel of the Lord abides for ever.   
 PRO 20:2	verb + not	differs not	does not differ	 The threat of a king differs not from the rage of a lion;
 PRO 20:9c	verb + not	Say not	Do not say	 Say not, “I will avenge myself o
@@ -4889,13 +5225,18 @@ PRO 24:28	neither -> nor	, neither	, nor	against your  fellow citizen, neither e
 PRO 24:29	verb + not	Say not	Do not say	 Say not, “As he has treated me, 
 PRO 24:29	wherein	wherein	in which	avenge myself on him for that wherein he has injured me.”   
 PRO 24:38	verb + not	know not	do not know	 comprehend, and the fourth I know not: 
+PRO 24:42	if he command	servant reign	servant reigns	data/subjunctives.tsv
+PRO 24:42	if he command	fool be	fool is	data/subjunctives.tsv
 PRO 24:50	verb + not	turns not	does not turn	an  all other beasts, which turns not away, nor fears  any  
 PRO 24:56	verb + not	Give not	Do not give	 Give not your wealth to women, no
 PRO 25:6	be not	Be not	Do not be	 Be not boastful in the presence
 PRO 25:8	verb + not	Get not	Do not get	 Get not suddenly into a quarrel,
+PRO 25:21	if he command	if he thirst	if he thirsts	 your enemy hunger, feed him; if he thirst, give him drink;  
+PRO 25:21	if he command	enemy hunger	enemy hungers	data/subjunctives.tsv
 PRO 26:4	verb + not	Answer not	Do not answer	 Answer not a fool according to his 
 PRO 26:8	who for people	one that gives	one who gives	p a stone in a sling, is like one that gives glory to a fool.  
 PRO 26:25	verb + not	consent not	do not consent	ntreat you with a loud voice, consent not: for there are seven abo
+PRO 26:25	if he command	enemy intreat	enemy intreats	data/subjunctives.tsv
 PRO 27:1	verb + not	Boast not	Do not boast	 Boast not of to-morrow; for you kn
 PRO 27:1	verb + not	know not	do not know	ast not of to-morrow; for you know not what the next day shall 
 PRO 27:1	spelling	to-morrow	tomorrow	 Do not boast of to-morrow; for you do not know wha
@@ -4911,6 +5252,8 @@ PRO 28:22	verb + not	knows not	does not know	n makes haste to be rich, and knows
 PRO 28:26	spelling	such an one	such a one	e who trusts to a bold heart, such an one is a fool: but he who wa
 PRO 29:7	verb + not	understands not	does not understand	for the poor: but the ungodly understands not knowledge; and the poor 
 PRO 29:9	verb + not	fears not	does not fear	ss man being angry laughs and fears not.   
+PRO 29:19	if he command	if he understand	if he understands	e reproved by words: for even if he understand, still he will not obey.
+PRO 29:24	if he command	uttered tell not	uttered does not tell	data/subjunctives.tsv
 PRO 31:18	verb + not	goes not	does not go	rking is good; and her candle goes not out all night.  
 PRO 31:26	verb + not	eats not	does not eat	ousehold are careful, and she eats not the bread of idleness. 
 PSA 2:12	those who	they who	those who	enly kindled, blessed are all they who trust in him. 
@@ -4953,8 +5296,7 @@ PSA 17:41	those who	them who	those who	re me; and you have destroyed them who ha
 PSA 17:44	verb + not	knew not	did not know	the Gentiles: a people whom I knew not served me,  
 PSA 17:49	those who	them who	those who	ou shall set me on high above them who rise up against me: you 
 PSA 17:51	spelling	for ever	forever	d his anointed, and his seed, for ever. 
-PSA 18:3	spelling	to day	today	 Day to day utters speech, and night
-PSA 18:3	spelling	to night	tonight	oday utters speech, and night to night proclaims knowledge.  
+PSA 18:3	spelling	to night	tonight	 day utters speech, and night to night proclaims knowledge.  
 PSA 18:5	is come	is gone	has gone	  Their voice is gone out into all the earth, 
 PSA 18:10	spelling	for ever	forever	of the Lord is pure, enduring for ever and ever: the judgments 
 PSA 18:13	command: drop "you"	purge you	purge	rstand  his transgressions? purge you me from my secret  sins
@@ -5107,7 +5449,8 @@ PSA 47:14	command: drop "you"	Mark you	Mark	 Mark you well her strength, and o
 PSA 47:15	spelling	for evermore	forevermore	nd ever: he will be our guide for evermore. 
 PSA 47:15	spelling	for ever	forever	 For this is our God for ever and ever: he will be our
 PSA 48:7	those who	They who	Those who	 They who trust in their strength,
-PSA 48:9	spelling	for ever	forever	of his soul, though he labour for ever,  
+PSA 48:9	if he command	though he labour	though he labours	f the redemption of his soul, though he labour for ever,  
+PSA 48:9	spelling	for ever	forever	f his soul, though he labours for ever,  
 PSA 48:12	spelling	for ever	forever	r sepulchres are their houses for ever,  even their tabernacl
 PSA 48:13	verb + not	understands not	does not understand	 And man being in honour, understands not: he is compared to the s
 PSA 48:17	verb + not	Fear not	Do not fear	 Fear not when a man is enriched, 
@@ -5133,6 +5476,7 @@ PSA 54:2	verb + not	disregard not	do not disregard	ten, O God, to my prayer; and
 PSA 54:19	those who	them who	those who	deliver my soul in peace from them who draw near to me: for the
 PSA 55:10	wherein	wherein	in which	ll be turned back, in the day wherein I shall call upon you; b
 PSA 56:1	verb + not	Destroy not	Do not destroy	 For the end. Destroy not: by David, for a memoria
+PSA 56:2	if he command	iniquity have	iniquity has	data/subjunctives.tsv
 PSA 56:4	those who	them who	those who	saved me; he gave to reproach them who trampled on me: God has 
 PSA 56:6	command: drop "you"	Be you	Be	 Be you exalted, O God, above th
 PSA 56:12	command: drop "you"	Be you	Be	 Be you exalted, O God, above th
@@ -5328,7 +5672,7 @@ PSA 91:14	those who	They who	Those who	 They who are planted in the house
 PSA 92:5	spelling	for ever	forever	s becomes your house, O Lord, for ever. 
 PSA 93:2	command: drop "you"	Be you	Be	 Be you exalted, you that judge 
 PSA 93:13	if it be	until a pit be	until a pit is	give him rest from evil days, until a pit be dug for the sinful one. 
-PSA 95:2	spelling	to day	today	oclaim his salvation from day to day.  
+PSA 93:15	if he command	righteousness return	righteousness returns	data/subjunctives.tsv
 PSA 96:7	who for people	all that worship	all who worship	 Let all that worship carved images be ashamed
 PSA 97:7	those who	they who	those who	fulness of it; the world, and they who dwell in it.  
 PSA 97:9	is come	is come	has come	 For he is come to judge the earth; he s
@@ -5463,12 +5807,15 @@ PSA 120:3	let not	let not	do not let	t not your foot be moved; and let not your 
 PSA 120:6	neither -> nor	, neither	, nor	 sun shall not burn you by day, neither the moon by night.   
 PSA 120:8	spelling	for ever	forever	out, from henceforth and even for ever. 
 PSA 121:6	those who	them who	those who	 let there be prosperity to them who love you.  
+PSA 122:2	if he command	until he have	until he has	irected to the Lord our God, until he have mercy upon us.   
 PSA 122:4	those who	them who	those who	  let the reproach  be to them who are at ease, and contemp
 PSA 124:1	those who	They who	Those who	 A Song of Degrees.    They who trust in the Lord  shal
 PSA 124:2	spelling	for ever	forever	ple, from henceforth and even for ever.   
 PSA 124:5	those who	them who	those who	 But them who turn aside to crooked wa
 PSA 125:5	those who	They who	Those who	 They who sow in tears shall reap 
 PSA 126:1	those who	they who	those who	ept the Lord build the house, they who build labour in vain: ex
+PSA 126:1	if he command	Except the Lord build	Except the Lord builds	 A Song of Degrees.    Except the Lord build the house, those who bui
+PSA 126:1	if he command	except the Lord keep	except the Lord keeps	ose who build labour in vain: except the Lord keep the city, the watchman w
 PSA 127:1	those who	they who	those who	 Degrees.    Blessed are all they who fear the Lord; who walk 
 PSA 128:2	verb + not	prevailed not	did not prevail	e from my youth: and yet they prevailed not against me.  
 PSA 128:5	who for people	all that hate	all who hate	 Let all that hate Zion be put to shame and
@@ -5561,6 +5908,7 @@ RUT 2:11	verb + not	knew not	did not know	and came to a people whom you knew not
 RUT 2:16	command: drop "do you"	do you by	by	 And do you by all means carry it for h
 RUT 3:3	command: drop "do you"	do you wash	wash	 But do you wash, and anoint yourself, an
 RUT 3:10	verb + not	follow not	do not follow	 than the former, in that you follow not after young men, whether
+RUT 3:10	if he command	any be	any is	data/subjunctives.tsv
 RUT 3:14	verb + not	Let it not	Do not let it	is neighbour; and Boaz said, “Let it not be known that a woman ca
 RUT 3:17	verb + not	Go not	Do not go	f barley, for he said to me, ‘Go not empty to your mother-in-
 RUT 3:18	if it be	until the matter be	until the matter is	ut; for the man will not rest until the matter be accomplished this day.” 
@@ -5589,6 +5937,7 @@ SIR 2:16	those who	they who	those who	h is wellpleasing to him; and they who lov
 SIR 2:17	those who	They who	Those who	 They who fear the Lord will prepa
 SIR 3:10	verb + not	Glory not	Do not glory	 Glory not in the dishonour of your
 SIR 3:13	verb + not	despise him not	do not despise him	, have patience with him; and despise him not when you are in your ful
+SIR 3:13	if he command	understanding fail	understanding fails	data/subjunctives.tsv
 SIR 3:17	who for people	him that is	him who is	s; so shall you be beloved of him that is approved.  
 SIR 3:21	verb + not	Seek not	Do not seek	 Seek not out the things that are 
 SIR 3:21	neither -> nor	, neither	, nor	ings that are too hard for you, neither search the things that a
@@ -5604,12 +5953,15 @@ SIR 4:4	verb + not	Reject not	Do not reject	 Reject not the supplication of the
 SIR 4:4	neither -> nor	; neither	; nor	 supplication of the afflicted; neither turn away your face from
 SIR 4:5	verb + not	Turn not	Do not turn	 Turn not away your eye from the n
 SIR 4:6	who for people	him that made	him who made	 his prayer shall be heard of him that made him.   
+SIR 4:6	if he command	if he curse	if he curses	 for if he curse you in the bitterness of
 SIR 4:8	verb + not	Let it not	Do not let it	 Let it not grieve you to bow down y
 SIR 4:9	be not	be not	do not be	he hand of the oppressor; and be not fainthearted when you si
 SIR 4:11	those who	them who	those who	er children, and lays hold of them who seek her.  
 SIR 4:12	those who	they who	those who	who loves her loves life; and they who seek to her early shall 
 SIR 4:14	those who	They who	Those who	 They who serve her shall minister
 SIR 4:14	those who	them who	those who	minister to the Holy One: and them who love her the Lord does l
+SIR 4:16	if he command	If a man commit	If a man commits	 If a man commit himself to her, he shall
+SIR 4:19	if he command	if he go	if he goes	 But if he go wrong, she will forsake 
 SIR 4:20	be not	be not	do not be	nity, and beware of evil; and be not ashamed when it concerns
 SIR 4:22	let not	let not	do not let	person against your soul, and let not the reverence of any man
 SIR 4:23	verb + not	refrain not	do not refrain	 And refrain not to speak, when there is 
@@ -5627,7 +5979,6 @@ SIR 5:3	verb + not	say not	do not say	 and say not, “Who shall control me f
 SIR 5:4	verb + not	Say not	Do not say	 Say not, “I have sinned, and wha
 SIR 5:5	be not	be not	do not be	 Concerning propitiation, be not without fear to add sin 
 SIR 5:6	verb + not	say not	do not say	 and say not, “His mercy is great; he
-SIR 5:7	spelling	to day	today	ord, and put not off from day to day: for suddenly shall the 
 SIR 5:8	verb + not	Set not	Do not set	 Set not your heart upon goods un
 SIR 5:9	verb + not	Winnow not	Do not winnow	 Winnow not with every wind, and go 
 SIR 5:9	verb + not	go not	do not go	nnow not with every wind, and go not into every way: for so d
@@ -5756,17 +6107,26 @@ SIR 11:29	verb + not	Bring not	Do not bring	 Bring not every man into your hous
 SIR 12:3	who for people	him that is	him who is	 There can no good come to him that is always occupied in evil,
 SIR 12:3	who for people	him that gives	him who gives	ways occupied in evil, nor to him that gives no alms.  
 SIR 12:5	who for people	him that is	him who is	 Do well to him that is lowly, but give not to t
+SIR 12:11	if he command	Though he humble	Though he humbles	 Though he humble himself, and go crouchin
+SIR 12:11	if he command	and go	and goes	data/subjunctives.tsv
 SIR 12:12	let not	neither let	and do not let	u, he stand up in your place; neither let him sit at your right ha
 SIR 12:12	verb + not	Set him not	Do not set him	 Set him not by you, lest, when he ha
 SIR 12:14	who for people	one that goes	one who goes	 So one that goes to a sinner, and is defi
+SIR 12:16	if he command	if he find	if he finds	 will weep with his eyes, but if he find opportunity, he will not
+SIR 12:17	if he command	though he pretend	though he pretends	all find him there first; and though he pretend to help you, yet shall h
+SIR 12:17	if he command	adversity come	adversity comes	data/subjunctives.tsv
 SIR 13:2	verb + not	Burden not	Do not burden	 Burden not yourself above your powe
 SIR 13:2	who for people	one that is	one who is	; and have no fellowship with one that is mightier and richer than
 SIR 13:2	if it be	if the one be	if the one is	the earthen pot together? for if the one be smitten against the othe
 SIR 13:4	if it be	If you be	If you are	 If you be for his profit, he will 
 SIR 13:5	spelling	any thing	anything	 If you have any thing, he will live with you: 
+SIR 13:6	if he command	If he have	If he has	 If he have need of you, he will dec
+SIR 13:7	if he command	until he have	until he has	 will shame you by his meats, until he have drawn you dry twice or t
 SIR 13:9	if it be	If you be	If you are	 If you be invited of a mighty man,
 SIR 13:10	verb + not	stand not	do not stand	on him, lest you be put back; stand not far off, lest you be for
 SIR 13:22	is come	is fallen	has fallen	 When a rich man is fallen, he has many helpers: he
+SIR 13:23	if he command	if he stumble	if he stumbles	y, “What fellow is this?” and if he stumble, they will help to overt
+SIR 13:23	if he command	man speak	man speaks	data/subjunctives.tsv
 SIR 13:24	who for people	him that has	him who has	 Riches are good to him that has no sin, and poverty is e
 SIR 13:25	if it be	whether it be	whether it is	 man changes his countenance, whether it be for good or evil.  
 SIR 14:2	is come	is not fallen	has not fallen	as not condemned him, and who is not fallen from his hope  in the L
@@ -5783,6 +6143,7 @@ SIR 15:20	neither -> nor	, neither	, nor	ommanded no man to do wickedly, neither
 SIR 16:1	verb + not	Desire not	Do not desire	 Desire not a multitude of unprofita
 SIR 16:1	neither -> nor	, neither	, nor	itude of unprofitable children, neither delight in ungodly sons.
 SIR 16:2	verb + not	rejoice not	do not rejoice	 Though they multiply, rejoice not in them, except the fear
+SIR 16:2	if he command	Lord be	Lord is	data/subjunctives.tsv
 SIR 16:3	verb + not	Trust not	Do not trust	 Trust not you in their life, neith
 SIR 16:3	those who	them who	those who	ithout children, than to have them who are ungodly.  
 SIR 16:3	who for people	one that is	one who is	 respect their multitude: for one that is just is better than a th
@@ -5790,6 +6151,7 @@ SIR 16:3	neither -> nor	, neither	, nor	Do not trust you in their life, neither 
 SIR 16:4	who for people	one that has	one who has	 For by one that has understanding shall the 
 SIR 16:9	verb + not	pitied not	did not pity	 He pitied not the people of perdition,
 SIR 16:11	if it be	if there be	if there is	 And if there be one stiffnecked among th
+SIR 16:11	if he command	if he escape	if he escapes	mong the people, it is marvel if he escape unpunished: for mercy an
 SIR 16:17	verb + not	Say not	Do not say	 Say not you, “I will hide myself
 SIR 16:26	thereof	the parts thereof	their parts	time he made them he disposed the parts thereof.  
 SIR 16:27	spelling	for ever	forever	 He garnished his works for ever, and the chief of them t
@@ -5815,13 +6177,17 @@ SIR 18:32	neither -> nor	, neither	, nor	ke pleasure in much good cheer, neither
 SIR 18:32	thereof	the expence thereof	its expence	ch good cheer, nor be tied to the expence thereof.  
 SIR 18:33	be not	Be not	Do not be	 Be not made a beggar by banquet
 SIR 19:8	if it be	Whether it be	Whether it is	 Whether it be to friend or foe, talk n
+SIR 19:13	if he command	if he have	if he has	ay be he has not done it: and if he have done it, that he do it n
+SIR 19:14	if he command	if he have	if he has	ay be he has not it said: and if he have, that he speak it not ag
 SIR 19:15	verb + not	believe not	do not believe	ny times it is a slander, and believe not every tale.  
 SIR 19:22	neither -> nor	, neither	, nor	ge of wickedness is not wisdom, neither at any time the counsel 
 SIR 19:24	who for people	one that has	one who has	and fears God, is better than one that has much wisdom, and transgr
 SIR 19:25	who for people	one that turns	one who turns	 same is unjust; and there is one that turns aside to make judgment a
 SIR 19:27	verb + not	heard not	did not hear	ntenance, and making as if he heard not: where he is not known, 
+SIR 19:28	if he command	he be hindered	he is hindered	data/subjunctives.tsv
 SIR 19:29	who for people	one that has	one who has	may be known by his look, and one that has understanding by his cou
 SIR 20:5	who for people	one that keeps	one who keeps	 There is one that keeps silence, and is found wi
+SIR 20:7	if he command	till he see	till he sees	wise man will hold his tongue till he see opportunity: but a babbl
 SIR 20:14	neither -> nor	; neither	; nor	o you no good when you have it; neither yet of the envious for h
 SIR 20:15	spelling	to-morrow	tomorrow	 a crier; today he lends, and to-morrow will he ask it again: su
 SIR 20:15	spelling	such an one	such a one	omorrow will he ask it again: such an one is to be hated of God an
@@ -5830,12 +6196,14 @@ SIR 21:2	thereof	the teeth thereof	its teeth	oo near it, it will bite you: the t
 SIR 21:3	wherein	whereof	of which	a two edged sword, the wounds whereof cannot be healed.   
 SIR 21:10	thereof	the end thereof	its end	ade plain with stones, but at the end thereof is the pit of hell.   
 SIR 21:11	thereof	the understanding thereof	its understanding	eeps the law of the Lord gets the understanding thereof: and the perfection of t
+SIR 21:15	if he command	man hear	man hears	data/subjunctives.tsv
 SIR 22:12	who for people	him that is	him who is	 Seven days do men mourn for him that is dead; but for a fool and
 SIR 22:13	verb + not	Talk not	Do not talk	 Talk not much with a fool, and go
 SIR 22:13	who for people	him that has	him who has	ch with a fool, and go not to him that has no understanding: beware
 SIR 22:21	verb + not	despair not	do not despair	w a sword at your friend, yet despair not: for there may be a retu
 SIR 22:26	who for people	one that hears	one who hears	il happen to me by him, every one that hears it will beware of him. 
 SIR 22:26	who for people	every one who hears	everyone who hears	any evil happen to me by him, every one who hears it will beware of him. 
+SIR 22:26	if he command	evil happen	evil happens	data/subjunctives.tsv
 SIR 22:27	verb + not	fall not	do not fall	f wisdom upon my lips, that I fall not suddenly by them, and th
 SIR 23:2	verb + not	spare me not	do not spare me	sdom over my heart? that they spare me not for my ignorances, and i
 SIR 23:4	verb + not	give me not	do not give me	d, Father and God of my life, give me not a proud look.  
@@ -5845,9 +6213,11 @@ SIR 23:9	verb + not	Accustom not	Do not accustom	 Accustom not your mouth to swe
 SIR 23:9	neither -> nor	; neither	; nor	ccustom your mouth to swearing; neither use yourself to the nami
 SIR 23:10	who for people	servant that is	servant who is	 For as a servant that is continually beaten shall
 SIR 23:11	verb + not	acknowledge not	does not acknowledge	 shall be upon him: and if he acknowledge not his sin, he makes a doub
+SIR 23:11	if he command	if he swear	if he swears	e makes a double offence: and if he swear in vain, he shall not be
 SIR 23:13	verb + not	Use not	Do not use	 Use not your mouth to intemperat
 SIR 23:14	be not	Be not	Do not be	when you sit among great men. Be not forgetful before them, a
 SIR 23:16	if it be	till it be	till it is	re, it will never be quenched till it be consumed: a fornicator i
+SIR 23:17	if he command	till he die	till he dies	monger, he will not leave off till he die.  
 SIR 23:19	verb + not	knows not	does not know	ly fears the eyes of men, and knows not that the eyes of the Lor
 SIR 23:21	verb + not	suspects not	does not suspect	ets of the city, and where he suspects not he shall be taken.   
 SIR 23:27	those who	they who	those who	 And they who remain shall know that t
@@ -5863,17 +6233,25 @@ SIR 25:11	wherein	whereto	to which	llumination: he who holds it, whereto shall h
 SIR 25:14	those who	them who	those who	tion, but the affliction from them who hate me: and any revenge
 SIR 25:21	verb + not	Stumble not	Do not stumble	 Stumble not at the beauty of a woman
 SIR 25:21	verb + not	desire her not	do not desire her	at the beauty of a woman, and desire her not for pleasure.  
+SIR 25:22	if he command	if she maintain	if she maintains	 A woman, if she maintain her husband, is full of 
 SIR 25:25	neither -> nor	; neither	; nor	 Give the water no passage; neither a wicked woman liberty t
+SIR 25:26	if he command	If she go	If she goes	 If she go not as you would have he
+SIR 25:26	if he command	she goes not	she does not go	data/subjunctives.tsv
 SIR 26:3	those who	them who	those who	ll be given in the portion of them who fear the Lord.  
 SIR 26:4	if it be	Whether a man be	Whether a man is	 Whether a man be rich or poor, if he have
+SIR 26:4	if he command	if he have	if he has	hether a man is rich or poor, if he have a good heart toward the 
 SIR 26:10	if it be	If your daughter be	If your daughter is	 If your daughter be shameless, keep her in s
 SIR 26:11	verb + not	marvel not	do not marvel	tch over an impudent eye: and marvel not if she trespass against 
+SIR 26:11	if he command	if she trespass	if she trespasses	pudent eye: and do not marvel if she trespass against you.  
 SIR 26:28	spelling	such an one	such a one	ess to sin; the Lord prepares such an one for the sword.   
+SIR 27:3	if he command	Unless a man hold	Unless a man holds	 Unless a man hold himself diligently in th
+SIR 27:6	if he command	tree have	tree has	data/subjunctives.tsv
 SIR 27:9	those who	them who	those who	like; so will truth return to them who practise in her.  
 SIR 27:10	those who	them who	those who	wait for the prey; so sin for them who work iniquity.   
 SIR 27:12	if it be	If you be	If you are	 If you be among the indiscreet, ob
 SIR 27:14	who for people	him that swears	him who swears	 The talk of him that swears much makes the hair stan
 SIR 27:29	those who	They who	Those who	 They who rejoice at the fall of t
+SIR 28:5	if he command	flesh nourish	flesh nourishes	data/subjunctives.tsv
 SIR 28:9	those who	them who	those who	iends, and makes debate among them who be at peace.  
 SIR 28:19	thereof	the venom thereof	its venom	t, and has not passed through the venom thereof, who has not drawn the y
 SIR 28:19	thereof	the yoke thereof	its yoke	om thereof, who has not drawn the yoke thereof, nor has been bound in h
@@ -5884,11 +6262,13 @@ SIR 28:22	those who	them who	those who	 It shall not have rule over them who fea
 SIR 28:22	thereof	the flame thereof	its flame	nor shall they be burned with the flame thereof.  
 SIR 28:26	verb + not	slide not	do not slide	 Beware you slide not by it, lest you fall bef
 SIR 29:2	command: drop "you"	pay you	pay	bour in time of his need, and pay you your neighbour again in 
+SIR 29:6	if he command	If he prevail	If he prevails	 If he prevail, he shall hardly receive
 SIR 29:8	verb + not	delay not	do not delay	ith a man in poor estate, and delay not to show him mercy.  
 SIR 29:9	verb + not	turn him not	do not turn him	r the commandment's sake, and turn him not away because of his pove
 SIR 29:10	verb + not	let it not	do not let it	 brother and your friend, and let it not rust under a stone to be
 SIR 29:15	verb + not	Forget not	Do not forget	 Forget not the friendship of your s
 SIR 30:4	who for people	him that is	him who is	d: for he has left one behind him that is like himself.  
+SIR 30:4	if he command	father die	father dies	data/subjunctives.tsv
 SIR 30:6	who for people	one that shall	one who shall	nger against his enemies, and one that shall repay kindness to his fr
 SIR 30:10	verb + not	Laugh not	Do not laugh	 Laugh not with him, lest you have 
 SIR 30:11	verb + not	Give him not	Do not give him	 Give him not liberty in youth.  
@@ -5900,14 +6280,21 @@ SIR 30:28	verb + not	give not	do not give	 over you while you live, and give not
 SIR 30:29	verb + not	give not	do not give	 live and have breath in you, give not yourself over to any.  
 SIR 30:31	verb + not	leave not	do not leave	 to yourself the preeminence; leave not a stain in your honour. 
 SIR 30:37	if it be	if he be	if he is	m to work, as is fit for him: if he be not obedient, put on mor
+SIR 30:40	if he command	he run	he runs	data/subjunctives.tsv
 SIR 31:6	if it be	If they be	If they are	 If they be not sent from the most H
 SIR 31:15	who for people	him that fears	him who fears	 Blessed is the soul of him that fears the Lord: to whom does h
 SIR 31:16	those who	them who	those who	the eyes of the Lord are upon them who love him, he is their mi
 SIR 31:20	who for people	one that kills	one who kills	the goods of the poor does as one that kills the son before his fathe
 SIR 31:21	thereof	thereof	of it	eir life: he who defrauds him thereof is a man of blood.  
+SIR 31:25	if he command	if he touch	if he touches	 the touching of a dead body, if he touch it again, what avails hi
 SIR 32:6	thereof	thereof	of it	tar fat, and the sweet savour thereof  is before the most Hi
 SIR 32:7	thereof	the memorial thereof	its memorial	a just man is acceptable, and the memorial thereof shall never be forgotten
 SIR 32:8	verb + not	diminish not	do not diminish	s honour with a good eye, and diminish not the firstfruits of your 
+SIR 32:17	if he command	till it come	till it comes	umble pierces the clouds: and till it come near, he will not be com
+SIR 32:18	if he command	till he have	till he has	ighty be patient toward them, till he have smitten in sunder the lo
+SIR 32:18	if he command	till he have	till he has	yed vengeance to the heathen; till he have taken away the multitude
+SIR 32:19	if he command	till he have	till he has	 till he have rendered to every man ac
+SIR 32:19	if he command	till he have	till he has	n according to their devices; till he have judged the cause of his 
 SIR 33:9	who for people	him that escapes	him who escapes	 Let him that escapes be consumed by the rage 
 SIR 34:1	thereof	the care thereof	its care	iches consumes the flesh, and the care thereof drives away sleep.  
 SIR 34:7	those who	them who	those who	 It is a stumblingblock to them who sacrifice to it, and eve
@@ -5921,6 +6308,7 @@ SIR 34:22	verb + not	despise me not	do not despise me	 My son, hear me, and desp
 SIR 34:24	who for people	him that is	him who is	 But against him that is a niggard of his meat th
 SIR 34:25	verb + not	Show not	Do not show	 Show not your valiantness in wine
 SIR 34:27	if it be	if it be	if it is	 is as good as life to a man, if it be drunk moderately: what l
+SIR 34:30	if he command	till he offend	till he offends	 increases the rage of a fool till he offend: it diminishes strength,
 SIR 34:31	verb + not	Rebuke not	Do not rebuke	 Rebuke not your neighbour at the wi
 SIR 34:31	verb + not	despise him not	do not despise him	ur neighbour at the wine, and despise him not in his mirth: give him n
 SIR 34:31	verb + not	press not	do not press	 him no despiteful words, and press not upon him with urging him
@@ -5964,6 +6352,8 @@ SIR 38:21	verb + not	Forget him not	Do not forget him	 Forget him not, for there
 SIR 38:22	spelling	to day	today	 be so; yesterday for me, and to day for you.  
 SIR 38:23	is come	is departed	has departed	orted for him when his spirit is departed from him.   
 SIR 38:27	those who	they who	those who	at labours night and day: and they who cut and grave seals, and
+SIR 39:11	if he command	If he die	If he dies	 If he die, he shall leave a greate
+SIR 39:11	if he command	if he live	if he lives	ter name than a thousand: and if he live, he shall increase it. 
 SIR 39:14	command: drop "you"	give you	give	 and give you a sweet savour as franki
 SIR 39:28	who for people	him that made	him who made	rce, and appease the wrath of him that made them.  
 SIR 39:31	is come	is come	has come	 need is; and when their time is come, they shall not go beyon
@@ -6023,6 +6413,7 @@ SIR 47:20	did + verb, and verb	pollute	polluted	 your honour, and pollute your s
 SIR 47:22	who for people	him that loves	him who loves	of his elect, and the seed of him that loves him he will not take awa
 SIR 47:23	who for people	one that had	one who had	oolishness of the people, and one that had no understanding, who tu
 SIR 48:5	did + verb	did raise	raised	 Who did raise up a dead man from death
+SIR 48:10	if he command	it brake	it broke	data/subjunctives.tsv
 SIR 48:11	those who	they who	those who	 Blessed are they who saw you, and slept in lo
 SIR 48:12	neither -> nor	, neither	, nor	th the presence of any prince, neither could any bring him into
 SIR 48:12	spelling	whilst	while	s was filled with his spirit: whilst he lived, he was not mov
@@ -6038,6 +6429,7 @@ SIR 50:22	spelling	every where	everywhere	ich only does wondrous things every wh
 SIR 50:23	spelling	for ever	forever	 may be in our days in Israel for ever:  
 SIR 50:26	those who	they who	those who	 they who sit upon the mountain of
 SIR 50:26	those who	they who	those who	 the mountain of Samaria, and they who dwell among the Philisti
+SIR 50:29	if he command	if he do	if he does	 For if he do them, he shall be strong
 SIR 51:1	do + verb	I do give	I give	praise you, O God my Saviour: I do give praise to your name:  
 SIR 51:3	those who	them who	those who	 your name, from the teeth of them who were ready to devour me,
 SIR 51:4	verb + not	kindled not	did not kindle	the midst of the fire which I kindled not;  
@@ -6047,23 +6439,27 @@ SNG 1:6	verb + not	Look not	Do not look	 Look not upon me, because I am da
 SNG 1:7	who for people	one that is	one who is	est at noon, lest I become as one that is veiled by the flocks of 
 SNG 1:8	command: drop "you"	go you	go	lf, you fair one among women, go you forth by the footsteps o
 SNG 1:8	verb + not	know not	do not know	 If you know not yourself, you fair one a
+SNG 2:7	if he command	until he please	until he pleases	not rouse or wake  my love, until he please.   
 SNG 2:11	is come	is gone	has gone	 the winter is past, the rain is gone, it has departed.  
 SNG 2:17	command: drop "you"	be you	be	ows depart, turn, my kinsman, be you like to a roe or young h
+SNG 2:17	if he command	day dawn	day dawns	data/subjunctives.tsv
 SNG 3:1	verb + not	found him not	did not find him	soul loves: I sought him, but found him not; I called him, but he he
 SNG 3:2	verb + not	found him not	did not find him	ul loves: I sought him, but I found him not.   
 SNG 3:5	verb + not	rouse not	do not rouse	irtues of the field, that you rouse not nor awake  my love, un
+SNG 3:5	if he command	until he please	until he pleases	t rouse nor awake  my love, until he please.   
 SNG 3:11	wherein	wherewith	with which	 king Solomon, with the crown wherewith his mother crowned him, 
+SNG 4:6	if he command	day dawn	day dawns	data/subjunctives.tsv
 SNG 5:6	verb + not	found him not	did not find him	his speech: I sought him, but found him not; I called him, but he an
 SNG 5:6	verb + not	answered me not	did not answer me	him not; I called him, but he answered me not.   
 SNG 5:6	is come	was gone	had gone	ned to my kinsman; my kinsman was gone: my soul failed at his s
 SNG 6:2	is come	is gone	has gone	 My kinsman is gone down to his garden, to t
 SNG 8:4	verb + not	stir not	do not stir	irtues of the field, that you stir not up, nor awake  my love
+SNG 8:4	if he command	until he please	until he pleases	tir up, nor awake  my love, until he please.   
 SNG 8:6	thereof	the flames thereof	its flames	s are shafts of fire,  even the flames thereof.  
 SNG 8:8	wherein	wherein	in which	do for our sister, in the day wherein she shall be spoken for?
 SNG 8:10	who for people	one that found	one who found	owers; I was in their eyes as one that found peace.  
 SNG 8:12	those who	they who	those who	 shall have a thousand, and they who keep its fruit two hundr
 SUS 1:2	who for people	one that feared	one who feared	lkiah, a very fair woman, and one that feared the Lord. 
-SUS 1:12	spelling	to day	today	y watched diligently from day to day to see her. 
 SUS 1:14	is come	were gone	had gone	 So when they were gone out, they parted the one
 SUS 1:18	verb + not	saw not	did not see	 had commanded them: but they saw not the elders, because they
 SUS 1:19	is come	were gone	had gone	 Now when the maids were gone forth, the two elders ro
@@ -6147,6 +6543,7 @@ TOB 5:19	does + verb	does suffice	suffices	ord has given us to live with does su
 TOB 5:20	said + name	Then said Tobit	Then Tobit said	 Then said Tobit to her, “Take no care, m
 TOB 6:5	did + verb	did eat	ate	ey had roasted the fish, they did eat it: then they both went 
 TOB 6:7	word order	shall be no more vexed	shall be vexed no more	
+TOB 6:7	if he command	spirit trouble	spirit troubles	data/subjunctives.tsv
 TOB 6:9	is come	were come	had come	 And when they were come near to Rages, 
 TOB 6:10	spelling	to day	today	d to the young man, “Brother, to day we shall lodge with Ragu
 TOB 6:10	word order	he also has one only daughter	he also has only one daughter	
@@ -6174,7 +6571,7 @@ TOB 8:7	verb + not	take not	do not take	 And now, O Lord, I take not this my sis
 TOB 8:9	word order	So they slept both that night	So they both slept that night	
 TOB 8:11	is come	was come	had come	 But when Raguel was come into his house, 
 TOB 8:12	if it be	whether he be	whether he is	of the maids, and let her see whether he be alive: if  he be not, 
-TOB 8:12	if they be	if \add he be\add* not	if \add he is\add* not	
+TOB 8:12	if he command	if  he be	if  he is	 her see whether he is alive: if  he be not, that we may bury h
 TOB 8:15	spelling	for ever	forever	els and your elect praise you for ever. 
 TOB 8:16	is come	is not come	has not come	have made me joyful; and that is not come to me which I suspected;
 TOB 8:20	till	till the fourteen days of the marriage were expired	till the fourteen days of the marriage had expired	
@@ -6233,6 +6630,7 @@ TOB 13:18	spelling	for ever	forever	God, which has extolled  it for ever.’”
 TOB 13:18	who for people	Blessed be God, which has	Blessed be God, who has	
 TOB 14:2	numbers	eight and fifty	fifty-eight	 And he was eight and fifty years old when he lost h
 TOB 14:5	thereof	thereof	of it	, as the prophets have spoken thereof. 
+TOB 14:5	if he command	age be	age is	data/subjunctives.tsv
 TOB 14:7	those who	all those which love	all those who love	
 TOB 14:8	extra word	because that those things	because those things	
 TOB 14:9	command: drop "you"	keep you	keep	 But keep you the law and the commandm
@@ -6250,6 +6648,7 @@ WIS 1:13	verb + not	made not	did not make	 For God made not death: neither has h
 WIS 1:13	neither -> nor	: neither	: nor	 For God did not make death: neither has he pleasure in the d
 WIS 2:4	thereof	the heat thereof	its heat	of the sun, and overcome with the heat thereof.  
 WIS 2:17	if it be	if his words be	if his words are	 Let us see if his words be true: and let us prove w
+WIS 2:18	if he command	man be	man is	data/subjunctives.tsv
 WIS 2:21	did + verb	did imagine	imagined	 Such things they did imagine, and were deceived: for 
 WIS 2:22	verb + not	knew them not	did not know them	or the mysteries of God, they knew them not: neither hoped they for 
 WIS 2:24	those who	they who	those who	ame death into the world: and they who are of his side do find 
@@ -6281,11 +6680,16 @@ WIS 7:1	who for people	him that was	him who was	 to all, and the offspring of hi
 WIS 7:12	verb + not	knew not	did not know	isdom goes before them: and I knew not that she was the mother 
 WIS 7:14	those who	they who	those who	to men who never fails: which they who use become the friends o
 WIS 7:28	who for people	him that dwells	him who dwells	 For God loves none but him that dwells with wisdom.  
+WIS 8:5	if he command	riches be	riches are	data/subjunctives.tsv
+WIS 8:6	if he command	prudence work	prudence works	data/subjunctives.tsv
+WIS 8:7	if he command	if a man love	if a man loves	 And if a man love righteousness, her labou
+WIS 8:8	if he command	If a man desire	If a man desires	 If a man desire much experience, she kno
 WIS 8:10	if it be	though I be	though I am	, and honour with the elders, though I be young.  
 WIS 8:13	those who	them who	those who	me an everlasting memorial to them who come after me.  
 WIS 8:16	is come	am come	have come	 After I am come into my house, I will re
 WIS 9:4	verb + not	reject me not	do not reject me	that sits by your throne; and reject me not from among your children
 WIS 9:6	if it be	if your wisdom be	if your wisdom is	mong the children of men, yet if your wisdom be not with him, he shall b
+WIS 9:6	if he command	though a man be	though a man is	 For though a man be never so perfect among t
 WIS 9:8	wherein	wherein	in which	unt, and an altar in the city wherein you dwell, a resemblance
 WIS 9:18	those who	them who	those who	 For so the ways of them who lived on the earth were 
 WIS 10:3	wherein	wherewith	with which	 he perished also in the fury wherewith he murdered his brother.

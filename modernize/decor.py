@@ -25,7 +25,8 @@ def _flatten(body, breaks=True, quotes=True, notes=False):
         n = NOTE.match(body, i) if notes else None
         if n:                                      # a footnote leads the word after it, or trails the one before
             lead = (i == 0 or body[i - 1].isspace()) and n.end() < len(body) and not body[n.end()].isspace()
-            marks.append(('O' if lead else 'C', pos, n.group(0)))
+            free = (i == 0 or body[i - 1].isspace()) and n.end() < len(body) and body[n.end()].isspace()
+            marks.append(('F' if free else 'O' if lead else 'C', pos, n.group(0)))
             i = n.end(); continue
         m = BREAK.match(body, i) if breaks else None
         if m:
@@ -85,10 +86,12 @@ def _restore(flat_old, flat_new, marks, body_old):
     m = _mapper(flat_old, flat_new)
     placed = []                                    # (new index, order, kind, string)
     for n, (kind, pos, s) in enumerate(marks):
-        if kind == 'C':
+        if kind in 'CF':
             j = m(pos, False)
             while 0 < j <= len(flat_new) and flat_new[j - 1] == ' ':
                 j -= 1                             # a closer hugs the word before it
+            if kind == 'F' and j < len(flat_new) and flat_new[j] == ' ':
+                j += 1                             # a note with a space on each side keeps both (\v 22 \x ...\x* And)
         else:
             j = m(pos, True)
             if kind == 'O':

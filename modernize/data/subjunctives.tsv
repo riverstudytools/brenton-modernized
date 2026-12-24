@@ -1,0 +1,261 @@
+# Old present subjunctives in conditions, put into the indicative verse by verse ("if a tree fall" -> "falls").
+# The pronoun cases ("if he command") are done by rule in grammar.py; these are other subjects and the verbs that
+# carry a condition on. Markers between the words don't matter. Clauses with "lest", "that" and "should" are left alone.
+# ref	before	after
+EXO21:4	master give	master gives
+EXO21:4	she have born	she has born
+EXO21:12	he die	he dies
+EXO21:14	he go for	he goes for
+EXO21:17	he be found	he is found
+EXO21:18	he die not	he does not die
+EXO21:18	but be laid	but is laid
+EXO21:19	and walk	and walks
+EXO21:20	party die	party dies
+EXO21:21	servant continue	servant continues
+EXO21:22	child be born	child is born
+EXO21:26	and put it out	and puts it out
+EXO21:28	bull gore	bull gores
+EXO21:29	he have not	he has not
+EXO21:31	bull gore	bull gores
+EXO21:32	bull gore	bull gores
+EXO21:33	or dig	or digs
+EXO21:33	and cover it not	and does not cover it
+EXO21:33	an ass fall	an ass falls
+EXO21:35	bull gore	bull gores
+EXO21:35	it die	it dies
+EXO21:36	he have not	he has not
+EXO21:37	and kill it	and kills it
+EXO21:37	or sell it	or sells it
+EXO22:1	and be smitten	and is smitten
+EXO22:1	and die	and dies
+EXO22:2	thief have	thief has
+EXO22:3	stolen be left	stolen is left
+EXO22:3	and be in	and is in
+EXO22:5	fire have	fire has
+EXO22:6	they be stolen	they are stolen
+EXO22:9	it be wounded	it is wounded
+EXO22:9	or die	or dies
+EXO22:9	or be taken	or is taken
+EXO22:9	one know	one knows
+EXO22:13	it be wounded	it is wounded
+EXO22:13	or die	or dies
+EXO22:13	or be carried	or is carried
+EXO22:13	it be not	it is not
+EXO22:15	and lie with	and lies with
+EXO22:16	positively refuse	positively refuses
+EXO29:34	anything be left	anything is left
+LEV1:10	gift be	gift is
+LEV2:5	gift be	gift is
+LEV3:1	Lord be a	Lord is a
+LEV4:3	priest sin	priest sins
+LEV4:13	Israel trespass	Israel trespasses
+LEV4:22	ruler sin	ruler sins
+LEV4:22	and break	and breaks
+LEV4:23	be known	is known
+LEV5:1	and hear	and hears
+LEV7:16	he offer	he offers
+LEV7:20	uncleanness be	uncleanness is
+LEV11:38	water be	water is
+LEV11:38	bodies fall	bodies falls
+LEV11:39	cattle die	cattle dies
+LEV12:4	purification be	purification are
+LEV13:3	spot be changed	spot is changed
+LEV13:3	spot be below	spot is below
+LEV13:4	it be not	it is not
+LEV13:4	hair have not	hair has not
+LEV13:6	spot be dark	spot is dark
+LEV13:6	spot have not	spot has not
+LEV13:8	mark have	mark has
+LEV13:10	there be	there is
+LEV13:16	flesh be	flesh is
+LEV13:21	priest look	priest looks
+LEV13:21	it be not	it is not
+LEV13:21	it be dark-coloured	it is dark-coloured
+LEV13:22	manifestly spread	manifestly spreads
+LEV13:28	spot remain	spot remains
+LEV13:28	and be not	and is not
+LEV13:29	woman have	woman has
+LEV13:30	it be beneath	it is beneath
+LEV13:30	there be	there is
+LEV13:31	it be not	it is not
+LEV13:32	scurf be	scurf is
+LEV13:32	there be	there is
+LEV13:36	scurf be	scurf is
+LEV13:37	scurf remain	scurf remains
+LEV13:43	plague be	plague is
+LEV13:47	garment have	garment has
+LEV13:49	plague be	plague is
+LEV13:53	plague be	plague is
+LEV13:56	spot be	spot is
+LEV13:58	plague depart	plague departs
+LEV14:48	plague be	plague is
+LEV15:24	uncleanness be	uncleanness is
+LEV17:16	and do not bathe	and does not bathe
+LEV22:7	sun go	sun goes
+LEV25:22	fruit come	fruit comes
+LEV25:25	you be poor	you is poor
+LEV25:25	him come	him comes
+LEV25:26	he prosper	he prospers
+LEV25:26	he find	he finds
+LEV25:28	hand have	hand has
+LEV25:35	you become	you becomes
+LEV25:35	he fail	he fails
+LEV25:39	you be lowered	you is lowered
+LEV25:39	and be sold	and is sold
+LEV25:47	you wax	you waxes
+LEV25:47	distress be	distress is
+LEV25:51	any have	any has
+LEV25:52	time be	time is
+NUM5:13	there be no	there is no
+NUM5:14	she be defiled	she is defiled
+NUM5:27	and have altogether	and has altogether
+NUM5:28	and be clean	and is clean
+NUM11:20	flesh come	flesh comes
+NUM15:27	soul sin	soul sins
+NUM27:8	and have	and has
+NUM27:11	there is no	there are no
+NUM30:6	strictly forbid	strictly forbids
+NUM30:7	vows be	vows are
+NUM30:11	vow be	vow is
+NUM35:17	thus die	thus dies
+NUM35:18	thus die	thus dies
+DEU3:20	God give	God gives
+DEU4:33	nation have	nation has
+DEU13:2	there arise	there arises
+DEU13:3	wonder come	wonder comes
+DEU13:7	soul, entreat	soul, entreats
+DEU15:12	woman, be sold	woman, is sold
+DEU17:4	it be told	it is told
+DEU18:6	Levite come	Levite comes
+DEU19:16	witness rise	witness rises
+DEU21:22	death be	death is
+DEU21:22	he be put	he is put
+DEU22:2	brother do	brother does
+DEU22:6	mother be	mother is
+DEU22:20	virginity be	virginity are
+DEU24:10	neighbour owe	neighbour owes
+DEU25:8	and say	and says
+DEU30:17	heart change	heart changes
+JOS6:10	himself declare	himself declares
+JOS17:15	Ephraim be	Ephraim is
+JOS22:19	possession be	possession is
+JDG16:2	dawn appear	dawn appears
+JDG19:8	day decline	day declines
+RUT3:10	any be	any is
+1SA14:36	day break	day breaks
+1SA20:6	father do	father does
+1SA26:10	day come	day comes
+1SA26:10	he die	he dies
+1SA26:10	he go	he goes
+1SA26:10	and be added	and is added
+2SA10:11	Syria be	Syria is
+2SA10:11	Ammon be	Ammon are
+2SA14:17	king be	king is
+1KI1:52	evil be	evil is
+1KI8:37	enemy oppress	enemy oppresses
+2CH6:22	he bring	he brings
+2CH6:22	he come	he comes
+2CH6:22	and swear	and swears
+GEN27:45	he forget	he forgets
+GEN32:18	brother meet	brother meets
+GEN32:18	he ask	he asks
+GEN38:11	son be	son is
+GEN42:15	brother come	brother comes
+GEN43:3	brother be	brother is
+GEN43:5	brother be	brother is
+GEN44:23	brother come	brother comes
+GEN44:26	brother go	brother goes
+GEN44:29	affliction happen	affliction happens
+GEN46:33	Pharaoh call	Pharaoh calls
+GEN46:33	and say	and says
+ESG6:13	Mordecai be	Mordecai is
+1ES2:19	thereof be	thereof are
+1ES6:22	king be	king is
+1ES6:28	Lord be	Lord is
+1MA5:41	and camp	and camps
+1MA7:35	host be	host are
+1MA8:24	there come	there comes
+1MA8:27	war come	war comes
+1MA11:42	opportunity serve	opportunity serves
+2MA2:7	God gather	God gathers
+2MA2:7	and receive	and receives
+2MA7:33	Lord be	Lord is
+4MA1:13	reasoning be	reasoning is
+4MA2:24	reasoning be	reasoning is
+JDT7:14	sword come	sword comes
+JDT7:31	there come	there comes
+JDT8:11	Lord turn	Lord turns
+TOB6:7	spirit trouble	spirit troubles
+TOB14:5	age be	age is
+JOB20:12	evil be	evil is
+PSA56:2	iniquity have	iniquity has
+PSA93:15	righteousness return	righteousness returns
+PRO11:31	scarcely be saved	scarcely is saved
+PRO24:42	servant reign	servant reigns
+PRO24:42	fool be	fool is
+PRO25:21	enemy hunger	enemy hungers
+PRO26:25	enemy intreat	enemy intreats
+PRO29:24	uttered tell not	uttered does not tell
+ECC6:3	and live	and lives
+ECC6:3	he have	he has
+ECC10:4	ruler rise	ruler rises
+ECC10:11	serpent bite	serpent bites
+ECC11:3	tree fall	tree falls
+ECC12:6	cord be	cord is
+ECC12:6	gold be	gold is
+ECC12:6	pitcher be	pitcher is
+ECC12:6	wheel run	wheel runs
+ECC12:7	also return	also returns
+ECC12:7	spirit return	spirit returns
+SNG2:17	day dawn	day dawns
+SNG4:6	day dawn	day dawns
+WIS2:18	man be	man is
+WIS8:5	riches be	riches are
+WIS8:6	prudence work	prudence works
+SIR3:13	understanding fail	understanding fails
+SIR12:11	and go	and goes
+SIR12:17	adversity come	adversity comes
+SIR13:23	man speak	man speaks
+SIR16:2	Lord be	Lord is
+SIR19:28	he be hindered	he is hindered
+SIR21:15	man hear	man hears
+SIR22:26	evil happen	evil happens
+SIR25:26	she goes not	she does not go
+SIR27:6	tree have	tree has
+SIR28:5	flesh nourish	flesh nourishes
+SIR30:4	father die	father dies
+SIR30:40	he run	he runs
+SIR48:10	it brake	it broke
+ISA10:22	Israel be	Israel are
+ISA26:20	Lord have	Lord has
+ISA55:10	it bring	it brings
+ISA55:10	and bud	and buds
+ISA55:10	and give	and gives
+ISA62:1	righteousness go	righteousness goes
+ISA62:1	salvation burn	salvation burns
+JER3:1	man put	man puts
+JER3:1	she depart	she departs
+JER3:1	and become	and becomes
+LAM3:50	and behold	and beholds
+EZK3:19	he turn not	he does not turn
+EZK3:21	he sin not	he does not sin
+EZK14:15	it be	it is
+EZK14:15	there be	there is
+EZK18:14	son see	son sees
+EZK18:14	and fear	and fears
+EZK18:14	and not do	and does not do
+EZK18:18	grievously afflict	grievously afflicts
+EZK18:18	or plunder	or plunders
+EZK18:21	transgressor turn	transgressor turns
+EZK18:21	and keep	and keeps
+EZK18:21	and do	and does
+EZK21:18	tribe be	tribe is
+EZK33:6	watchman see	watchman sees
+EZK33:6	and do not	and does not
+EZK33:6	sword come	sword comes
+EZK33:6	and take	and takes
+EZK33:9	he turn not	he does not turn
+JOL3:4	Lord come	Lord comes
+HAG2:13	body, touch	body, touches
+1ES2:5	there be	there are
+1MA15:21	there be	there are

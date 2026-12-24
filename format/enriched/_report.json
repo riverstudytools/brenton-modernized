@@ -33242,12 +33242,10 @@
   "status": "ok"
  },
  "DAN-001": {
-  "applied": 4,
+  "applied": 13,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 2,
    "”": 2
@@ -33260,12 +33258,10 @@
   "status": "ok"
  },
  "DAN-002": {
-  "applied": 26,
+  "applied": 59,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 13,
    "”": 13
@@ -33274,39 +33270,42 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "31",
+   "36",
+   "?",
+   "44"
+  ],
   "status": "ok"
  },
  "DAN-003": {
-  "applied": 22,
+  "applied": 42,
   "skipped": [],
   "ambiguous": [
    "v93 “ 'Sedrach, Misach,'"
   ],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 11,
    "”": 11
   },
-  "heading_lines": [],
-  "unplaced_headings": [
-   "H1",
-   "H2"
+  "heading_lines": [
+   "\\s1 THE SONG OF THE THREE HOLY CHILDREN",
+   "\\s1 Deliverance from the Furnace"
   ],
+  "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
-  "status": "ok (2 MT heading(s) unplaced)"
+  "continued_quotes": [
+   "57"
+  ],
+  "status": "ok"
  },
  "DAN-004": {
-  "applied": 18,
+  "applied": 42,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 5,
    "‘": 4,
@@ -33317,34 +33316,44 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "13",
+   "17",
+   "18",
+   "23"
+  ],
   "status": "ok"
  },
  "DAN-005": {
-  "applied": 8,
+  "applied": 25,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 4,
-   "”": 4
+   "”": 4,
+   "‘": 1,
+   "’": 1
   },
   "heading_lines": [],
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "18",
+   "22",
+   "25",
+   "26",
+   "27",
+   "28"
+  ],
   "status": "ok"
  },
  "DAN-006": {
-  "applied": 20,
+  "applied": 42,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 10,
    "”": 10
@@ -33353,16 +33362,16 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "27"
+  ],
   "status": "ok"
  },
  "DAN-007": {
-  "applied": 6,
+  "applied": 31,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 3,
    "”": 3
@@ -33371,16 +33380,16 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "26"
+  ],
   "status": "ok"
  },
  "DAN-008": {
-  "applied": 10,
+  "applied": 22,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 5,
    "”": 5
@@ -33389,16 +33398,17 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "23",
+   "26"
+  ],
   "status": "ok"
  },
  "DAN-009": {
-  "applied": 4,
+  "applied": 12,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 2,
    "”": 2
@@ -33407,16 +33417,20 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "7",
+   "15",
+   "17",
+   "24",
+   "25"
+  ],
   "status": "ok"
  },
  "DAN-010": {
-  "applied": 12,
+  "applied": 22,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 6,
    "”": 6
@@ -33429,14 +33443,12 @@
   "status": "ok"
  },
  "DAN-011": {
-  "applied": 1,
+  "applied": 28,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
-   "“": 1
+   "“": 14
   },
   "heading_lines": [],
   "unplaced_headings": [],
@@ -33446,12 +33458,10 @@
   "status": "ok (quote imbalance - check)"
  },
  "DAN-012": {
-  "applied": 8,
+  "applied": 15,
   "skipped": [],
   "ambiguous": [],
-  "auto": [
-   "v1: added \\p (needed for valid structure)"
-  ],
+  "auto": [],
   "quotes": {
    "“": 4,
    "”": 4
@@ -33460,7 +33470,10 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [],
-  "continued_quotes": [],
+  "continued_quotes": [
+   "11",
+   "13"
+  ],
   "status": "ok"
  },
  "BAK-001": {

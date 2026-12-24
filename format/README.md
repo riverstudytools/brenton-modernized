@@ -38,8 +38,9 @@ python3 apply_patches.py --workdir full --results full/changes.jsonl full/change
 - `full/`: the December 2026 run, everything `apply_patches.py` reads (`manifest.json`, `chapters/`,
   `headers/`, `guides/*.json`) and the results:
   - `changes.jsonl`: Claude Opus 5.6, all 1,118 chapters (BSB guides; no guide for the Apocrypha).
-  - `changes_web.jsonl`: the Apocrypha and Daniel again with WEB guides (`web_ids.txt`), 174 of 186
-    chapters; the other 12 use `changes.jsonl`. A later results file wins for a chapter.
+  - `changes_web.jsonl`: the Apocrypha and Daniel again with WEB guides (`web_ids.txt`), all 186
+    chapters. Daniel 1–12 were placed by Claude in a chat session, not by `run_claude_code.py`. A later
+    results file wins for a chapter.
   - `audit.txt` (guide coverage), `failed_ids.txt`, `run.log`, `run_web.log`.
 
 Left out of git: the request file (`full/batch_anthropic.jsonl`) and the guide prompt text
@@ -51,6 +52,4 @@ are in the git history.
 All 1,118 chapters are formatted and pass the text check. Left over: 1 Kings 8:53, where the model
 formatted Septuagint text Brenton's verse doesn't have, and one Psalm 21:2 line break. A quote-nesting
 check over the whole text still flags about 75 places, mostly speeches that carry on across a chapter
-break or into poetry, which are usually fine; the rest are small quote slips to fix by hand. To finish
-the 12 Apocrypha chapters without WEB-guided results, rebuild the requests with `--only full/web_ids.txt`
-and run `run_claude_code.py --results full/changes_web.jsonl` (it skips finished chapters).
+break or into poetry, which are usually fine; the rest are small quote slips to fix by hand.
