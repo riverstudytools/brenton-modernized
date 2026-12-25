@@ -35,7 +35,10 @@ if (( IMPORT )); then
         --swete import/sources/swete_parsed.tsv --db bible.sqlite \
         --translit import/sources/LXX-Swete-1930-master/03-Swete_SBL_transliterations.csv)
     echo "==> Merging BLXXM into HFB as its Old Testament"
-    (cd "$RB" && python3 import/merge_into.py --target HFB --ot BLXXM)
+    (cd "$RB" && python3 import/merge_into.py --target HFB --ot BLXXM --ap BLXXM)
+    for book in "Greek Daniel" "3 Maccabees" "4 Maccabees"; do      # HFB leaves these out (build_database.sh)
+        (cd "$RB" && python3 import/remove_book.py --target HFB --book "$book")
+    done
 fi
 
 echo "==> Done. In River Bible: git status import/sources"
