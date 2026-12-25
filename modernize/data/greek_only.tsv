@@ -1,0 +1,97 @@
+# Passages with no counterpart in the Hebrew text of the book, marked in the output with
+# \zgreek-s\* ... \zgreek-e\* by greek_only.py. Septuagint verse numbers, both ends included; 1:0 is text before
+# verse 1. With "first words" and "last words" only that part of the verse is marked.
+#
+# Not every lettered verse is here. Many only stand in another place in the Hebrew and so are left out: Joshua
+# 9:2a-f (Hebrew 8:30-35), 1 Kings 5:14a-b, 6:1a-d, 8:53a, 9:9a, 10:22a-c, 10:26a, Proverbs 15:27a-29b (16:6-9),
+# 20:9a-c (20:20-22), 24:22f-t (30:1-14), Jeremiah 10:9a (10:5), 23:40a-b (23:7-8), Lamentations 3:21a-c (3:22-24).
+# Jeremiah has none: its Greek is shorter and in another order, but adds no verses. Books that are Greek
+# throughout (Tobit, Susanna ...) aren't marked, and neither are the many verses where the Greek just has a few more words.
+#
+# book	from	to	first words	last words	note
+GEN	11:13	11:13	And Kenan lived a hundred	begot sons and daughters, and died.	The second Cainan (Luke 3:36)
+GEN	46:20	46:20	And there were sons born to Manasseh	the sons of Sutalaam; Edom.	Grandsons of Joseph
+EXO	23:22	23:22	“If you will indeed hear my voice, and if you will do	speak to the children of Israel,	Repeats Exodus 19:5-6
+EXO	38:22	38:22	of the brazen censers	gathering of Korah.	Compare Numbers 16:38-39
+JOS	6:26	6:26	And so did Hozan	youngest surviving son.	Compare 1 Kings 16:34
+JOS	15:59a	15:59a			Towns around Bethlehem
+JOS	19:47a	19:47a			Compare Judges 1:34
+JOS	19:48a	19:48a			Compare Judges 1:35
+JOS	21:42a	21:42d			Partly repeats Joshua 19:49-50
+JOS	24:31a	24:31a			The flint knives
+JOS	24:33a	24:33b			Close of the book
+1SA	2:10	2:10	the Lord is holy.	in the midst of the earth.	Compare Jeremiah 9:23-24
+1SA	14:42	14:42	whomsoever the Lord	him and Jonathan his son,	The rest of the casting of lots
+1SA	17:43	17:43	[and David said	worse than a dog.”]	Bracketed in Brenton
+1SA	30:28a	30:28a			Extra towns
+2SA	5:16a	5:16a			A second list of David's sons
+2SA	11:22	11:22	And David was very angry	near to the wall?”	David's reply, compare 11:20-21
+2SA	17:8	17:8	[and as a wild boar	in the plain]	Bracketed in Brenton
+2SA	21:11	21:11	[and they were faint	overtook them.]	Bracketed in Brenton
+1KI	2:35a	2:35f			Miscellany on Solomon, repeating verses that stand elsewhere
+1KI	2:35h	2:35o			The same (2:35g is Hebrew 9:25)
+1KI	2:46a	2:46f			Second miscellany on Solomon
+1KI	2:46h	2:46h			The same (2:46g is Hebrew 4:25)
+1KI	2:46k	2:46l			The same (2:46i is Hebrew 4:26)
+1KI	6:36a	6:36a			The curtain of the court
+1KI	12:24a	12:24z			The other account of Jeroboam and Rehoboam
+1KI	14:26	14:26	[and carried them	into Egypt.]	Bracketed in Brenton
+1KI	16:28a	16:28h			Jehoshaphat's reign, given again at 22:41-50
+2KI	1:18a	1:18d			Joram's reign, given again at 3:1-3
+2CH	28:18	28:18	[the things in the house	gave to the king]	Bracketed in Brenton
+2CH	35:19a	35:19d			From 2 Kings 23:24-27; not in the Hebrew of Chronicles
+2CH	36:2a	36:2c			From 2 Kings 23:31-33
+2CH	36:4a	36:4a			From 2 Kings 23:35
+2CH	36:5a	36:5d			From 2 Kings 24:1-4
+ESG	1:1	1:1r			Addition A: Mordecai's dream
+ESG	3:13a	3:13g			Addition B: the king's letter
+ESG	4:8	4:8	“remembering, he said	deliver us from death.”	Mordecai's message
+ESG	4:17a	4:17z			Addition C: the prayers of Mordecai and Esther
+ESG	5:1	5:1	when she had ceased praying	mean dress,	Addition D, beginning
+ESG	5:1a	5:1f			Addition D: Esther before the king
+ESG	5:2a	5:2b			Addition D
+ESG	8:12a	8:12x			Addition E: the second letter
+ESG	10:3a	10:3l			Addition F: the dream explained, and the colophon
+JOB	2:9a	2:9d			The longer speech of Job's wife
+JOB	19:4a	19:4a			
+JOB	23:15a	23:15a			A second rendering of 23:15
+JOB	36:28a	36:28b			
+JOB	42:17a	42:17e			The closing note on Job
+PSA	13:3	13:3	Their throat is an open sepulchre	before their eyes.	Romans 3:13-18
+PSA	94:3	94:3	for the Lord will not cast off	his people.	Compare Psalm 93:14
+PSA	144:13a	144:13a			The nun verse: missing from the Masoretic text, present in a Dead Sea scroll (11QPsa)
+PSA	146:8	146:8	[and green herb	service of men;]	Bracketed in Brenton
+PSA	151:1	151:7			A Hebrew form of this psalm is known from the Dead Sea Scrolls (11QPsa)
+PRO	3:16a	3:16a			
+PRO	3:22a	3:22a			
+PRO	4:27a	4:27b			
+PRO	6:8a	6:8c			
+PRO	6:11a	6:11a			
+PRO	7:1a	7:1a			
+PRO	8:21a	8:21a			
+PRO	9:10a	9:10a			
+PRO	9:12a	9:12c			
+PRO	9:18a	9:18d			
+PRO	10:4a	10:4a			
+PRO	12:11a	12:11a			
+PRO	12:13a	12:13a			
+PRO	13:9a	13:9a			
+PRO	13:13a	13:13a			
+PRO	15:18a	15:18a			
+PRO	17:6a	17:6a			
+PRO	17:16a	17:16a			
+PRO	18:22a	18:22a			
+PRO	22:8a	22:8a			
+PRO	22:9a	22:9a			
+PRO	22:14a	22:14a			
+PRO	24:22a	24:22e			
+PRO	25:10a	25:10a			
+PRO	25:20a	25:20a			
+PRO	26:11a	26:11a			
+PRO	27:20a	27:20a			
+PRO	27:21a	27:21a			
+PRO	28:17a	28:17a			
+LAM	1:0	1:0			The opening sentence, before verse 1
+DAN	3:24	3:90			The Prayer of Azariah and the Song of the Three
+HOS	13:4	13:4	that establishes the heaven	go after them:	Not in the Masoretic text; a similar line is in a Dead Sea scroll (4QXIIc)
+HAG	2:14	2:14	[because of their early burdens	in the gates]	Bracketed in Brenton

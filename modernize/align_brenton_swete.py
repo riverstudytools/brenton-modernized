@@ -64,7 +64,7 @@ def english():
             elif p.startswith('\\v '): v = p[3:]
             elif c and v: V[c, v] = V.get((c, v), '')+p
         for (c, v), t in V.items():
-            t = re.sub(r'\\f .*?\\f\*|\\x .*?\\x\*|\\(?:s\d?|ms\d?|r|qa) [^\n]*', '', t, flags=re.S); t = re.sub(r'\\\+?[a-z]+\d*\*?', ' ', t)
+            t = re.sub(r'\\f .*?\\f\*|\\x .*?\\x\*|\\(?:s\d?|ms\d?|r|qa) [^\n]*', '', t, flags=re.S); t = re.sub(r'\\z[a-z-]+\\\*|\\\+?[a-z]+\d*\*?', ' ', t)
             e = re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)*", t)
             if e: C.setdefault((b, c), []).append((v, e))
     return C

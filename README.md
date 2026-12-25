@@ -39,6 +39,12 @@ Last, **names** (`names.py`, `data/names.tsv`) puts Brenton's Greek-style names 
 people gets the right name in each place. Places the Greek calls something else (Syria for Aram, Idumea for Edom,
 Hades for Sheol) keep Brenton's name.
 
+**Passages with no Hebrew** (`greek_only.py`, `data/greek_only.tsv`) are marked in the finished files with a pair of
+USFM milestones, `\zgreek-s\*` … `\zgreek-e\*`: the additions to Esther and Daniel, 1 Kings 12:24a-z, the close of
+Job, Psalm 151, the extra proverbs and so on, 86 in all. The list was checked verse by verse, and lettered verses that
+only stand elsewhere in the Hebrew aren't on it (its header says which). Add a line to mark another passage. River
+Bible stores the marks as `words.no_hebrew` and can color those words.
+
 Every change is logged in [`logs/`](logs): `flagged_for_review.json` (the riskiest rule changes),
 `repairs.tsv` (verse, before, after) `grammar_changes.tsv` (verse, rule, before, after, context) and `names.tsv` (verse, before, after).
 The full rule log, `audit_log.json`, is written too but not committed (14 MB).

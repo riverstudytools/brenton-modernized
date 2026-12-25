@@ -9,6 +9,8 @@
   python3 modernize.py --input ../format/enriched --original ../source/eng-Brenton_usfm \\
       --fallback-original ../source/engwebu_usfm --output ../output/eng-BrentonM_usfm --logs ../logs
 
+Then names.py respells names and greek_only.py marks the passages that aren't in the Hebrew.
+
 Stages 2 and 3 need the original text of each book: the unformatted eBible Brenton. A book with no
 Brenton original (Greek Daniel, DAG) is repaired against --fallback-original and gets no grammar pass.
 
@@ -33,6 +35,7 @@ from rules import USFMModernizer      # noqa: E402
 from decor import flatten_book, restore_book
 from repair import repair_book        # noqa: E402
 from names import name_book
+from greek_only import mark_book
 from grammar import grammar_book, show  # noqa: E402
 
 _RULES = None
@@ -81,6 +84,8 @@ def process_book(task):
     names = []
     if args.stages >= 3 and rep_orig:
         text, names = name_book(read(rep_orig), text, b)
+    if args.stages >= 3:
+        text = mark_book(text, b)
     if not args.dry_run:
         with open(os.path.join(args.output, name), 'w', encoding='utf-8', newline='') as f:
             f.write(text)
