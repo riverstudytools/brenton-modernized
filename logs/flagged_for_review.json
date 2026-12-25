@@ -2099,7 +2099,7 @@
   {
     "file": "DEU.usfm",
     "verse": "Verse 18",
-    "original_segment": " 19 And if thou shouldest besiege a city\u2029 many days to prevail against it by war to take it, thou shalt not destroy its trees, by applying an iron tool to them, but thou shalt eat of it, and shalt not cut it down: Is the tree that is in the field a man, to enter before thee\u2029 into \u2029the work of the siege?\n",
+    "original_segment": " 19 And if thou shouldest besiege a city\u2029 many days to prevail against it by war to take it, thou shalt not destroy its trees, by applying an iron tool to them, but thou shalt eat of it, and shalt not cut it down: Is the tree that is in the field a man, to enter before thee\u2029 into the work of the siege?\u2029\n",
     "match": "shouldest",
     "proposed_change": "should",
     "risk_level": "HIGH",
@@ -3422,7 +3422,7 @@
   {
     "file": "ISA.usfm",
     "verse": "Verse 7",
-    "original_segment": " before it came upon thee;\u2028I made it known to thee,\u2028lest thou shouldest say, \u2018",
+    "original_segment": " before it came upon thee;\u2029\u2028I made it known to thee,\u2028lest thou shouldest say, \u2018",
     "match": "shouldest",
     "proposed_change": "should",
     "risk_level": "HIGH",
@@ -3575,7 +3575,7 @@
   {
     "file": "JDG.usfm",
     "verse": "Verse 27",
-    "original_segment": " 27 And now \u2029I have not sinned against thee, but thou wrongest me in preparing war against me: may the Lord the Judge judge this day between the children of Israel and the children of Ammon.\u201d\n",
+    "original_segment": " 27 And now I\u2029 have not sinned against thee, but thou wrongest me in preparing war against me: may the Lord the Judge judge this day between the children of Israel and the children of Ammon.\u201d\n",
     "match": "wrongest",
     "proposed_change": "wrong",
     "risk_level": "HIGH",
@@ -4313,7 +4313,7 @@
   {
     "file": "JOS.usfm",
     "verse": "Verse 13",
-    "original_segment": " 15 And when the priests that bore the ark of the covenant of the Lord entered upon Jordan, and the feet of the priests that bore the ark of the covenant of the Lord were dipped in part of the water of Jordan; (now Jordan \u2029overflowed all its banks about the time\u2029 of wheat harvest:)\n",
+    "original_segment": " 15 And when the priests that bore the ark of the covenant of the Lord entered upon Jordan, and the feet of the priests that bore the ark of the covenant of the Lord were dipped in part of the water of Jordan; (now Jordan overflowed all its banks\u2029 about the time\u2029 of wheat harvest:)\n",
     "match": "harvest",
     "proposed_change": "No change",
     "risk_level": "BLOCKED",
@@ -5231,7 +5231,7 @@
   {
     "file": "PSA.usfm",
     "verse": "Header/Structure",
-    "original_segment": " 14 The Lord is the strength of them that fear him;\u2028and his covenant is to manifest \u2029",
+    "original_segment": " 14 The Lord is the strength of them that fear him;\u2028and his covenant is to manifest ",
     "match": "manifest",
     "proposed_change": "No change",
     "risk_level": "BLOCKED",
@@ -5528,7 +5528,7 @@
   {
     "file": "PSA.usfm",
     "verse": "Verse 3",
-    "original_segment": " when he fought in single combat with \u2029Goliad.  \u2028I was small among my brethren, and youngest in my father's house: I tended my father's sheep.\n",
+    "original_segment": " when he fought in single combat with Goliad.\u2029  \u2028I was small among my brethren, and youngest in my father's house: I tended my father's sheep.\n",
     "match": "youngest",
     "proposed_change": "No change",
     "risk_level": "BLOCKED",

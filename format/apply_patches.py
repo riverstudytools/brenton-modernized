@@ -69,6 +69,9 @@ def compute_footnote_move(v, op):
     if m is None:
         return None, f"{label}: anchor not found (matches={count}, n={n})"
     j = m.start()
+    opener = re.search(r"\\\+?" + CHAR_KINDS + r" $", v.text[:j])
+    if opener:                                          # anchor opens a styled run: \f ...\f*\add truth\add*
+        j = opener.start()
     while j > 0 and v.text[j - 1] in " \t":            # skip whitespace back to the footnote
         j -= 1
     fnm = next((fm for fm in FN_SPAN.finditer(v.text) if fm.end() == j), None)
@@ -78,6 +81,9 @@ def compute_footnote_move(v, op):
     removed = fnm.end() - fnm.start()
     new_text = v.text[:fnm.start()] + v.text[fnm.end():]     # lift the footnote out...
     end = m.end() - removed
+    closer = re.match(r"\\\+?" + CHAR_KINDS + r"\*", new_text[end:]) if opener else None
+    if closer:                                               # (outside the styled run it closed)
+        end += closer.end()
     new_text = new_text[:end] + fn_text + new_text[end:]     # ...and drop it after the anchor
     return new_text, {"v": v.num, "anchor": v.text[m.start():m.end()]}
 

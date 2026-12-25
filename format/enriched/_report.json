@@ -80,7 +80,7 @@
   "status": "ok"
  },
  "GEN-002": {
-  "applied": 43,
+  "applied": 44,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -158,6 +158,11 @@
    {
     "v": "24",
     "anchor": "cleave",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "of her husband.",
     "applied": true
    }
   ],
@@ -296,7 +301,7 @@
   "status": "ok"
  },
  "GEN-005": {
-  "applied": 20,
+  "applied": 21,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -325,6 +330,11 @@
    {
     "v": "32",
     "anchor": "Cham",
+    "applied": true
+   },
+   {
+    "v": "25",
+    "anchor": "an hundred and sixty and seven years,",
     "applied": true
    }
   ],
@@ -735,7 +745,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "GEN-018": {
-  "applied": 82,
+  "applied": 83,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -756,6 +766,11 @@
    {
     "v": "21",
     "anchor": "correspond",
+    "applied": true
+   },
+   {
+    "v": "12",
+    "anchor": "The thing has not as yet happened to me, even until now,",
     "applied": true
    }
   ],
@@ -1406,7 +1421,7 @@
   "status": "ok"
  },
  "GEN-037": {
-  "applied": 64,
+  "applied": 65,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -1436,6 +1451,11 @@
    {
     "v": "25",
     "anchor": "myrrh",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "and Joseph brought to Israel their father their evil reproach.",
     "applied": true
    }
   ],
@@ -1475,7 +1495,7 @@
   "status": "ok"
  },
  "GEN-039": {
-  "applied": 27,
+  "applied": 28,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -1495,6 +1515,11 @@
    {
     "v": "1",
     "anchor": "captain of the guard,",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "it came to pass on a certain day,",
     "applied": true
    }
   ],
@@ -1621,7 +1646,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "GEN-043": {
-  "applied": 65,
+  "applied": 66,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -1656,6 +1681,11 @@
    {
     "v": "34",
     "anchor": "five times as much",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "I have enough of your good money.",
     "applied": true
    }
   ],
@@ -1822,7 +1852,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "GEN-049": {
-  "applied": 106,
+  "applied": 107,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -1850,6 +1880,11 @@
    {
     "v": "10",
     "anchor": "loins",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "\\add art\\add* my first-born,",
     "applied": true
    }
   ],
@@ -2138,7 +2173,7 @@
   "status": "ok (quote imbalance - check) (1 MT heading(s) unplaced)"
  },
  "EXO-009": {
-  "applied": 48,
+  "applied": 49,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -2184,6 +2219,11 @@
    {
     "v": "31",
     "anchor": "advanced,",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "for this purpose hast thou been preserved,",
     "applied": true
    }
   ],
@@ -2421,7 +2461,7 @@
   "status": "ok"
  },
  "EXO-016": {
-  "applied": 59,
+  "applied": 60,
   "skipped": [],
   "ambiguous": [
    "v16 “ 'This'"
@@ -2449,6 +2489,11 @@
    {
     "v": "35",
     "anchor": "land",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "according to the number of your souls,",
     "applied": true
    }
   ],
@@ -3143,7 +3188,7 @@
   "status": "ok"
  },
  "EXO-034": {
-  "applied": 56,
+  "applied": 57,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -3196,6 +3241,11 @@
    {
     "v": "29",
     "anchor": "God",
+    "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "there were",
     "applied": true
    }
   ],
@@ -3455,7 +3505,7 @@
   "status": "ok"
  },
  "EXO-040": {
-  "applied": 21,
+  "applied": 22,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -3488,6 +3538,11 @@
    {
     "v": "38",
     "anchor": "journeyings.",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "that which is to be set forth on it;",
     "applied": true
    }
   ],
@@ -4441,10 +4496,8 @@
   "status": "ok (quote imbalance - check)"
  },
  "NUM-010": {
-  "applied": 39,
-  "skipped": [
-   "v21 F 'the others': anchor is not immediately preceded by a footnote"
-  ],
+  "applied": 40,
+  "skipped": [],
   "ambiguous": [],
   "auto": [],
   "quotes": {
@@ -4463,6 +4516,11 @@
    {
     "v": "2",
     "anchor": "camps.",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "the others",
     "applied": true
    }
   ],
@@ -4966,7 +5024,7 @@
   "status": "ok"
  },
  "NUM-023": {
-  "applied": 100,
+  "applied": 101,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -5006,6 +5064,11 @@
    {
     "v": "25",
     "anchor": "the people",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "will appear to me and meet me,",
     "applied": true
    }
   ],
@@ -5629,7 +5692,7 @@
   "status": "ok"
  },
  "DEU-001": {
-  "applied": 68,
+  "applied": 69,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -5699,13 +5762,18 @@
     "v": "41",
     "anchor": "went up",
     "applied": true
+   },
+   {
+    "v": "31",
+    "anchor": "how the Lord thy God will bear thee as a nursling,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok (quote imbalance - check)"
  },
  "DEU-002": {
-  "applied": 40,
+  "applied": 41,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -5740,6 +5808,11 @@
    {
     "v": "25",
     "anchor": "before thee.",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "Ye have compassed this mount long enough;",
     "applied": true
    }
   ],
@@ -5778,7 +5851,7 @@
   "status": "ok"
  },
  "DEU-004": {
-  "applied": 44,
+  "applied": 45,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -5869,6 +5942,11 @@
    {
     "v": "49",
     "anchor": "hewn in the rock",
+    "applied": true
+   },
+   {
+    "v": "30",
+    "anchor": "all these things shall come upon thee",
     "applied": true
    }
   ],
@@ -6018,7 +6096,7 @@
   "status": "ok"
  },
  "DEU-009": {
-  "applied": 37,
+  "applied": 38,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -6068,6 +6146,11 @@
    {
     "v": "26",
     "anchor": "inheritance",
+    "applied": true
+   },
+   {
+    "v": "24",
+    "anchor": "in the things relating to the Lord",
     "applied": true
    }
   ],
@@ -6261,7 +6344,7 @@
   "status": "ok"
  },
  "DEU-016": {
-  "applied": 23,
+  "applied": 24,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -6300,13 +6383,18 @@
     "v": "21",
     "anchor": "plant",
     "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "a holiday,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "DEU-017": {
-  "applied": 19,
+  "applied": 20,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -6336,6 +6424,11 @@
    {
     "v": "20",
     "anchor": "above",
+    "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "is put to death shall not be put to death",
     "applied": true
    }
   ],
@@ -6409,7 +6502,7 @@
   "status": "ok"
  },
  "DEU-020": {
-  "applied": 17,
+  "applied": 18,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -6431,6 +6524,11 @@
    {
     "v": "19",
     "anchor": "before thee",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "the work of the siege?",
     "applied": true
    }
   ],
@@ -6714,7 +6812,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "DEU-028": {
-  "applied": 105,
+  "applied": 106,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -6779,6 +6877,11 @@
    {
     "v": "60",
     "anchor": "of which thou wast afraid,",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "thee, that the name of the Lord is called upon thee,",
     "applied": true
    }
   ],
@@ -6884,7 +6987,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "DEU-032": {
-  "applied": 184,
+  "applied": 185,
   "skipped": [],
   "ambiguous": [
    "v4 q1 'God'"
@@ -6931,6 +7034,11 @@
    {
     "v": "36",
     "anchor": "utterly weakened,",
+    "applied": true
+   },
+   {
+    "v": "42",
+    "anchor": "heads of \\add their\\add* enemies",
     "applied": true
    }
   ],
@@ -7086,7 +7194,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "JOS-003": {
-  "applied": 27,
+  "applied": 28,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -7125,6 +7233,11 @@
    {
     "v": "16",
     "anchor": "the lower part",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "overflowed all its banks",
     "applied": true
    }
   ],
@@ -7184,7 +7297,7 @@
   "status": "ok"
  },
  "JOS-005": {
-  "applied": 27,
+  "applied": 28,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -7208,13 +7321,18 @@
     "v": "8",
     "anchor": "continuing",
     "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "they were terror-stricken,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JOS-006": {
-  "applied": 40,
+  "applied": 41,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -7261,6 +7379,11 @@
    {
     "v": "26",
     "anchor": "surviving",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "\\add and its\\add* mighty men.",
     "applied": true
    }
   ],
@@ -7527,7 +7650,7 @@
   "status": "ok"
  },
  "JOS-012": {
-  "applied": 39,
+  "applied": 40,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -7542,6 +7665,11 @@
    {
     "v": "2",
     "anchor": "on the side",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "Odollam \\add belonging to\\add* Phennealdor,",
     "applied": true
    }
   ],
@@ -8130,7 +8258,7 @@
   "status": "ok"
  },
  "JDG-002": {
-  "applied": 27,
+  "applied": 28,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8168,13 +8296,18 @@
     "v": "23",
     "anchor": "will leave",
     "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "\\add place of\\add* weeping,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JDG-003": {
-  "applied": 36,
+  "applied": 37,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8215,13 +8348,18 @@
     "v": "30",
     "anchor": "humbled",
     "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "who used both hands alike:",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JDG-004": {
-  "applied": 41,
+  "applied": 42,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8256,6 +8394,11 @@
    {
     "v": "21",
     "anchor": "darkness fell upon him",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "Sisara",
     "applied": true
    }
   ],
@@ -8341,7 +8484,7 @@
   "status": "ok"
  },
  "JDG-006": {
-  "applied": 80,
+  "applied": 81,
   "skipped": [],
   "ambiguous": [
    "v10 ‘ 'I'"
@@ -8395,6 +8538,11 @@
    {
     "v": "35",
     "anchor": "into",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "with me,",
     "applied": true
    }
   ],
@@ -8462,7 +8610,7 @@
   "status": "ok"
  },
  "JDG-008": {
-  "applied": 68,
+  "applied": 69,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8510,13 +8658,18 @@
     "v": "35",
     "anchor": "to Israel.",
     "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "\\add Are\\add* the hands",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JDG-009": {
-  "applied": 126,
+  "applied": 127,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8600,6 +8753,11 @@
     "v": "48",
     "anchor": "an axe",
     "applied": true
+   },
+   {
+    "v": "37",
+    "anchor": "the way of Helon Maonenim.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
@@ -8637,7 +8795,7 @@
   "status": "ok"
  },
  "JDG-011": {
-  "applied": 68,
+  "applied": 69,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8688,13 +8846,18 @@
     "v": "40",
     "anchor": "year to year",
     "applied": true
+   },
+   {
+    "v": "27",
+    "anchor": "I",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok (quote imbalance - check)"
  },
  "JDG-012": {
-  "applied": 29,
+  "applied": 30,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8728,13 +8891,18 @@
     "v": "6",
     "anchor": "Stachys",
     "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "I and my people and the children of Ammon were very much engaged in war;",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JDG-013": {
-  "applied": 57,
+  "applied": 58,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8794,13 +8962,18 @@
     "v": "25",
     "anchor": "Esthaol",
     "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "I pray thee,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JDG-014": {
-  "applied": 51,
+  "applied": 52,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8859,6 +9032,11 @@
     "v": "19",
     "anchor": "the inhabitants",
     "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "Philistines.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
@@ -8909,7 +9087,7 @@
   "status": "ok"
  },
  "JDG-016": {
-  "applied": 91,
+  "applied": 92,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -8962,6 +9140,11 @@
     "v": "30",
     "anchor": "bowed himself",
     "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "as before it was shaven.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
@@ -8997,7 +9180,7 @@
   "status": "ok"
  },
  "JDG-018": {
-  "applied": 59,
+  "applied": 60,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -9048,13 +9231,18 @@
     "v": "30",
     "anchor": "nation",
     "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "perverting or shaming",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JDG-019": {
-  "applied": 49,
+  "applied": 51,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -9097,13 +9285,23 @@
     "v": "24",
     "anchor": "this folly",
     "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "he had his young man with him,",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "quit thyself as a soldier till the day decline;",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "JDG-020": {
-  "applied": 59,
+  "applied": 61,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -9166,6 +9364,16 @@
    {
     "v": "45",
     "anchor": "picked off",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "able to use both hands alike;",
+    "applied": true
+   },
+   {
+    "v": "39",
+    "anchor": "as in the first battle.",
     "applied": true
    }
   ],
@@ -9920,7 +10128,7 @@
   "status": "ok"
  },
  "1SA-014": {
-  "applied": 122,
+  "applied": 124,
   "skipped": [],
   "ambiguous": [
    "v40 ” 'under subjection'"
@@ -10025,13 +10233,23 @@
     "v": "40",
     "anchor": "under subjection",
     "applied": true
+   },
+   {
+    "v": "24",
+    "anchor": "though all the land was dining.",
+    "applied": true
+   },
+   {
+    "v": "41",
+    "anchor": "clear \\add manifestations\\add*;",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "1SA-015": {
-  "applied": 94,
+  "applied": 95,
   "skipped": [],
   "ambiguous": [
    "v11 “ 'I have'"
@@ -10130,6 +10348,11 @@
     "v": "32",
     "anchor": "Is death thus bitter?",
     "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "Israel shall be divided to two:",
+    "applied": true
    }
   ],
   "continued_quotes": [],
@@ -10220,7 +10443,7 @@
   "status": "ok"
  },
  "1SA-017": {
-  "applied": 66,
+  "applied": 74,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -10311,6 +10534,46 @@
    {
     "v": "53",
     "anchor": "destroyed",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "names",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "was",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "to feed",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "these ten cheeses of milk,",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "as before,",
+    "applied": true
+   },
+   {
+    "v": "29",
+    "anchor": "Have I no business here?",
+    "applied": true
+   },
+   {
+    "v": "30",
+    "anchor": "after the former manner.",
+    "applied": true
+   },
+   {
+    "v": "31",
+    "anchor": "to Saul.",
     "applied": true
    }
   ],
@@ -10407,7 +10670,7 @@
   "status": "ok"
  },
  "1SA-020": {
-  "applied": 98,
+  "applied": 99,
   "skipped": [],
   "ambiguous": [
    "v22 ‘ 'The arrow'",
@@ -10516,6 +10779,11 @@
    {
     "v": "41",
     "anchor": "argab",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "if thou doest not,",
     "applied": true
    }
   ],
@@ -10716,7 +10984,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "1SA-025": {
-  "applied": 72,
+  "applied": 76,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -10793,6 +11061,26 @@
    {
     "v": "44",
     "anchor": "Romma",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "beasts that I have slain",
+    "applied": true
+   },
+   {
+    "v": "26",
+    "anchor": "from executing vengeance for thyself,",
+    "applied": true
+   },
+   {
+    "v": "38",
+    "anchor": "it came to pass after about ten days,",
+    "applied": true
+   },
+   {
+    "v": "39",
+    "anchor": "from the power of evil;",
     "applied": true
    }
   ],
@@ -10904,7 +11192,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "1SA-028": {
-  "applied": 72,
+  "applied": 73,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -10957,6 +11245,11 @@
    {
     "v": "21",
     "anchor": "heard",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "those who had in them divining spirits,",
     "applied": true
    }
   ],
@@ -11399,7 +11692,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "2SA-008": {
-  "applied": 20,
+  "applied": 21,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -11424,6 +11717,11 @@
    {
     "v": "4",
     "anchor": "a thousand",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "chariot \\add horses\\add*,",
     "applied": true
    }
   ],
@@ -11493,7 +11791,7 @@
   "status": "ok"
  },
  "2SA-011": {
-  "applied": 56,
+  "applied": 57,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -11524,6 +11822,11 @@
    {
     "v": "25",
     "anchor": "him.",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "I will not do this thing.",
     "applied": true
    }
   ],
@@ -11585,7 +11888,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "2SA-013": {
-  "applied": 92,
+  "applied": 93,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -11627,13 +11930,18 @@
     "v": "28",
     "anchor": "and be valiant",
     "applied": true
+   },
+   {
+    "v": "24",
+    "anchor": "thy servant has a sheep-shearing;",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "2SA-014": {
-  "applied": 93,
+  "applied": 94,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -11688,6 +11996,11 @@
    {
     "v": "28",
     "anchor": "full years,",
+    "applied": true
+   },
+   {
+    "v": "26",
+    "anchor": "at the beginning of every year",
     "applied": true
    }
   ],
@@ -11853,7 +12166,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "2SA-018": {
-  "applied": 99,
+  "applied": 101,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -11898,6 +12211,16 @@
    {
     "v": "22",
     "anchor": "wouldest",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "as ten thousand of us:",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "Why should I not run?",
     "applied": true
    }
   ],
@@ -12062,7 +12385,7 @@
   "status": "ok"
  },
  "2SA-022": {
-  "applied": 143,
+  "applied": 144,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -12134,6 +12457,11 @@
    {
     "v": "51",
     "anchor": "salvation of his king,",
+    "applied": true
+   },
+   {
+    "v": "27",
+    "anchor": "excellent",
     "applied": true
    }
   ],
@@ -12493,7 +12821,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "1KI-003": {
-  "applied": 58,
+  "applied": 59,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -12557,6 +12885,11 @@
    {
     "v": "26",
     "anchor": "bowels yearned",
+    "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "as \\add it is\\add* this day.",
     "applied": true
    }
   ],
@@ -12674,7 +13007,7 @@
   "status": "ok (quote imbalance - check) (1 MT heading(s) unplaced)"
  },
  "1KI-006": {
-  "applied": 30,
+  "applied": 34,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -12735,6 +13068,26 @@
    {
     "v": "22",
     "anchor": "till he had finished",
+    "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "of the reign of king Solomon",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "\\add was\\add* forty cubits\\f + \\fr 6:2 \\fqa Heb. \\ft and \\fqa Alex. \\ft 60 cubits.\\f* in length,",
+    "applied": true
+   },
+   {
+    "v": "24",
+    "anchor": "from the tip of one wing to the tip of the other wing.",
+    "applied": true
+   },
+   {
+    "v": "36",
+    "anchor": "hewn stones,",
     "applied": true
    }
   ],
@@ -13130,7 +13483,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "1KI-010": {
-  "applied": 32,
+  "applied": 33,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -13214,13 +13567,18 @@
     "v": "27",
     "anchor": "made",
     "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "by the hand of king Solomon:",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "1KI-011": {
-  "applied": 57,
+  "applied": 58,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -13295,6 +13653,11 @@
    {
     "v": "41",
     "anchor": "life",
+    "applied": true
+   },
+   {
+    "v": "5",
+    "anchor": "idol",
     "applied": true
    }
   ],
@@ -13400,7 +13763,7 @@
   "status": "ok"
  },
  "1KI-013": {
-  "applied": 78,
+  "applied": 79,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -13451,13 +13814,18 @@
     "v": "34",
     "anchor": "thing",
     "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "they turned the face of their father.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "1KI-014": {
-  "applied": 14,
+  "applied": 16,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -13505,13 +13873,23 @@
     "v": "29",
     "anchor": "of",
     "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "was forty and one years old",
+    "applied": true
+   },
+   {
+    "v": "25",
+    "anchor": "of the reign of Roboam,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok (1 MT heading(s) unplaced)"
  },
  "1KI-015": {
-  "applied": 42,
+  "applied": 43,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -13604,13 +13982,18 @@
     "v": "31",
     "anchor": "of",
     "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "whole hill of Benjamin, and the watch-tower.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "1KI-016": {
-  "applied": 54,
+  "applied": 55,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -13711,6 +14094,11 @@
    {
     "v": "32",
     "anchor": "abominations",
+    "applied": true
+   },
+   {
+    "v": "28a",
+    "anchor": "in the beginning of his reign,",
     "applied": true
    }
   ],
@@ -13930,7 +14318,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "1KI-020": {
-  "applied": 95,
+  "applied": 96,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -14032,6 +14420,11 @@
    {
     "v": "27",
     "anchor": "before the Lord",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "thine own \\add master\\add*,",
     "applied": true
    }
   ],
@@ -14159,7 +14552,7 @@
   "status": "ok"
  },
  "1KI-022": {
-  "applied": 153,
+  "applied": 155,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -14253,6 +14646,16 @@
     "v": "46",
     "anchor": "acts",
     "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "sat, each on his throne, armed",
+    "applied": true
+   },
+   {
+    "v": "42",
+    "anchor": "Thirty and five years old \\add was he\\add*",
+    "applied": true
    }
   ],
   "continued_quotes": [],
@@ -14301,7 +14704,7 @@
   "status": "ok"
  },
  "2KI-002": {
-  "applied": 96,
+  "applied": 99,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -14353,6 +14756,21 @@
    {
     "v": "16",
     "anchor": "peradventure",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "\\add As\\add* the Lord lives and thy soul lives,",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "\\add As\\add* the Lord lives and thy soul lives,",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "a double \\add portion\\add* of thy spirit",
     "applied": true
    }
   ],
@@ -14556,7 +14974,7 @@
   "status": "ok"
  },
  "2KI-005": {
-  "applied": 84,
+  "applied": 85,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -14632,13 +15050,18 @@
     "v": "24",
     "anchor": "a secret place,",
     "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "by \\add reason of\\add* this thing.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "2KI-006": {
-  "applied": 106,
+  "applied": 107,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -14705,13 +15128,18 @@
     "v": "22",
     "anchor": "wouldest smite",
     "applied": true
+   },
+   {
+    "v": "31",
+    "anchor": "do so to me and more also,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "2KI-007": {
-  "applied": 64,
+  "applied": 65,
   "skipped": [],
   "ambiguous": [
    "v2 “ 'Behold,'",
@@ -14788,6 +15216,11 @@
    {
     "v": "18",
     "anchor": "as at this time",
+    "applied": true
+   },
+   {
+    "v": "5",
+    "anchor": "was",
     "applied": true
    }
   ],
@@ -14900,7 +15333,7 @@
   "status": "ok"
  },
  "2KI-009": {
-  "applied": 132,
+  "applied": 133,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -14986,6 +15419,11 @@
    {
     "v": "27",
     "anchor": "Bæthgan",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "there shall be none to bury her.",
     "applied": true
    }
   ],
@@ -15137,7 +15575,7 @@
   "status": "ok"
  },
  "2KI-012": {
-  "applied": 30,
+  "applied": 34,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -15205,6 +15643,26 @@
    {
     "v": "16",
     "anchor": "acted faithfully.",
+    "applied": true
+   },
+   {
+    "v": "5",
+    "anchor": "any man may feel disposed to bring",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "were not to be made",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "what he had himself dedicated,",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "conspiracy,",
     "applied": true
    }
   ],
@@ -15282,7 +15740,7 @@
   "status": "ok"
  },
  "2KI-014": {
-  "applied": 46,
+  "applied": 50,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -15377,13 +15835,33 @@
     "v": "26",
     "anchor": "destitute",
     "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "look one another in the face.",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "stay at home and glorify thyself;",
+    "applied": true
+   },
+   {
+    "v": "27",
+    "anchor": "said that he would not",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "Twenty and five years old was he",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "2KI-015": {
-  "applied": 52,
+  "applied": 53,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -15472,6 +15950,11 @@
     "v": "37",
     "anchor": "send forth",
     "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "\\add in\\add* Keblaam,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
@@ -15538,7 +16021,7 @@
   "status": "ok"
  },
  "2KI-017": {
-  "applied": 42,
+  "applied": 44,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -15598,13 +16081,23 @@
     "v": "26",
     "anchor": "the manner",
     "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "began Osee the son of Ela to reign",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "Forasmuch as Israel revolted from the house of David,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok (quote imbalance - check)"
  },
  "2KI-018": {
-  "applied": 62,
+  "applied": 65,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -15695,6 +16188,21 @@
    {
     "v": "35",
     "anchor": "should deliver",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "it",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "in whom dost thou trust,",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "Five and twenty years old was he",
     "applied": true
    }
   ],
@@ -15870,7 +16378,7 @@
   "status": "ok"
  },
  "2KI-021": {
-  "applied": 32,
+  "applied": 33,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -15921,6 +16429,11 @@
    {
     "v": "24",
     "anchor": "slew",
+    "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "Manasses \\add was\\add* twelve years old",
     "applied": true
    }
   ],
@@ -15992,7 +16505,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "2KI-023": {
-  "applied": 62,
+  "applied": 64,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -16097,13 +16610,23 @@
     "v": "26",
     "anchor": "because of",
     "applied": true
+   },
+   {
+    "v": "31",
+    "anchor": "Twenty and three years old was Joachaz",
+    "applied": true
+   },
+   {
+    "v": "36",
+    "anchor": "Twenty-five years old \\add was\\add* Joakim",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "2KI-024": {
-  "applied": 24,
+  "applied": 26,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -16160,6 +16683,16 @@
    {
     "v": "17",
     "anchor": "Batthanias",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "according to the Lord's anger",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "Twenty and one years old \\add was\\add* Sedekias",
     "applied": true
    }
   ],
@@ -19618,10 +20151,8 @@
   "status": "ok"
  },
  "PSA-024": {
-  "applied": 57,
-  "skipped": [
-   "v14 F 'truth': anchor is not immediately preceded by a footnote"
-  ],
+  "applied": 58,
+  "skipped": [],
   "ambiguous": [],
   "auto": [],
   "quotes": {},
@@ -19634,6 +20165,11 @@
    {
     "v": "8",
     "anchor": "instruct sinners",
+    "applied": true
+   },
+   {
+    "v": "14",
+    "anchor": "truth",
     "applied": true
    }
   ],
@@ -19750,7 +20286,7 @@
   "status": "ok"
  },
  "PSA-029": {
-  "applied": 42,
+  "applied": 43,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -19763,7 +20299,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "and Song",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -19792,10 +20334,8 @@
   "status": "ok"
  },
  "PSA-031": {
-  "applied": 39,
-  "skipped": [
-   "v9 F 'but thou must': anchor is not immediately preceded by a footnote"
-  ],
+  "applied": 40,
+  "skipped": [],
   "ambiguous": [],
   "auto": [],
   "quotes": {
@@ -19811,6 +20351,11 @@
    {
     "v": "4",
     "anchor": "thorn",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "\\add but thou must\\add* constrain",
     "applied": true
    }
   ],
@@ -19849,7 +20394,7 @@
   "status": "ok"
  },
  "PSA-033": {
-  "applied": 54,
+  "applied": 55,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -19868,6 +20413,11 @@
    {
     "v": "5",
     "anchor": "sojournings.",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "them that are of a contrite heart;",
     "applied": true
    }
   ],
@@ -20112,7 +20662,7 @@
   "status": "ok"
  },
  "PSA-043": {
-  "applied": 69,
+  "applied": 70,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -20127,13 +20677,18 @@
     "v": "1",
     "anchor": "instruction,",
     "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "will we make our boast",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PSA-044": {
-  "applied": 52,
+  "applied": 53,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -20162,6 +20717,11 @@
    {
     "v": "14",
     "anchor": "of Esebon,",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "for ever, even for ever and ever.",
     "applied": true
    }
   ],
@@ -20396,7 +20956,7 @@
   "status": "ok"
  },
  "PSA-054": {
-  "applied": 73,
+  "applied": 74,
   "skipped": [],
   "ambiguous": [
    "v20 q2 'and'"
@@ -20425,6 +20985,11 @@
    {
     "v": "23",
     "anchor": "sustain",
+    "applied": true
+   },
+   {
+    "v": "22",
+    "anchor": "them.",
     "applied": true
    }
   ],
@@ -20711,7 +21276,7 @@
   "status": "ok"
  },
  "PSA-067": {
-  "applied": 113,
+  "applied": 115,
   "skipped": [],
   "ambiguous": [
    "v9 q2 'at the presence'",
@@ -20749,13 +21314,23 @@
     "v": "34",
     "anchor": "rides",
     "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "creatures",
+    "applied": true
+   },
+   {
+    "v": "36",
+    "anchor": "in his holy \\add places\\add*,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PSA-068": {
-  "applied": 102,
+  "applied": 103,
   "skipped": [],
   "ambiguous": [
    "v36 q2 'and'"
@@ -20776,6 +21351,11 @@
    {
     "v": "18",
     "anchor": "servant;",
+    "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "alternate \\add strains\\add*.",
     "applied": true
    }
   ],
@@ -20930,7 +21510,7 @@
   "status": "ok"
  },
  "PSA-074": {
-  "applied": 35,
+  "applied": 36,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -20943,7 +21523,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "9",
+    "anchor": "turned \\add it\\add* from side to side,",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -21062,7 +21648,7 @@
   "status": "ok"
  },
  "PSA-079": {
-  "applied": 54,
+  "applied": 55,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -21081,6 +21667,11 @@
    {
     "v": "17",
     "anchor": "presence.",
+    "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "end, for alternate \\add strains\\add*,",
     "applied": true
    }
   ],
@@ -21395,7 +21986,7 @@
   "status": "ok"
  },
  "PSA-090": {
-  "applied": 46,
+  "applied": 47,
   "skipped": [],
   "ambiguous": [
    "v3 q2 'from'",
@@ -21411,7 +22002,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "thing",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -21502,7 +22099,7 @@
   "status": "ok"
  },
  "PSA-094": {
-  "applied": 37,
+  "applied": 38,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -21524,6 +22121,11 @@
    {
     "v": "8",
     "anchor": "irritation",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "for the Lord will not cast off his people.",
     "applied": true
    }
   ],
@@ -21775,7 +22377,7 @@
   "status": "ok"
  },
  "PSA-106": {
-  "applied": 101,
+  "applied": 102,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -21805,6 +22407,11 @@
    {
     "v": "33",
     "anchor": "a dry land",
+    "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "He helped them out of the way of their",
     "applied": true
    }
   ],
@@ -21886,7 +22493,7 @@
   "status": "ok"
  },
  "PSA-110": {
-  "applied": 28,
+  "applied": 29,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -21900,6 +22507,11 @@
    {
     "v": "10",
     "anchor": "beginning",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "according to all his will.",
     "applied": true
    }
   ],
@@ -22207,7 +22819,7 @@
   "status": "ok"
  },
  "PSA-121": {
-  "applied": 26,
+  "applied": 27,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22220,12 +22832,18 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "6",
+    "anchor": "Pray now for the peace of Jerusalem:",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PSA-122": {
-  "applied": 15,
+  "applied": 16,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22235,7 +22853,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "\\add let\\add* the reproach \\add be\\add* to them that are at ease,",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -22359,7 +22983,7 @@
   "status": "ok"
  },
  "PSA-129": {
-  "applied": 23,
+  "applied": 24,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22373,6 +22997,11 @@
    {
     "v": "4",
     "anchor": "forgiveness",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "name's sake",
     "applied": true
    }
   ],
@@ -22401,7 +23030,7 @@
   "status": "ok"
  },
  "PSA-131": {
-  "applied": 52,
+  "applied": 53,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22418,6 +23047,11 @@
    {
     "v": "3",
     "anchor": "I will not go",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "holiness",
     "applied": true
    }
   ],
@@ -22687,7 +23321,7 @@
   "status": "ok"
  },
  "PSA-143": {
-  "applied": 52,
+  "applied": 53,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22706,6 +23340,11 @@
    {
     "v": "14",
     "anchor": "folds",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "waters,",
     "applied": true
    }
   ],
@@ -22766,7 +23405,7 @@
   "status": "ok"
  },
  "PSA-146": {
-  "applied": 28,
+  "applied": 29,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22776,7 +23415,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "8",
+    "anchor": "and green herb for the service of men;]",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -22805,7 +23450,7 @@
   "status": "ok"
  },
  "PSA-148": {
-  "applied": 34,
+  "applied": 35,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22815,7 +23460,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "14",
+    "anchor": "\\add there is\\add* a hymn for",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -22861,7 +23512,7 @@
   "status": "ok"
  },
  "PSA-151": {
-  "applied": 0,
+  "applied": 1,
   "skipped": [],
   "ambiguous": [],
   "auto": [
@@ -22871,7 +23522,13 @@
   "heading_lines": [],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "Goliad.",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -22960,7 +23617,7 @@
   "status": "ok"
  },
  "PRO-003": {
-  "applied": 88,
+  "applied": 91,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -22983,6 +23640,21 @@
    {
     "v": "24",
     "anchor": "rest,",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "provide things honest in the sight of the Lord, and of men.",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "pass from \\add thee\\add*,",
+    "applied": true
+   },
+   {
+    "v": "34",
+    "anchor": "The Lord resists the proud; but he gives grace to the humble.",
     "applied": true
    }
   ],
@@ -23148,7 +23820,7 @@
   "status": "ok"
  },
  "PRO-009": {
-  "applied": 63,
+  "applied": 64,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23166,6 +23838,11 @@
    {
     "v": "10",
     "anchor": "beginning",
+    "applied": true
+   },
+   {
+    "v": "6",
+    "anchor": "wisdom,",
     "applied": true
    }
   ],
@@ -23199,7 +23876,7 @@
   "status": "ok"
  },
  "PRO-011": {
-  "applied": 93,
+  "applied": 96,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23229,13 +23906,28 @@
     "v": "16",
     "anchor": "diligent",
     "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "leaves regret:",
+    "applied": true
+   },
+   {
+    "v": "13",
+    "anchor": "faithful in spirit",
+    "applied": true
+   },
+   {
+    "v": "31",
+    "anchor": "If the righteous scarcely be saved, where shall the ungodly and the sinner appear?",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PRO-012": {
-  "applied": 91,
+  "applied": 92,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23249,6 +23941,11 @@
    {
     "v": "27",
     "anchor": "blameless",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "He that has found favour with the Lord \\add is made\\add* better;",
     "applied": true
    }
   ],
@@ -23277,7 +23974,7 @@
   "status": "ok"
  },
  "PRO-014": {
-  "applied": 111,
+  "applied": 112,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23307,13 +24004,18 @@
     "v": "14",
     "anchor": "stout-hearted",
     "applied": true
+   },
+   {
+    "v": "32",
+    "anchor": "he who is secure in his own holiness is just.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PRO-015": {
-  "applied": 118,
+  "applied": 119,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23347,6 +24049,11 @@
    {
     "v": "23",
     "anchor": "attend to",
+    "applied": true
+   },
+   {
+    "v": "27a",
+    "anchor": "sins are purged away;]",
     "applied": true
    }
   ],
@@ -23385,7 +24092,7 @@
   "status": "ok"
  },
  "PRO-017": {
-  "applied": 90,
+  "applied": 91,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23400,13 +24107,18 @@
     "v": "20",
     "anchor": "comes not in for good.",
     "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "kindred.",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PRO-018": {
-  "applied": 72,
+  "applied": 73,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23431,13 +24143,18 @@
     "v": "22a",
     "anchor": "good thing,",
     "applied": true
+   },
+   {
+    "v": "17",
+    "anchor": "when he has entered upon the attack,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PRO-019": {
-  "applied": 88,
+  "applied": 89,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23457,13 +24174,18 @@
     "v": "23",
     "anchor": "and he shall lodge",
     "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "Cowardice possesses",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "PRO-020": {
-  "applied": 75,
+  "applied": 76,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23480,6 +24202,11 @@
    {
     "v": "10",
     "anchor": "divers",
+    "applied": true
+   },
+   {
+    "v": "27",
+    "anchor": "spirit of man",
     "applied": true
    }
   ],
@@ -23518,7 +24245,7 @@
   "status": "ok"
  },
  "PRO-022": {
-  "applied": 90,
+  "applied": 92,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23538,7 +24265,18 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "21",
+    "anchor": "question thee.",
+    "applied": true
+   },
+   {
+    "v": "8a",
+    "anchor": "God loves a cheerful and liberal man;",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -23645,7 +24383,7 @@
   "status": "ok"
  },
  "PRO-026": {
-  "applied": 68,
+  "applied": 70,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -23662,6 +24400,16 @@
    {
     "v": "12",
     "anchor": "to himself",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "grow in the hand of a drunkard,",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "most satisfactorily brings back a message.",
     "applied": true
    }
   ],
@@ -24239,7 +24987,7 @@
   "status": "ok"
  },
  "ISA-002": {
-  "applied": 85,
+  "applied": 86,
   "skipped": [],
   "ambiguous": [
    "v7 q2 'and there was no number'",
@@ -24266,6 +25014,11 @@
    {
     "v": "6",
     "anchor": "Philistines,",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "by reason of the glory of his might,",
     "applied": true
    }
   ],
@@ -24419,7 +25172,7 @@
   "status": "ok"
  },
  "ISA-007": {
-  "applied": 44,
+  "applied": 46,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -24451,16 +25204,24 @@
     "v": "23",
     "anchor": "barren land and thorns",
     "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "if ye believe not, neither will ye at all understand.",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "which \\add insect\\add* shall rule over a part of the river of Egypt,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok (quote imbalance - check)"
  },
  "ISA-008": {
-  "applied": 74,
-  "skipped": [
-   "v1 F 'book': anchor is not immediately preceded by a footnote"
-  ],
+  "applied": 76,
+  "skipped": [],
   "ambiguous": [],
   "auto": [],
   "quotes": {
@@ -24477,6 +25238,11 @@
   "unplaced_headings": [],
   "declined": [],
   "fn_moves": [
+   {
+    "v": "1",
+    "anchor": "book",
+    "applied": true
+   },
    {
     "v": "8",
     "anchor": "God with us.",
@@ -24510,6 +25276,11 @@
    {
     "v": "23",
     "anchor": "Act quickly,",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "those who have in them a divining spirit,",
     "applied": true
    }
   ],
@@ -24552,7 +25323,7 @@
   "status": "ok"
  },
  "ISA-010": {
-  "applied": 131,
+  "applied": 132,
   "skipped": [],
   "ambiguous": [
    "v18 q2 'and'"
@@ -24588,6 +25359,11 @@
    {
     "v": "25",
     "anchor": "council.",
+    "applied": true
+   },
+   {
+    "v": "23",
+    "anchor": "He will finish the work, and cut it short",
     "applied": true
    }
   ],
@@ -24691,7 +25467,7 @@
   "status": "ok"
  },
  "ISA-014": {
-  "applied": 133,
+  "applied": 134,
   "skipped": [],
   "ambiguous": [
    "v20 q2 'thou'"
@@ -24718,6 +25494,11 @@
    {
     "v": "31",
     "anchor": "of living.",
+    "applied": true
+   },
+   {
+    "v": "16",
+    "anchor": "This is the man that troubled the earth,",
     "applied": true
    }
   ],
@@ -24746,7 +25527,7 @@
   "status": "ok"
  },
  "ISA-016": {
-  "applied": 59,
+  "applied": 60,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -24759,7 +25540,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "thou hast repaired my inward parts as a wall.",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -24821,7 +25608,7 @@
   "status": "ok"
  },
  "ISA-019": {
-  "applied": 72,
+  "applied": 73,
   "skipped": [],
   "ambiguous": [
    "v3 q2 'and'"
@@ -24861,6 +25648,11 @@
    {
     "v": "18",
     "anchor": "city of Asedec.",
+    "applied": true
+   },
+   {
+    "v": "3",
+    "anchor": "them that speak out of the earth,",
     "applied": true
    }
   ],
@@ -24956,7 +25748,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "ISA-023": {
-  "applied": 67,
+  "applied": 68,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -24969,7 +25761,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "troubled kings:",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -25021,7 +25819,7 @@
   "status": "ok"
  },
  "ISA-026": {
-  "applied": 69,
+  "applied": 71,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -25031,12 +25829,23 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "14",
+    "anchor": "physicians",
+    "applied": true
+   },
+   {
+    "v": "19",
+    "anchor": "the dew from thee",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
  "ISA-027": {
-  "applied": 44,
+  "applied": 45,
   "skipped": [],
   "ambiguous": [
    "v10 q1 'and'"
@@ -25051,12 +25860,18 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "11",
+    "anchor": "from a sight;",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
  "ISA-028": {
-  "applied": 118,
+  "applied": 119,
   "skipped": [],
   "ambiguous": [
    "v10 q2 'yet a little,'",
@@ -25093,6 +25908,11 @@
    {
     "v": "28",
     "anchor": "my anger crush you",
+    "applied": true
+   },
+   {
+    "v": "28",
+    "anchor": "I will not be wroth",
     "applied": true
    }
   ],
@@ -25150,7 +25970,7 @@
   "status": "ok"
  },
  "ISA-030": {
-  "applied": 137,
+  "applied": 138,
   "skipped": [],
   "ambiguous": [
    "v14 q2 'as'",
@@ -25181,6 +26001,11 @@
    {
     "v": "28",
     "anchor": "overtake them.",
+    "applied": true
+   },
+   {
+    "v": "8",
+    "anchor": "for \\add many long\\add* days,",
     "applied": true
    }
   ],
@@ -25395,7 +26220,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "ISA-038": {
-  "applied": 63,
+  "applied": 64,
   "skipped": [],
   "ambiguous": [
    "v11 “ 'I shall no more'",
@@ -25415,7 +26240,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "9",
+    "anchor": "had been sick,",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -25444,7 +26275,7 @@
   "status": "ok"
  },
  "ISA-040": {
-  "applied": 131,
+  "applied": 132,
   "skipped": [],
   "ambiguous": [
    "v9 q2 'thou that bringest'",
@@ -25465,7 +26296,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "4",
+    "anchor": "and all the crooked \\add ways\\add* shall become straight,",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -25507,7 +26344,7 @@
   "status": "ok"
  },
  "ISA-042": {
-  "applied": 113,
+  "applied": 114,
   "skipped": [],
   "ambiguous": [
    "v10 q2 'ye'"
@@ -25536,13 +26373,18 @@
     "v": "24",
     "anchor": "For what",
     "applied": true
+   },
+   {
+    "v": "1",
+    "anchor": "my servant,",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "ISA-043": {
-  "applied": 125,
+  "applied": 126,
   "skipped": [],
   "ambiguous": [
    "v3 q2 'and'"
@@ -25571,13 +26413,18 @@
     "v": "17",
     "anchor": "lain down",
     "applied": true
+   },
+   {
+    "v": "25",
+    "anchor": "I, \\add even\\add* I, am he",
+    "applied": true
    }
   ],
   "continued_quotes": [],
   "status": "ok"
  },
  "ISA-044": {
-  "applied": 147,
+  "applied": 148,
   "skipped": [],
   "ambiguous": [
    "v5 ’ \"I am God's\"",
@@ -25600,6 +26447,11 @@
    {
     "v": "25",
     "anchor": "those that have divining spirits,",
+    "applied": true
+   },
+   {
+    "v": "25",
+    "anchor": "from the heart \\add of man\\add*?",
     "applied": true
    }
   ],
@@ -25717,7 +26569,7 @@
   "status": "ok"
  },
  "ISA-048": {
-  "applied": 109,
+  "applied": 110,
   "skipped": [],
   "ambiguous": [
    "v5 ‘ 'My'",
@@ -25745,6 +26597,11 @@
    {
     "v": "12",
     "anchor": "endure",
+    "applied": true
+   },
+   {
+    "v": "5",
+    "anchor": "of old what \\add should be\\add* before it came upon thee;",
     "applied": true
    }
   ],
@@ -25953,7 +26810,7 @@
   "status": "ok"
  },
  "ISA-055": {
-  "applied": 59,
+  "applied": 60,
   "skipped": [],
   "ambiguous": [
    "v1 q2 'go'",
@@ -25970,7 +26827,13 @@
   ],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "for that which will not satisfy?",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -25996,7 +26859,7 @@
   "status": "ok"
  },
  "ISA-057": {
-  "applied": 103,
+  "applied": 104,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -26032,6 +26895,11 @@
    {
     "v": "15",
     "anchor": "Holy in the holies",
+    "applied": true
+   },
+   {
+    "v": "21",
+    "anchor": "joy to the ungodly,",
     "applied": true
    }
   ],
@@ -28883,7 +29751,7 @@
   "status": "ok"
  },
  "JOL-002": {
-  "applied": 146,
+  "applied": 150,
   "skipped": [],
   "ambiguous": [
    "v11 q2 'for the'",
@@ -28946,6 +29814,26 @@
     "v": "23",
     "anchor": "fully,",
     "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "beginning",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "able to \\add resist\\add* it?",
+    "applied": true
+   },
+   {
+    "v": "15",
+    "anchor": "\\add solemn\\add* service:",
+    "applied": true
+   },
+   {
+    "v": "20",
+    "anchor": "stink",
+    "applied": true
    }
   ],
   "continued_quotes": [],
@@ -28971,7 +29859,7 @@
   "status": "ok (quote imbalance - check) (1 MT heading(s) unplaced)"
  },
  "JOL-004": {
-  "applied": 2,
+  "applied": 8,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -28982,7 +29870,38 @@
   "heading_lines": [],
   "unplaced_headings": [],
   "declined": [],
-  "fn_moves": [],
+  "fn_moves": [
+   {
+    "v": "2",
+    "anchor": "Gentiles,",
+    "applied": true
+   },
+   {
+    "v": "4",
+    "anchor": "Gentiles?",
+    "applied": true
+   },
+   {
+    "v": "9",
+    "anchor": "declare war,",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "spears:",
+    "applied": true
+   },
+   {
+    "v": "11",
+    "anchor": "timid",
+    "applied": true
+   },
+   {
+    "v": "18",
+    "anchor": "fountains",
+    "applied": true
+   }
+  ],
   "continued_quotes": [],
   "status": "ok"
  },
@@ -29249,7 +30168,7 @@
   "status": "ok"
  },
  "JON-002": {
-  "applied": 43,
+  "applied": 44,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -29278,6 +30197,11 @@
    {
     "v": "9",
     "anchor": "vanities and lies",
+    "applied": true
+   },
+   {
+    "v": "10",
+    "anchor": "the Lord of \\add my\\add* salvation.",
     "applied": true
    }
   ],
@@ -29708,7 +30632,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "HAG-002": {
-  "applied": 82,
+  "applied": 83,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -29749,6 +30673,11 @@
    {
     "v": "16",
     "anchor": "to the vat",
+    "applied": true
+   },
+   {
+    "v": "7",
+    "anchor": "portions",
     "applied": true
    }
   ],
@@ -30058,7 +30987,7 @@
   "status": "ok"
  },
  "ZEC-010": {
-  "applied": 64,
+  "applied": 65,
   "skipped": [],
   "ambiguous": [
    "v4 q1 'and from him'",
@@ -30099,6 +31028,11 @@
    {
     "v": "4",
     "anchor": "oppressor",
+    "applied": true
+   },
+   {
+    "v": "2",
+    "anchor": "seen",
     "applied": true
    }
   ],
@@ -30311,7 +31245,7 @@
   "status": "ok (quote imbalance - check)"
  },
  "MAL-002": {
-  "applied": 46,
+  "applied": 47,
   "skipped": [],
   "ambiguous": [],
   "auto": [],
@@ -30349,6 +31283,11 @@
    {
     "v": "17",
     "anchor": "and where",
+    "applied": true
+   },
+   {
+    "v": "5",
+    "anchor": "\\add it\\add* him that he might reverently fear me,",
     "applied": true
    }
   ],
