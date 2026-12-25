@@ -1,3 +1,6 @@
+> These stay out of `exact_replacements.json`, which applies everywhere. Many are now handled safely per book, chapter or
+> verse in `data/names.tsv`; add new ones there.
+
 Excluded collision words
 
 Brenton spellings found so far that map to more than one distinct Hebrew name across different verses/chapters, so they're left out of exact_replacements.json entirely rather than force a guess. Check any new chapter's candidate names against this list before adding.

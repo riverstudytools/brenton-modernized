@@ -32,6 +32,7 @@ sys.path.insert(0, HERE)
 from rules import USFMModernizer      # noqa: E402
 from decor import flatten_book, restore_book
 from repair import repair_book        # noqa: E402
+from names import name_book
 from grammar import grammar_book, show  # noqa: E402
 
 _RULES = None
@@ -77,10 +78,13 @@ def process_book(task):
     if args.stages >= 3:
         text, grammar = grammar_book(read(gram_orig) if gram_orig else None, text, b)
     text = restore_book(text, breaks)
+    names = []
+    if args.stages >= 3 and rep_orig:
+        text, names = name_book(read(rep_orig), text, b)
     if not args.dry_run:
         with open(os.path.join(args.output, name), 'w', encoding='utf-8', newline='') as f:
             f.write(text)
-    return name, audit, repairs, grammar
+    return name, audit, repairs, grammar, names
 
 
 def main():
@@ -105,9 +109,10 @@ def main():
     with Pool(max(1, min(args.jobs, len(tasks)))) as pool:
         results = pool.map(process_book, tasks)      # in book order, so the logs are stable
 
-    audit = [e for _, book_audit, _, _ in results for e in book_audit]
-    repairs = [r for _, _, book_repairs, _ in results for r in book_repairs]
-    grammar = [g for _, _, _, book_grammar in results for g in book_grammar]
+    audit = [e for _, book_audit, _, _, _ in results for e in book_audit]
+    repairs = [r for _, _, book_repairs, _, _ in results for r in book_repairs]
+    grammar = [g for _, _, _, book_grammar, _ in results for g in book_grammar]
+    names = [n for *_, book_names in results for n in book_names]
 
     with open(os.path.join(args.logs, 'audit_log.json'), 'w', encoding='utf-8') as f:
         json.dump(audit, f, indent=2)
@@ -120,6 +125,9 @@ def main():
         with open(os.path.join(args.logs, 'grammar_changes.tsv'), 'w', encoding='utf-8') as h:
             h.write('verse\trule\tbefore\tafter\tcontext\n'); h.writelines('\t'.join(map(show, r)) + '\n' for r in grammar)
 
+        with open(os.path.join(args.logs, 'names.tsv'), 'w', encoding='utf-8') as h:
+            h.write('ref\tbefore\tafter\n'); h.writelines('\t'.join(r) + '\n' for r in names)
+
     risk = collections.Counter(e['risk_level'] for e in audit)
     print(f'{len(books)} books')
     print(f'1. rules:   {len(audit)} changes logged ({", ".join(f"{k} {risk[k]}" for k in ("LOW", "MEDIUM", "HIGH", "BLOCKED") if risk[k])})')
@@ -129,6 +137,7 @@ def main():
         rules = collections.Counter(r[1] for r in grammar)
         print(f'3. grammar: {len({r[0] for r in grammar})} verses, {len(grammar)} edits '
               f'({", ".join(f"{k} {n}" for k, n in rules.most_common(6))}, ...)')
+        print(f'   names:   {len(names)} put into their usual English form')
     print(f'Output: {args.output}   Logs: {args.logs}')
 
 

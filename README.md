@@ -33,8 +33,14 @@ The three modernize steps:
    *if he command* → *if he commands* (by rule for pronouns; other subjects and follow-on verbs are listed in
    `data/subjunctives.tsv`). Clauses with *lest*, *that* and *should* keep their form.
 
+Last, **names** (`names.py`, `data/names.tsv`) puts Brenton's Greek-style names into their usual English form:
+*Melchol* → *Michal*, *Achaab* → *Ahab*, *Elisaie* → *Elisha*. The table was made by matching every verse with the BSB
+(the WEB for the Apocrypha), and a line can apply to one book, chapter or verse, so a spelling shared by several
+people gets the right name in each place. Places the Greek calls something else (Syria for Aram, Idumea for Edom,
+Hades for Sheol) keep Brenton's name.
+
 Every change is logged in [`logs/`](logs): `flagged_for_review.json` (the riskiest rule changes),
-`repairs.tsv` (verse, before, after) and `grammar_changes.tsv` (verse, rule, before, after, context).
+`repairs.tsv` (verse, before, after) `grammar_changes.tsv` (verse, rule, before, after, context) and `names.tsv` (verse, before, after).
 The full rule log, `audit_log.json`, is written too but not committed (14 MB).
 
 The repair step started out as a separate script that fixed 3,434 verses after the rules ran. Most of
